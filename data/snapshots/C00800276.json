@@ -1,7 +1,7 @@
 {
   "fec_id": "C00800276",
   "name": "LANDSMAN FOR CONGRESS",
-  "fetched_at": "2026-11-28T01:10:11.291625+00:00",
+  "fetched_at": "2026-11-28T15:07:08.337474+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -913,7 +913,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-01",
-        "last_file_date": "2026-10-17",
+        "last_file_date": "2026-11-27",
         "name": "DEMOCRACY SUMMER 2026",
         "organization_type": null,
         "organization_type_full": null,
@@ -1106,7 +1106,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-01",
-        "last_file_date": "2026-10-17",
+        "last_file_date": "2026-11-27",
         "name": "DEMOCRACY SUMMER 2026",
         "organization_type": null,
         "organization_type_full": null,
@@ -3599,7 +3599,7 @@
       "contribution_receipt_amount": 1000.0,
       "contribution_receipt_date": "2026-09-30",
       "contributor": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "NATIONAL SOCIETY OF PROFESSIONAL SURVEYORS INC",
         "candidate_ids": [],
         "city": "FREDERICK",
         "committee_id": "C00152892",
@@ -3705,8 +3705,8 @@
         "last_f1_date": "2024-06-26",
         "last_file_date": "2026-11-24",
         "name": "NATIONAL SOCIETY OF PROFESSIONAL SURVEYORS INC NSPS PAC",
-        "organization_type": "C",
-        "organization_type_full": "Corporation",
+        "organization_type": "M",
+        "organization_type_full": "Membership Organization",
         "party": null,
         "party_full": null,
         "state": "MD",
