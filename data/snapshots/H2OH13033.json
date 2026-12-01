@@ -1,7 +1,8 @@
 {
   "fec_id": "H2OH13033",
   "name": "BROWN, SHERROD",
-  "fetched_at": "2026-11-30T06:16:52.939487+00:00",
+  "fetched_at": "2026-12-01T01:05:49.300059+00:00",
+  "totals": [],
   "filings": [
     {
       "additional_bank_names": null,
@@ -334,12 +335,6 @@
       "total_receipts": null,
       "treasurer_name": null,
       "update_date": "2002-04-07"
-    }
-  ],
-  "errors": [
-    {
-      "step": "totals",
-      "error": "HTTPSConnectionPool(host='api.open.fec.gov', port=443): Read timed out. (read timeout=30)"
     }
   ]
 }
