@@ -1,7 +1,7 @@
 {
   "fec_id": "C00933366",
   "name": "POINDEXTER FOR CONGRESS",
-  "fetched_at": "2026-12-02T01:20:18.866121+00:00",
+  "fetched_at": "2026-12-03T06:21:35.647962+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -14,21 +14,21 @@
       "committee_state": "OH",
       "committee_type": "H",
       "committee_type_full": "House",
-      "contribution_refunds": 20425.36,
-      "contributions": 3704289.64,
+      "contribution_refunds": 20435.36,
+      "contributions": 3298522.13,
       "coverage_end_date": "2026-10-14T00:00:00",
       "coverage_start_date": "2025-11-17T00:00:00",
       "cycle": 2026,
-      "disbursements": 2926975.15,
+      "disbursements": 2912525.12,
       "filing_frequency": "Q",
       "filing_frequency_full": "Quarterly filer",
       "first_f1_date": "2026-01-07",
       "first_file_date": "2026-01-07",
-      "individual_contributions": 3301196.18,
-      "individual_itemized_contributions": 2384519.05,
-      "individual_unitemized_contributions": 916677.13,
-      "last_beginning_image_number": "202610229941042772",
-      "last_cash_on_hand_end_period": 793675.2,
+      "individual_contributions": 2905428.67,
+      "individual_itemized_contributions": 1993821.2,
+      "individual_unitemized_contributions": 911607.47,
+      "last_beginning_image_number": "202612019945611217",
+      "last_cash_on_hand_end_period": 795589.32,
       "last_debts_owed_by_committee": 0.0,
       "last_debts_owed_to_committee": 0.0,
       "last_report_type_full": "PRE-GENERAL",
@@ -38,28 +38,164 @@
       "loan_repayments_other_loans": 0.0,
       "loans": 0.0,
       "loans_made_by_candidate": 0.0,
-      "net_contributions": 3683864.28,
-      "net_operating_expenditures": 2897964.57,
+      "net_contributions": 3278086.77,
+      "net_operating_expenditures": 2883504.54,
       "offsets_to_operating_expenditures": 8460.22,
-      "operating_expenditures": 2906424.79,
+      "operating_expenditures": 2891964.76,
       "organization_type": null,
       "organization_type_full": null,
       "other_disbursements": 125.0,
-      "other_political_committee_contributions": 401350.84,
+      "other_political_committee_contributions": 391350.84,
       "other_receipts": 0.49,
       "party_full": "DEMOCRATIC PARTY",
       "political_party_committee_contributions": 322.02,
-      "receipts": 3720150.35,
-      "refunded_individual_contributions": 18025.36,
+      "receipts": 3708114.44,
+      "refunded_individual_contributions": 18035.36,
       "refunded_other_political_committee_contributions": 2400.0,
       "refunded_political_party_committee_contributions": 0.0,
       "transaction_coverage_date": "2026-09-30",
-      "transfers_from_other_authorized_committee": 7400.0,
+      "transfers_from_other_authorized_committee": 401131.6,
       "transfers_to_other_authorized_committee": 0.0,
       "treasurer_name": "DUFOUR, TOM"
     }
   ],
   "filings": [
+    {
+      "additional_bank_names": null,
+      "amendment_chain": [
+        2038123,
+        2051699
+      ],
+      "amendment_indicator": "A",
+      "amendment_version": 1,
+      "bank_depository_city": null,
+      "bank_depository_name": null,
+      "bank_depository_state": null,
+      "bank_depository_street_1": null,
+      "bank_depository_street_2": null,
+      "bank_depository_zip": null,
+      "beginning_image_number": "202612019945611217",
+      "candidate_id": null,
+      "candidate_name": null,
+      "cash_on_hand_beginning_period": 1074417.86,
+      "cash_on_hand_end_period": 795589.32,
+      "committee_id": "C00933366",
+      "committee_name": "POINDEXTER FOR CONGRESS",
+      "committee_type": "H",
+      "coverage_end_date": "2026-10-14",
+      "coverage_start_date": "2026-10-01",
+      "csv_url": "https://docquery.fec.gov/csv/699/2051699.csv",
+      "cycle": 2026,
+      "debts_owed_by_committee": 0.0,
+      "debts_owed_to_committee": 0.0,
+      "document_description": "PRE-GENERAL 2026",
+      "document_type": null,
+      "document_type_full": null,
+      "election_year": null,
+      "ending_image_number": "202612019945611588",
+      "fec_file_id": "FEC-2051699",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2051699.fec",
+      "file_number": 2051699,
+      "form_category": "REPORT",
+      "form_type": "F3",
+      "house_personal_funds": null,
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2051699/",
+      "is_amended": false,
+      "means_filed": "e-file",
+      "most_recent": true,
+      "most_recent_file_number": 2051699,
+      "net_donations": null,
+      "office": "H",
+      "opposition_personal_funds": null,
+      "pages": 372,
+      "party": null,
+      "pdf_url": "https://docquery.fec.gov/pdf/217/202612019945611217/202612019945611217.pdf",
+      "previous_file_number": 2038123,
+      "primary_general_indicator": "P",
+      "receipt_date": "2026-12-01T00:00:00",
+      "report_type": "12G",
+      "report_type_full": "PRE-GENERAL",
+      "report_year": 2026,
+      "request_type": null,
+      "senate_personal_funds": null,
+      "state": null,
+      "sub_id": "4120120261731907062",
+      "total_communication_cost": null,
+      "total_disbursements": 920601.45,
+      "total_independent_expenditures": null,
+      "total_individual_contributions": null,
+      "total_receipts": 641772.91,
+      "treasurer_name": "DUFOUR, THOMAS",
+      "update_date": "2026-12-01"
+    },
+    {
+      "additional_bank_names": null,
+      "amendment_chain": [
+        2025446,
+        2051682
+      ],
+      "amendment_indicator": "A",
+      "amendment_version": 1,
+      "bank_depository_city": null,
+      "bank_depository_name": null,
+      "bank_depository_state": null,
+      "bank_depository_street_1": null,
+      "bank_depository_street_2": null,
+      "bank_depository_zip": null,
+      "beginning_image_number": "202612019945609478",
+      "candidate_id": null,
+      "candidate_name": null,
+      "cash_on_hand_beginning_period": 311790.17,
+      "cash_on_hand_end_period": 1074417.86,
+      "committee_id": "C00933366",
+      "committee_name": "POINDEXTER FOR CONGRESS",
+      "committee_type": "H",
+      "coverage_end_date": "2026-09-30",
+      "coverage_start_date": "2026-07-01",
+      "csv_url": "https://docquery.fec.gov/csv/682/2051682.csv",
+      "cycle": 2026,
+      "debts_owed_by_committee": 0.0,
+      "debts_owed_to_committee": 0.0,
+      "document_description": "OCTOBER QUARTERLY 2026",
+      "document_type": null,
+      "document_type_full": null,
+      "election_year": null,
+      "ending_image_number": "202612019945610857",
+      "fec_file_id": "FEC-2051682",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2051682.fec",
+      "file_number": 2051682,
+      "form_category": "REPORT",
+      "form_type": "F3",
+      "house_personal_funds": null,
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2051682/",
+      "is_amended": false,
+      "means_filed": "e-file",
+      "most_recent": true,
+      "most_recent_file_number": 2051682,
+      "net_donations": null,
+      "office": "H",
+      "opposition_personal_funds": null,
+      "pages": 1380,
+      "party": null,
+      "pdf_url": "https://docquery.fec.gov/pdf/478/202612019945609478/202612019945609478.pdf",
+      "previous_file_number": 2025446,
+      "primary_general_indicator": "P",
+      "receipt_date": "2026-12-01T00:00:00",
+      "report_type": "Q3",
+      "report_type_full": "OCTOBER QUARTERLY",
+      "report_year": 2026,
+      "request_type": null,
+      "senate_personal_funds": null,
+      "state": null,
+      "sub_id": "4120120261731907060",
+      "total_communication_cost": null,
+      "total_disbursements": 1700749.51,
+      "total_independent_expenditures": null,
+      "total_individual_contributions": null,
+      "total_receipts": 2463377.2,
+      "treasurer_name": "DUFOUR, THOMAS",
+      "update_date": "2026-12-01"
+    },
     {
       "additional_bank_names": null,
       "amendment_chain": null,
@@ -265,140 +401,6 @@
       "total_receipts": 386040.05,
       "treasurer_name": "DUFOUR, THOMAS",
       "update_date": "2026-11-11"
-    },
-    {
-      "additional_bank_names": null,
-      "amendment_chain": [
-        2045828
-      ],
-      "amendment_indicator": null,
-      "amendment_version": 0,
-      "bank_depository_city": null,
-      "bank_depository_name": null,
-      "bank_depository_state": null,
-      "bank_depository_street_1": null,
-      "bank_depository_street_2": null,
-      "bank_depository_zip": null,
-      "beginning_image_number": "202611029945310000",
-      "candidate_id": null,
-      "candidate_name": null,
-      "cash_on_hand_beginning_period": null,
-      "cash_on_hand_end_period": null,
-      "committee_id": "C00933366",
-      "committee_name": "POINDEXTER FOR CONGRESS",
-      "committee_type": "H",
-      "coverage_end_date": null,
-      "coverage_start_date": null,
-      "csv_url": "https://docquery.fec.gov/csv/828/2045828.csv",
-      "cycle": 2026,
-      "debts_owed_by_committee": null,
-      "debts_owed_to_committee": null,
-      "document_description": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED 2026",
-      "document_type": null,
-      "document_type_full": null,
-      "election_year": null,
-      "ending_image_number": "202611029945310000",
-      "fec_file_id": "FEC-2045828",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2045828.fec",
-      "file_number": 2045828,
-      "form_category": "NOTICE",
-      "form_type": "F6",
-      "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2045828/",
-      "is_amended": false,
-      "means_filed": "e-file",
-      "most_recent": null,
-      "most_recent_file_number": 2045828,
-      "net_donations": null,
-      "office": "H",
-      "opposition_personal_funds": null,
-      "pages": 1,
-      "party": null,
-      "pdf_url": "https://docquery.fec.gov/pdf/000/202611029945310000/202611029945310000.pdf",
-      "previous_file_number": 2045828,
-      "primary_general_indicator": null,
-      "receipt_date": "2026-11-02T00:00:00",
-      "report_type": null,
-      "report_type_full": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED",
-      "report_year": 2026,
-      "request_type": null,
-      "senate_personal_funds": null,
-      "state": null,
-      "sub_id": "4110220261616159128",
-      "total_communication_cost": null,
-      "total_disbursements": null,
-      "total_independent_expenditures": null,
-      "total_individual_contributions": null,
-      "total_receipts": null,
-      "treasurer_name": "DUFOUR, THOMAS",
-      "update_date": "2026-11-02"
-    },
-    {
-      "additional_bank_names": null,
-      "amendment_chain": [
-        2045473
-      ],
-      "amendment_indicator": null,
-      "amendment_version": 0,
-      "bank_depository_city": null,
-      "bank_depository_name": null,
-      "bank_depository_state": null,
-      "bank_depository_street_1": null,
-      "bank_depository_street_2": null,
-      "bank_depository_zip": null,
-      "beginning_image_number": "202611019945307366",
-      "candidate_id": null,
-      "candidate_name": null,
-      "cash_on_hand_beginning_period": null,
-      "cash_on_hand_end_period": null,
-      "committee_id": "C00933366",
-      "committee_name": "POINDEXTER FOR CONGRESS",
-      "committee_type": "H",
-      "coverage_end_date": null,
-      "coverage_start_date": null,
-      "csv_url": "https://docquery.fec.gov/csv/473/2045473.csv",
-      "cycle": 2026,
-      "debts_owed_by_committee": null,
-      "debts_owed_to_committee": null,
-      "document_description": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED 2026",
-      "document_type": null,
-      "document_type_full": null,
-      "election_year": null,
-      "ending_image_number": "202611019945307369",
-      "fec_file_id": "FEC-2045473",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2045473.fec",
-      "file_number": 2045473,
-      "form_category": "NOTICE",
-      "form_type": "F6",
-      "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2045473/",
-      "is_amended": false,
-      "means_filed": "e-file",
-      "most_recent": null,
-      "most_recent_file_number": 2045473,
-      "net_donations": null,
-      "office": "H",
-      "opposition_personal_funds": null,
-      "pages": 4,
-      "party": null,
-      "pdf_url": "https://docquery.fec.gov/pdf/366/202611019945307366/202611019945307366.pdf",
-      "previous_file_number": 2045473,
-      "primary_general_indicator": null,
-      "receipt_date": "2026-11-01T00:00:00",
-      "report_type": null,
-      "report_type_full": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED",
-      "report_year": 2026,
-      "request_type": null,
-      "senate_personal_funds": null,
-      "state": null,
-      "sub_id": "4110120261616090211",
-      "total_communication_cost": null,
-      "total_disbursements": null,
-      "total_independent_expenditures": null,
-      "total_individual_contributions": null,
-      "total_receipts": null,
-      "treasurer_name": "DUFOUR, THOMAS",
-      "update_date": "2026-11-01"
     }
   ],
   "schedule_a": [
@@ -420,7 +422,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -460,7 +462,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -571,7 +573,7 @@
       "line_number": "11C",
       "line_number_label": "Contributions From Other Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -612,7 +614,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -652,7 +654,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -833,7 +835,7 @@
       "line_number": "11C",
       "line_number_label": "Contributions From Other Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -874,7 +876,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -914,7 +916,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -1095,7 +1097,7 @@
       "line_number": "11C",
       "line_number_label": "Contributions From Other Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -1136,7 +1138,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1176,7 +1178,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -1289,19 +1291,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "WASHINGTON",
+        "designated_agent_first_name": "RYAN",
+        "designated_agent_last_name": "STITZLEIN",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
-        "designated_agent_phone_number": null,
+        "designated_agent_name": "STITZLEIN, RYAN",
+        "designated_agent_phone_number": "2029733000",
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
-        "designated_agent_street2": null,
+        "designated_agent_state": "DC",
+        "designated_agent_street1": "1725 EYE STREET, NW",
+        "designated_agent_street2": "SUITE 900",
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "20006",
         "designation": "B",
         "designation_full": "Lobbyist/Registrant PAC",
         "filing_frequency": "M",
@@ -1354,7 +1356,7 @@
       "line_number": "11C",
       "line_number_label": "Contributions From Other Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -1395,7 +1397,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1435,7 +1437,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -1546,7 +1548,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-06-04",
-        "last_file_date": "2026-10-20",
+        "last_file_date": "2026-12-01",
         "name": "DISTRICT NO. 1-PCD, MARINE ENGINEERS' BENEFICIAL ASSOC. - POLITICAL ACTION FUND (MEBA-PAF)",
         "organization_type": "L",
         "organization_type_full": "Labor Organization",
@@ -1589,7 +1591,7 @@
       "line_number": "11C",
       "line_number_label": "Contributions From Other Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -1630,7 +1632,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1670,7 +1672,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -1790,7 +1792,7 @@
       "line_number": "11C",
       "line_number_label": "Contributions From Other Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -1831,7 +1833,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1871,7 +1873,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -1991,7 +1993,7 @@
       "line_number": "11C",
       "line_number_label": "Contributions From Other Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -2032,7 +2034,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2072,7 +2074,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -2211,7 +2213,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -2252,7 +2254,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2292,7 +2294,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -2431,7 +2433,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -2472,7 +2474,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2512,7 +2514,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -2567,7 +2569,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -2608,7 +2610,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2648,7 +2650,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -2781,7 +2783,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -2822,7 +2824,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2862,7 +2864,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -3001,7 +3003,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -3042,7 +3044,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3082,7 +3084,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -3221,7 +3223,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -3262,7 +3264,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3302,7 +3304,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -3441,7 +3443,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -3482,7 +3484,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3522,7 +3524,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -3661,7 +3663,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -3702,7 +3704,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3742,7 +3744,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -3881,7 +3883,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -3922,7 +3924,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3962,7 +3964,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -4101,7 +4103,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -4142,7 +4144,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4182,7 +4184,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -4321,7 +4323,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -4362,7 +4364,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4402,7 +4404,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -4541,7 +4543,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -4582,7 +4584,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4622,7 +4624,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -4728,7 +4730,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -4769,7 +4771,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4809,7 +4811,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -4915,7 +4917,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -4956,7 +4958,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4996,7 +4998,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -5135,7 +5137,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -5176,7 +5178,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5216,7 +5218,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -5355,7 +5357,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -5396,7 +5398,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5436,7 +5438,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -5542,7 +5544,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -5583,7 +5585,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5623,7 +5625,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -5729,7 +5731,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -5770,7 +5772,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5810,7 +5812,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -5865,7 +5867,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -5906,7 +5908,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5946,7 +5948,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -6085,7 +6087,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -6126,7 +6128,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6166,7 +6168,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -6305,7 +6307,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -6346,7 +6348,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6386,7 +6388,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -6441,7 +6443,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -6482,7 +6484,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6522,7 +6524,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -6628,7 +6630,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -6669,7 +6671,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6709,7 +6711,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -6815,7 +6817,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -6856,7 +6858,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6896,7 +6898,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -7002,7 +7004,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -7043,7 +7045,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7083,7 +7085,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -7222,7 +7224,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -7263,7 +7265,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7303,7 +7305,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -7442,7 +7444,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -7483,7 +7485,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7523,7 +7525,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -7662,7 +7664,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -7703,7 +7705,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7743,7 +7745,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -7882,7 +7884,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -7923,7 +7925,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7963,7 +7965,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -8102,7 +8104,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -8143,7 +8145,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8183,7 +8185,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -8322,7 +8324,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -8363,7 +8365,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8403,7 +8405,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -8542,7 +8544,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -8583,7 +8585,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8623,7 +8625,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -8762,7 +8764,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -8803,7 +8805,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8843,7 +8845,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -8982,7 +8984,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -9023,7 +9025,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9063,7 +9065,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -9202,7 +9204,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -9243,7 +9245,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9283,7 +9285,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -9338,7 +9340,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -9379,7 +9381,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9419,7 +9421,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -9525,7 +9527,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -9566,7 +9568,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9606,7 +9608,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -9745,7 +9747,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -9786,7 +9788,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9826,7 +9828,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -9965,7 +9967,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -10006,7 +10008,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10046,7 +10048,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -10185,7 +10187,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -10226,7 +10228,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10266,7 +10268,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -10405,7 +10407,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -10446,7 +10448,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10486,7 +10488,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -10625,7 +10627,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "NOTE: ABOVE CONTRIBUTION EARMARKED THROUGH THIS ORGANIZATION.",
@@ -10666,7 +10668,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10706,7 +10708,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -10845,7 +10847,7 @@
       "line_number": "11AI",
       "line_number_label": "Contributions From Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:28:16",
+      "load_date": "2026-12-02T03:06:39",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* EARMARKED CONTRIBUTION: SEE BELOW",
@@ -10892,7 +10894,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10932,7 +10934,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -10970,7 +10972,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -11027,7 +11029,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11067,7 +11069,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -11105,7 +11107,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -11162,7 +11164,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11202,7 +11204,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -11240,7 +11242,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -11297,7 +11299,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11337,7 +11339,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -11375,7 +11377,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -11483,7 +11485,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11523,7 +11525,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -11561,7 +11563,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -11669,7 +11671,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11709,7 +11711,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -11747,7 +11749,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -11804,7 +11806,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11844,7 +11846,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -11882,7 +11884,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -11939,7 +11941,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11979,7 +11981,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -12017,7 +12019,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -12125,7 +12127,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12165,7 +12167,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -12203,7 +12205,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -12260,7 +12262,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12300,7 +12302,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -12338,7 +12340,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -12479,7 +12481,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12519,7 +12521,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -12557,7 +12559,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -12614,7 +12616,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12654,7 +12656,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -12692,7 +12694,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -12749,7 +12751,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12789,7 +12791,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -12827,7 +12829,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -12884,7 +12886,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12924,7 +12926,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -12962,7 +12964,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* IN-KIND RECEIVED",
@@ -13082,7 +13084,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13122,7 +13124,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -13160,7 +13162,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* IN-KIND RECEIVED",
@@ -13280,7 +13282,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13320,7 +13322,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -13358,7 +13360,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -13415,7 +13417,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13455,7 +13457,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -13493,7 +13495,7 @@
       "line_number": "20A",
       "line_number_label": "Refunds of Contributions to Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -13550,7 +13552,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13590,7 +13592,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -13628,7 +13630,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -13748,7 +13750,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13788,7 +13790,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -13826,7 +13828,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": "* IN-KIND RECEIVED",
@@ -13946,7 +13948,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13986,7 +13988,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14024,7 +14026,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -14081,7 +14083,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14121,7 +14123,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14159,7 +14161,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -14216,7 +14218,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14256,7 +14258,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14294,7 +14296,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -14351,7 +14353,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14391,7 +14393,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14429,7 +14431,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -14486,7 +14488,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14526,7 +14528,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14564,7 +14566,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -14621,7 +14623,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14661,7 +14663,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14699,7 +14701,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -14756,7 +14758,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14796,7 +14798,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14834,7 +14836,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -14891,7 +14893,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14931,7 +14933,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -14969,7 +14971,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -15026,7 +15028,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15066,7 +15068,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -15104,7 +15106,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -15161,7 +15163,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15201,7 +15203,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -15239,7 +15241,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -15296,7 +15298,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15336,7 +15338,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -15374,7 +15376,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -15431,7 +15433,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15471,7 +15473,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -15509,7 +15511,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -15566,7 +15568,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15606,7 +15608,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -15644,7 +15646,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -15701,7 +15703,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15741,7 +15743,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -15779,7 +15781,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -15836,7 +15838,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15876,7 +15878,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -15914,7 +15916,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -15971,7 +15973,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16011,7 +16013,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16049,7 +16051,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -16106,7 +16108,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16146,7 +16148,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16184,7 +16186,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -16241,7 +16243,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16281,7 +16283,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16319,7 +16321,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -16376,7 +16378,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16416,7 +16418,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16454,7 +16456,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -16511,7 +16513,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16551,7 +16553,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16589,7 +16591,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -16646,7 +16648,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16686,7 +16688,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16724,7 +16726,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -16781,7 +16783,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16821,7 +16823,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16859,7 +16861,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -16916,7 +16918,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16956,7 +16958,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -16994,7 +16996,7 @@
       "line_number": "20A",
       "line_number_label": "Refunds of Contributions to Individuals/Persons Other Than Political Committees",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -17051,7 +17053,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17091,7 +17093,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -17129,7 +17131,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -17186,7 +17188,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17226,7 +17228,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -17264,7 +17266,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": null,
       "memo_code_full": null,
       "memo_text": null,
@@ -17321,7 +17323,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17361,7 +17363,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -17399,7 +17401,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -17456,7 +17458,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17496,7 +17498,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -17534,7 +17536,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -17591,7 +17593,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17631,7 +17633,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -17669,7 +17671,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -17726,7 +17728,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17766,7 +17768,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -17804,7 +17806,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -17861,7 +17863,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17901,7 +17903,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -17939,7 +17941,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",
@@ -17996,7 +17998,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -18036,7 +18038,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-11-13",
-        "last_file_date": "2026-11-22",
+        "last_file_date": "2026-12-01",
         "name": "POINDEXTER FOR CONGRESS",
         "organization_type": null,
         "organization_type_full": null,
@@ -18074,7 +18076,7 @@
       "line_number": "17",
       "line_number_label": "Operating Expenditures",
       "link_id": 4101520261612460832,
-      "load_date": "2026-11-21T03:30:35",
+      "load_date": "2026-12-02T02:51:16",
       "memo_code": "X",
       "memo_code_full": null,
       "memo_text": "*",

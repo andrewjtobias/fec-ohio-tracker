@@ -1,7 +1,7 @@
 {
   "fec_id": "H2OH16051",
   "name": "MILLER, MAX",
-  "fetched_at": "2026-12-02T01:19:33.524266+00:00",
+  "fetched_at": "2026-12-03T06:20:52.685904+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -49,7 +49,7 @@
       "refunded_other_political_committee_contributions": 0.0,
       "refunded_political_party_committee_contributions": 2000.0,
       "total_offsets_to_operating_expenditures": 0.0,
-      "transaction_coverage_date": "2026-06-30T00:00:00",
+      "transaction_coverage_date": "2026-09-30T00:00:00",
       "transfers_from_other_authorized_committee": 559497.69,
       "transfers_to_other_authorized_committee": 0.0
     }
@@ -446,7 +446,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -584,7 +584,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -728,7 +728,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -872,7 +872,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1016,7 +1016,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1160,7 +1160,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1298,7 +1298,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1460,7 +1460,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1607,7 +1607,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1754,7 +1754,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1913,7 +1913,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2057,7 +2057,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2198,7 +2198,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2339,7 +2339,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2483,7 +2483,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2630,7 +2630,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2789,7 +2789,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2948,7 +2948,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3107,7 +3107,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3269,7 +3269,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3413,7 +3413,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3557,7 +3557,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3716,7 +3716,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3854,7 +3854,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3992,7 +3992,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4130,7 +4130,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4268,7 +4268,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4412,7 +4412,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4571,7 +4571,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4730,7 +4730,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4892,7 +4892,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5054,7 +5054,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5192,7 +5192,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5330,7 +5330,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5468,7 +5468,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5606,7 +5606,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5744,7 +5744,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5882,7 +5882,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6095,7 +6095,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6233,7 +6233,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6380,7 +6380,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6542,7 +6542,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6686,7 +6686,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6845,7 +6845,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7004,7 +7004,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7163,7 +7163,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7322,7 +7322,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7481,7 +7481,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7643,7 +7643,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7784,7 +7784,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7820,19 +7820,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7925,7 +7925,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8063,7 +8063,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8201,7 +8201,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8339,7 +8339,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8477,7 +8477,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8615,7 +8615,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8828,7 +8828,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8990,7 +8990,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9137,7 +9137,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9284,7 +9284,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9428,7 +9428,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9572,7 +9572,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9731,7 +9731,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9890,7 +9890,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10049,7 +10049,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10208,7 +10208,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10346,7 +10346,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10508,7 +10508,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10544,19 +10544,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -10649,7 +10649,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10793,7 +10793,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10937,7 +10937,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11075,7 +11075,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11222,7 +11222,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11360,7 +11360,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11498,7 +11498,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11660,7 +11660,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11801,7 +11801,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11939,7 +11939,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12080,7 +12080,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12293,7 +12293,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12431,7 +12431,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12569,7 +12569,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12710,7 +12710,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12851,7 +12851,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12992,7 +12992,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13130,7 +13130,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13268,7 +13268,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13406,7 +13406,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13547,7 +13547,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13688,7 +13688,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13829,7 +13829,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13970,7 +13970,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14111,7 +14111,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14249,7 +14249,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14387,7 +14387,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14525,7 +14525,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14663,7 +14663,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14804,7 +14804,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14942,7 +14942,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15083,7 +15083,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15221,7 +15221,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15359,7 +15359,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15521,7 +15521,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15557,19 +15557,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -15662,7 +15662,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15698,19 +15698,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -15803,7 +15803,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15965,7 +15965,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16127,7 +16127,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16265,7 +16265,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16427,7 +16427,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16574,7 +16574,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16736,7 +16736,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16898,7 +16898,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17060,7 +17060,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17207,7 +17207,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17369,7 +17369,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17531,7 +17531,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17693,7 +17693,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17748,7 +17748,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-07-22",
-        "last_file_date": "2026-11-01",
+        "last_file_date": "2026-12-01",
         "name": "BATTLEGROUND ALLIANCE PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -17831,7 +17831,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17993,7 +17993,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18155,7 +18155,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18317,7 +18317,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18479,7 +18479,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18641,7 +18641,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18803,7 +18803,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18965,7 +18965,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19127,7 +19127,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19289,7 +19289,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19451,7 +19451,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36045,
+        "idx": 36046,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19612,7 +19612,168 @@
       "spent": 2403262.7,
       "transfers": null,
       "cash_on_hand": 122835.22,
-      "top_donors": []
+      "top_donors": [
+        {
+          "name": "MILLER, MAX",
+          "amount": 500000.0,
+          "date": "2026-08-21",
+          "employer": "INTELLIGENCE PAYMENT NETWORKS",
+          "city": "BAY VILLAGE",
+          "state": "OH"
+        },
+        {
+          "name": "MILLER, MAX",
+          "amount": 500000.0,
+          "date": "2026-08-11",
+          "employer": "INTELLIGENCE PAYMENT NETWORKS",
+          "city": "BAY VILLAGE",
+          "state": "OH"
+        },
+        {
+          "name": "WINRED",
+          "amount": 9310.81,
+          "date": "2026-07-26",
+          "employer": null,
+          "city": "CHEYENNE",
+          "state": "WY"
+        },
+        {
+          "name": "WINRED",
+          "amount": 8202.99,
+          "date": "2026-08-02",
+          "employer": null,
+          "city": "CHEYENNE",
+          "state": "WY"
+        },
+        {
+          "name": "WINRED",
+          "amount": 7724.51,
+          "date": "2026-07-20",
+          "employer": null,
+          "city": "CHEYENNE",
+          "state": "WY"
+        },
+        {
+          "name": "WINRED",
+          "amount": 7712.87,
+          "date": "2026-08-30",
+          "employer": null,
+          "city": "CHEYENNE",
+          "state": "WY"
+        },
+        {
+          "name": "WINRED",
+          "amount": 7589.87,
+          "date": "2026-07-12",
+          "employer": null,
+          "city": "CHEYENNE",
+          "state": "WY"
+        },
+        {
+          "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+          "amount": 5000.0,
+          "date": "2026-09-17",
+          "employer": null,
+          "city": "ATHENS",
+          "state": "GA"
+        },
+        {
+          "name": "RAPTOR PAC",
+          "amount": 5000.0,
+          "date": "2026-07-30",
+          "employer": null,
+          "city": "MIDLAND",
+          "state": "TX"
+        },
+        {
+          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL POLITICAL ACTION COMMIT",
+          "amount": 5000.0,
+          "date": "2026-07-30",
+          "employer": null,
+          "city": "WASHINGTON",
+          "state": "DC"
+        },
+        {
+          "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES PAC",
+          "amount": 5000.0,
+          "date": "2026-07-30",
+          "employer": null,
+          "city": "ALEXANDRIA",
+          "state": "VA"
+        },
+        {
+          "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION PAC",
+          "amount": 5000.0,
+          "date": "2026-07-12",
+          "employer": null,
+          "city": "TYSONS",
+          "state": "VA"
+        },
+        {
+          "name": "FIRST IN FREEDOM PAC",
+          "amount": 5000.0,
+          "date": "2026-09-30",
+          "employer": null,
+          "city": "ATHENS",
+          "state": "GA"
+        },
+        {
+          "name": "EUREKA POLITICAL ACTION COMMITTEE",
+          "amount": 5000.0,
+          "date": "2026-09-17",
+          "employer": null,
+          "city": "BETHESDA",
+          "state": "MD"
+        },
+        {
+          "name": "D.R.I.V.E. - DEMOCRAT REPUBLICAN INDEPENDENT VOTER EDUCATI",
+          "amount": 5000.0,
+          "date": "2026-07-30",
+          "employer": null,
+          "city": "WASHINGTON",
+          "state": "DC"
+        },
+        {
+          "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
+          "amount": 5000.0,
+          "date": "2026-07-30",
+          "employer": null,
+          "city": "HUDSON",
+          "state": "WI"
+        },
+        {
+          "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "amount": 5000.0,
+          "date": "2026-07-30",
+          "employer": null,
+          "city": "ALEXANDRIA",
+          "state": "VA"
+        },
+        {
+          "name": "SIMON, KATIE",
+          "amount": 5000.0,
+          "date": "2026-08-21",
+          "employer": "NONE",
+          "city": "MADISON",
+          "state": "WI"
+        },
+        {
+          "name": "WINRED",
+          "amount": 4129.94,
+          "date": "2026-08-16",
+          "employer": null,
+          "city": "CHEYENNE",
+          "state": "WY"
+        },
+        {
+          "name": "WINRED",
+          "amount": 3637.13,
+          "date": "2026-09-13",
+          "employer": null,
+          "city": "CHEYENNE",
+          "state": "WY"
+        }
+      ]
     },
     {
       "label": "July Quarterly 2026",

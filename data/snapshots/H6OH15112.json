@@ -1,7 +1,7 @@
 {
   "fec_id": "H6OH15112",
   "name": "LEONARD, DON RALPH",
-  "fetched_at": "2026-12-02T01:20:29.983776+00:00",
+  "fetched_at": "2026-12-03T06:21:54.883995+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -49,7 +49,7 @@
       "refunded_other_political_committee_contributions": 1500.0,
       "refunded_political_party_committee_contributions": 0.0,
       "total_offsets_to_operating_expenditures": 0.0,
-      "transaction_coverage_date": "2026-06-30T00:00:00",
+      "transaction_coverage_date": "2026-09-30T00:00:00",
       "transfers_from_other_authorized_committee": 172937.66,
       "transfers_to_other_authorized_committee": 0.0
     }
@@ -415,7 +415,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -470,7 +470,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -553,7 +553,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -608,7 +608,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -691,7 +691,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -746,7 +746,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -829,7 +829,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -884,7 +884,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -967,7 +967,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -1022,7 +1022,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1105,7 +1105,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -1160,7 +1160,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1243,7 +1243,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -1298,7 +1298,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1381,7 +1381,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -1519,7 +1519,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -1657,7 +1657,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -1795,7 +1795,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -1850,7 +1850,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1933,7 +1933,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -1988,7 +1988,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -2071,7 +2071,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -2126,7 +2126,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -2209,7 +2209,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -2264,7 +2264,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -2347,7 +2347,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -2402,7 +2402,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -2485,7 +2485,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -2623,7 +2623,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -2761,7 +2761,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -2899,7 +2899,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -3037,7 +3037,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -3175,7 +3175,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -3319,7 +3319,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -3466,7 +3466,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -3613,7 +3613,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -3760,7 +3760,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -3898,7 +3898,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -3953,7 +3953,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -4036,7 +4036,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -4091,7 +4091,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -4174,7 +4174,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -4229,7 +4229,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -4312,7 +4312,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -4367,7 +4367,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -4450,7 +4450,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -4588,7 +4588,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -4726,7 +4726,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -4867,7 +4867,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -5026,7 +5026,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -5173,7 +5173,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -5314,7 +5314,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -5452,7 +5452,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -5590,7 +5590,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -5728,7 +5728,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -5866,7 +5866,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -6007,7 +6007,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -6148,7 +6148,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -6307,7 +6307,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -6445,7 +6445,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -6583,7 +6583,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -6724,7 +6724,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -6862,7 +6862,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -6917,7 +6917,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -7000,7 +7000,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -7055,7 +7055,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -7138,7 +7138,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -7285,7 +7285,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -7432,7 +7432,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -7579,7 +7579,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -7717,7 +7717,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -7855,7 +7855,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -7993,7 +7993,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -8131,7 +8131,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -8281,7 +8281,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -8428,7 +8428,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -8575,7 +8575,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -8716,7 +8716,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -8875,7 +8875,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -9034,7 +9034,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -9172,7 +9172,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -9316,7 +9316,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -9466,7 +9466,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -9607,7 +9607,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -9745,7 +9745,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -9883,7 +9883,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -10027,7 +10027,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -10165,7 +10165,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -10303,7 +10303,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -10450,7 +10450,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -10588,7 +10588,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -10726,7 +10726,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -10864,7 +10864,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -11002,7 +11002,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -11152,7 +11152,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -11290,7 +11290,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -11428,7 +11428,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -11566,7 +11566,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -11704,7 +11704,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -11842,7 +11842,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -11980,7 +11980,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -12121,7 +12121,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -12271,7 +12271,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -12418,7 +12418,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -12565,7 +12565,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -12703,7 +12703,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -12841,7 +12841,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -13003,7 +13003,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -13165,7 +13165,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -13327,7 +13327,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -13465,7 +13465,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -13603,7 +13603,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -13741,7 +13741,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -13882,7 +13882,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -14023,7 +14023,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -14099,7 +14099,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2023-07-11",
-        "last_file_date": "2026-10-29",
+        "last_file_date": "2026-12-01",
         "name": "DEFENDING MAIN STREET SUPERPAC INC.",
         "organization_type": null,
         "organization_type_full": null,
@@ -14182,7 +14182,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -14258,7 +14258,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2023-07-11",
-        "last_file_date": "2026-10-29",
+        "last_file_date": "2026-12-01",
         "name": "DEFENDING MAIN STREET SUPERPAC INC.",
         "organization_type": null,
         "organization_type_full": null,
@@ -14341,7 +14341,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -14482,7 +14482,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -14623,7 +14623,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -14770,7 +14770,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -14917,7 +14917,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -15058,7 +15058,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -15196,7 +15196,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -15334,7 +15334,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -15472,7 +15472,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -15622,7 +15622,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -15772,7 +15772,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -15916,7 +15916,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -16054,7 +16054,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -16192,7 +16192,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -16330,7 +16330,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -16474,7 +16474,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -16624,7 +16624,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -16774,7 +16774,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -16915,7 +16915,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -17056,7 +17056,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -17197,7 +17197,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -17341,7 +17341,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -17488,7 +17488,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -17635,7 +17635,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -17782,7 +17782,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -17929,7 +17929,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -18076,7 +18076,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -18220,7 +18220,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -18358,7 +18358,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -18496,7 +18496,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -18637,7 +18637,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -18778,7 +18778,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -18919,7 +18919,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -19060,7 +19060,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON RALPH",
@@ -19201,7 +19201,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -19342,7 +19342,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -19483,7 +19483,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -19624,7 +19624,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",
@@ -19765,7 +19765,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH15112",
-        "idx": 74006,
+        "idx": 74007,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DON",

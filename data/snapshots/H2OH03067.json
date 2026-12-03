@@ -1,7 +1,7 @@
 {
   "fec_id": "H2OH03067",
   "name": "TURNER, MICHAEL R",
-  "fetched_at": "2026-12-02T01:20:24.585210+00:00",
+  "fetched_at": "2026-12-03T06:21:39.197398+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -49,7 +49,7 @@
       "refunded_other_political_committee_contributions": 0.0,
       "refunded_political_party_committee_contributions": 0.0,
       "total_offsets_to_operating_expenditures": 0.0,
-      "transaction_coverage_date": "2026-06-30T00:00:00",
+      "transaction_coverage_date": "2026-09-30T00:00:00",
       "transfers_from_other_authorized_committee": 121761.36,
       "transfers_to_other_authorized_committee": 0.0
     }
@@ -466,7 +466,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -521,7 +521,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -604,7 +604,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -742,7 +742,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -880,7 +880,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -935,7 +935,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1018,7 +1018,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1156,7 +1156,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1294,7 +1294,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1432,7 +1432,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1570,7 +1570,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -1708,7 +1708,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1846,7 +1846,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1984,7 +1984,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -2122,7 +2122,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -2260,7 +2260,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -2422,7 +2422,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -2560,7 +2560,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -2719,7 +2719,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -2860,7 +2860,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -3001,7 +3001,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -3139,7 +3139,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -3277,7 +3277,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3436,7 +3436,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3595,7 +3595,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3754,7 +3754,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3913,7 +3913,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -4072,7 +4072,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R",
@@ -4216,7 +4216,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4354,7 +4354,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4492,7 +4492,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4630,7 +4630,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -4789,7 +4789,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4927,7 +4927,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5086,7 +5086,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5245,7 +5245,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -5383,7 +5383,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R",
@@ -5527,7 +5527,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5686,7 +5686,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5845,7 +5845,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -6004,7 +6004,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6142,7 +6142,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6286,7 +6286,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -6445,7 +6445,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -6604,7 +6604,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6742,7 +6742,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6880,7 +6880,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7039,7 +7039,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7198,7 +7198,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7357,7 +7357,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7516,7 +7516,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7675,7 +7675,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -7816,7 +7816,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7975,7 +7975,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8134,7 +8134,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8293,7 +8293,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8452,7 +8452,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8611,7 +8611,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8770,7 +8770,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8929,7 +8929,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -9088,7 +9088,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9229,7 +9229,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -9367,7 +9367,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9505,7 +9505,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9646,7 +9646,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9787,7 +9787,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9925,7 +9925,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10066,7 +10066,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10207,7 +10207,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10345,7 +10345,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10486,7 +10486,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10627,7 +10627,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10765,7 +10765,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10903,7 +10903,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11044,7 +11044,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11185,7 +11185,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11323,7 +11323,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11464,7 +11464,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11605,7 +11605,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11746,7 +11746,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11884,7 +11884,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12022,7 +12022,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12160,7 +12160,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12298,7 +12298,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12439,7 +12439,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12580,7 +12580,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12721,7 +12721,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12859,7 +12859,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13000,7 +13000,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13141,7 +13141,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -13196,7 +13196,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -13279,7 +13279,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13420,7 +13420,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13561,7 +13561,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13699,7 +13699,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MIKE",
@@ -13837,7 +13837,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MIKE",
@@ -13975,7 +13975,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -14113,7 +14113,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -14251,7 +14251,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14306,7 +14306,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -14389,7 +14389,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14444,7 +14444,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -14527,7 +14527,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14582,7 +14582,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -14665,7 +14665,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14720,7 +14720,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -14803,7 +14803,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14858,7 +14858,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -14941,7 +14941,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35483,
+        "idx": 35484,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14996,7 +14996,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-07-22",
-        "last_file_date": "2026-11-01",
+        "last_file_date": "2026-12-01",
         "name": "BATTLEGROUND ALLIANCE PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -15090,7 +15090,168 @@
       "spent": 309443.8,
       "transfers": null,
       "cash_on_hand": 588341.58,
-      "top_donors": []
+      "top_donors": [
+        {
+          "name": "WINRED",
+          "amount": 7000.0,
+          "date": "2026-08-17",
+          "employer": null,
+          "city": "ARLINGTON",
+          "state": "VA"
+        },
+        {
+          "name": "SOIN, VISHAL MR.",
+          "amount": 7000.0,
+          "date": "2026-08-13",
+          "employer": "SOIN",
+          "city": "BEAVERCREEK",
+          "state": "OH"
+        },
+        {
+          "name": "WINRED",
+          "amount": 7000.0,
+          "date": "2026-08-17",
+          "employer": null,
+          "city": "ARLINGTON",
+          "state": "VA"
+        },
+        {
+          "name": "SCHAR, MARTHA",
+          "amount": 7000.0,
+          "date": "2026-08-09",
+          "employer": "NONE",
+          "city": "PALM BEACH",
+          "state": "FL"
+        },
+        {
+          "name": "WINRED",
+          "amount": 7000.0,
+          "date": "2026-08-03",
+          "employer": null,
+          "city": "ARLINGTON",
+          "state": "VA"
+        },
+        {
+          "name": "ROSE, MARY MRS.",
+          "amount": 7000.0,
+          "date": "2026-07-29",
+          "employer": "NONE",
+          "city": "SPRINGBORO",
+          "state": "OH"
+        },
+        {
+          "name": "MORGAN, SAMUEL T. MR.",
+          "amount": 7000.0,
+          "date": "2026-08-14",
+          "employer": "EGI",
+          "city": "DAYTON",
+          "state": "OH"
+        },
+        {
+          "name": "WINRED",
+          "amount": 7000.0,
+          "date": "2026-08-17",
+          "employer": null,
+          "city": "ARLINGTON",
+          "state": "VA"
+        },
+        {
+          "name": "MCGOHAN, SCOTT MR.",
+          "amount": 7000.0,
+          "date": "2026-08-07",
+          "employer": "ONE MORNING",
+          "city": "SPRINGBORO",
+          "state": "OH"
+        },
+        {
+          "name": "WINRED",
+          "amount": 7000.0,
+          "date": "2026-08-17",
+          "employer": null,
+          "city": "ARLINGTON",
+          "state": "VA"
+        },
+        {
+          "name": "HABER, IRWIN G.",
+          "amount": 7000.0,
+          "date": "2026-08-12",
+          "employer": "THE PDI GROUP",
+          "city": "CHAGRIN FALLS",
+          "state": "OH"
+        },
+        {
+          "name": "RADIANCE TECHNOLOGIES, INC. PAC",
+          "amount": 5000.0,
+          "date": "2026-09-24",
+          "employer": null,
+          "city": "HUNTSVILLE",
+          "state": "AL"
+        },
+        {
+          "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS PAC",
+          "amount": 5000.0,
+          "date": "2026-07-17",
+          "employer": null,
+          "city": "WASHINGTON",
+          "state": "DC"
+        },
+        {
+          "name": "SPACE EXPLORATION TECHNOLOGIES CORPORATION PAC",
+          "amount": 5000.0,
+          "date": "2026-08-18",
+          "employer": null,
+          "city": "WASHINGTON",
+          "state": "DC"
+        },
+        {
+          "name": "REALTORS PAC",
+          "amount": 5000.0,
+          "date": "2026-09-11",
+          "employer": null,
+          "city": "CHICAGO",
+          "state": "IL"
+        },
+        {
+          "name": "RAPTOR PAC",
+          "amount": 5000.0,
+          "date": "2026-09-26",
+          "employer": null,
+          "city": "MIDLAND",
+          "state": "TX"
+        },
+        {
+          "name": "PEOPLE FOR ENTERPRISE TRADE AND ECONOMIC GROWTH (PETE PAC)",
+          "amount": 5000.0,
+          "date": "2026-09-17",
+          "employer": null,
+          "city": "DULLES",
+          "state": "VA"
+        },
+        {
+          "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION PAC",
+          "amount": 5000.0,
+          "date": "2026-09-10",
+          "employer": null,
+          "city": "TYSONS",
+          "state": "VA"
+        },
+        {
+          "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+          "amount": 5000.0,
+          "date": "2026-09-26",
+          "employer": null,
+          "city": "WASHINGTON",
+          "state": "DC"
+        },
+        {
+          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS &",
+          "amount": 5000.0,
+          "date": "2026-09-12",
+          "employer": null,
+          "city": "UPPER MARLBORO",
+          "state": "MD"
+        }
+      ]
     },
     {
       "label": "July Quarterly 2026",

@@ -1,31 +1,31 @@
 {
   "fec_id": "H6OH07168",
   "name": "POINDEXTER, BRIAN",
-  "fetched_at": "2026-12-02T01:20:06.747088+00:00",
+  "fetched_at": "2026-12-03T06:21:26.085828+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
       "candidate_contribution": 1420.6,
       "candidate_election_year": 2026,
       "candidate_id": "H6OH07168",
-      "contribution_refunds": 20425.36,
-      "contributions": 3704289.64,
+      "contribution_refunds": 20435.36,
+      "contributions": 3298522.13,
       "coverage_end_date": "2026-10-14T00:00:00",
       "coverage_start_date": "2025-11-17T00:00:00",
       "cycle": 2026,
-      "disbursements": 2926975.15,
+      "disbursements": 2912525.12,
       "election_full": false,
       "exempt_legal_accounting_disbursement": 0.0,
       "federal_funds": 0.0,
       "fundraising_disbursements": 0.0,
-      "individual_contributions": 3301196.18,
-      "individual_itemized_contributions": 2384519.05,
-      "individual_unitemized_contributions": 916677.13,
-      "last_beginning_image_number": "202610229941042772",
-      "last_cash_on_hand_end_period": 793675.2,
+      "individual_contributions": 2905428.67,
+      "individual_itemized_contributions": 1993821.2,
+      "individual_unitemized_contributions": 911607.47,
+      "last_beginning_image_number": "202612019945611217",
+      "last_cash_on_hand_end_period": 795589.32,
       "last_debts_owed_by_committee": 0.0,
       "last_debts_owed_to_committee": 0.0,
-      "last_net_contributions": 647443.28,
+      "last_net_contributions": 506572.91,
       "last_net_operating_expenditures": 920601.45,
       "last_report_type_full": "PRE-GENERAL",
       "last_report_year": 2026,
@@ -34,23 +34,23 @@
       "loan_repayments_other_loans": 0.0,
       "loans": 0.0,
       "loans_made_by_candidate": 0.0,
-      "net_contributions": 3683864.28,
-      "net_operating_expenditures": 2897964.57,
+      "net_contributions": 3278086.77,
+      "net_operating_expenditures": 2883504.54,
       "offsets_to_fundraising_expenditures": 0.0,
       "offsets_to_legal_accounting": 0.0,
       "offsets_to_operating_expenditures": 8460.22,
-      "operating_expenditures": 2906424.79,
+      "operating_expenditures": 2891964.76,
       "other_disbursements": 125.0,
-      "other_political_committee_contributions": 401350.84,
+      "other_political_committee_contributions": 391350.84,
       "other_receipts": 0.49,
       "political_party_committee_contributions": 322.02,
-      "receipts": 3720150.35,
-      "refunded_individual_contributions": 18025.36,
+      "receipts": 3708114.44,
+      "refunded_individual_contributions": 18035.36,
       "refunded_other_political_committee_contributions": 2400.0,
       "refunded_political_party_committee_contributions": 0.0,
       "total_offsets_to_operating_expenditures": 0.0,
       "transaction_coverage_date": "2026-09-30T00:00:00",
-      "transfers_from_other_authorized_committee": 7400.0,
+      "transfers_from_other_authorized_committee": 401131.6,
       "transfers_to_other_authorized_committee": 0.0
     }
   ],
@@ -276,6 +276,75 @@
       "amendment_chain": [
         1931142,
         2006146,
+        2015522
+      ],
+      "amendment_indicator": "A",
+      "amendment_version": 2,
+      "bank_depository_city": null,
+      "bank_depository_name": null,
+      "bank_depository_state": null,
+      "bank_depository_street_1": null,
+      "bank_depository_street_2": null,
+      "bank_depository_zip": null,
+      "beginning_image_number": "202609299908491085",
+      "candidate_id": "H6OH07168",
+      "candidate_name": "POINDEXTER, BRIAN",
+      "cash_on_hand_beginning_period": null,
+      "cash_on_hand_end_period": null,
+      "committee_id": "H6OH07168",
+      "committee_name": null,
+      "committee_type": null,
+      "coverage_end_date": null,
+      "coverage_start_date": null,
+      "csv_url": "https://docquery.fec.gov/csv/522/2015522.csv",
+      "cycle": 2026,
+      "debts_owed_by_committee": null,
+      "debts_owed_to_committee": null,
+      "document_description": "Statement of Candidacy 2026",
+      "document_type": null,
+      "document_type_full": null,
+      "election_year": 2026,
+      "ending_image_number": "202609299908491086",
+      "fec_file_id": "FEC-2015522",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2015522.fec",
+      "file_number": 2015522,
+      "form_category": "STATEMENT",
+      "form_type": "F2",
+      "house_personal_funds": null,
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/H6OH07168/2015522/",
+      "is_amended": true,
+      "means_filed": "e-file",
+      "most_recent": false,
+      "most_recent_file_number": 2048711,
+      "net_donations": null,
+      "office": "H",
+      "opposition_personal_funds": null,
+      "pages": 2,
+      "party": "DEM",
+      "pdf_url": "https://docquery.fec.gov/pdf/085/202609299908491085/202609299908491085.pdf",
+      "previous_file_number": 2006146,
+      "primary_general_indicator": null,
+      "receipt_date": "2026-09-29T00:00:00",
+      "report_type": null,
+      "report_type_full": null,
+      "report_year": 2026,
+      "request_type": null,
+      "senate_personal_funds": null,
+      "state": "OH",
+      "sub_id": "4092920261599760003",
+      "total_communication_cost": null,
+      "total_disbursements": null,
+      "total_independent_expenditures": null,
+      "total_individual_contributions": null,
+      "total_receipts": null,
+      "treasurer_name": "POINDEXTER, BRIAN",
+      "update_date": "2026-09-29"
+    },
+    {
+      "additional_bank_names": null,
+      "amendment_chain": [
+        1931142,
+        2006146,
         2015522,
         2015547
       ],
@@ -340,75 +409,6 @@
       "total_receipts": null,
       "treasurer_name": "POINDEXTER, BRIAN",
       "update_date": "2026-09-29"
-    },
-    {
-      "additional_bank_names": null,
-      "amendment_chain": [
-        1931142,
-        2006146,
-        2015522
-      ],
-      "amendment_indicator": "A",
-      "amendment_version": 2,
-      "bank_depository_city": null,
-      "bank_depository_name": null,
-      "bank_depository_state": null,
-      "bank_depository_street_1": null,
-      "bank_depository_street_2": null,
-      "bank_depository_zip": null,
-      "beginning_image_number": "202609299908491085",
-      "candidate_id": "H6OH07168",
-      "candidate_name": "POINDEXTER, BRIAN",
-      "cash_on_hand_beginning_period": null,
-      "cash_on_hand_end_period": null,
-      "committee_id": "H6OH07168",
-      "committee_name": null,
-      "committee_type": null,
-      "coverage_end_date": null,
-      "coverage_start_date": null,
-      "csv_url": "https://docquery.fec.gov/csv/522/2015522.csv",
-      "cycle": 2026,
-      "debts_owed_by_committee": null,
-      "debts_owed_to_committee": null,
-      "document_description": "Statement of Candidacy 2026",
-      "document_type": null,
-      "document_type_full": null,
-      "election_year": 2026,
-      "ending_image_number": "202609299908491086",
-      "fec_file_id": "FEC-2015522",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2015522.fec",
-      "file_number": 2015522,
-      "form_category": "STATEMENT",
-      "form_type": "F2",
-      "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/H6OH07168/2015522/",
-      "is_amended": true,
-      "means_filed": "e-file",
-      "most_recent": false,
-      "most_recent_file_number": 2048711,
-      "net_donations": null,
-      "office": "H",
-      "opposition_personal_funds": null,
-      "pages": 2,
-      "party": "DEM",
-      "pdf_url": "https://docquery.fec.gov/pdf/085/202609299908491085/202609299908491085.pdf",
-      "previous_file_number": 2006146,
-      "primary_general_indicator": null,
-      "receipt_date": "2026-09-29T00:00:00",
-      "report_type": null,
-      "report_type_full": null,
-      "report_year": 2026,
-      "request_type": null,
-      "senate_personal_funds": null,
-      "state": "OH",
-      "sub_id": "4092920261599760003",
-      "total_communication_cost": null,
-      "total_disbursements": null,
-      "total_independent_expenditures": null,
-      "total_individual_contributions": null,
-      "total_receipts": null,
-      "treasurer_name": "POINDEXTER, BRIAN",
-      "update_date": "2026-09-29"
     }
   ],
   "schedule_e_target": [
@@ -421,7 +421,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -476,7 +476,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -559,7 +559,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -614,7 +614,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -697,7 +697,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -752,7 +752,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -835,7 +835,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -890,7 +890,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -973,7 +973,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -1028,7 +1028,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1111,7 +1111,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -1255,7 +1255,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -1310,7 +1310,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1393,7 +1393,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -1448,7 +1448,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1531,7 +1531,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -1586,7 +1586,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1669,7 +1669,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -1724,7 +1724,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1807,7 +1807,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -1862,7 +1862,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -1945,7 +1945,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -2113,7 +2113,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -2257,7 +2257,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -2401,7 +2401,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -2545,7 +2545,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -2683,7 +2683,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -2851,7 +2851,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -2995,7 +2995,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -3139,7 +3139,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -3283,7 +3283,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -3427,7 +3427,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -3482,7 +3482,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -3565,7 +3565,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -3620,7 +3620,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -3703,7 +3703,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -3758,7 +3758,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -3841,7 +3841,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -3896,7 +3896,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -3979,7 +3979,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -4034,7 +4034,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -4117,7 +4117,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -4255,7 +4255,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -4408,7 +4408,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -4570,7 +4570,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -4732,7 +4732,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -4870,7 +4870,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5008,7 +5008,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5149,7 +5149,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5290,7 +5290,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5434,7 +5434,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5575,7 +5575,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5713,7 +5713,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5851,7 +5851,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -5995,7 +5995,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -6050,7 +6050,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -6133,7 +6133,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -6188,7 +6188,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -6271,7 +6271,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -6326,7 +6326,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -6409,7 +6409,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -6464,7 +6464,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -6547,7 +6547,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -6685,7 +6685,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -6823,7 +6823,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -6893,7 +6893,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2024-07-02",
-        "last_file_date": "2026-11-11",
+        "last_file_date": "2026-12-01",
         "name": "WORKING FAMILIES PARTY PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -6976,7 +6976,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -7012,19 +7012,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7117,7 +7117,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -7255,7 +7255,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -7393,7 +7393,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -7531,7 +7531,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -7684,7 +7684,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -7828,7 +7828,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -7972,7 +7972,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8116,7 +8116,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8254,7 +8254,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8392,7 +8392,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8530,7 +8530,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8668,7 +8668,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8723,7 +8723,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -8806,7 +8806,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8861,7 +8861,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -8944,7 +8944,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -8999,7 +8999,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -9082,7 +9082,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -9220,7 +9220,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -9358,7 +9358,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -9520,7 +9520,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -9670,7 +9670,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -9883,7 +9883,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -10096,7 +10096,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -10132,19 +10132,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -10237,7 +10237,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -10450,7 +10450,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -10663,7 +10663,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -10807,7 +10807,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -10957,7 +10957,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -11170,7 +11170,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -11383,7 +11383,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -11438,7 +11438,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -11521,7 +11521,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -11689,7 +11689,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -11827,7 +11827,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -11971,7 +11971,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -12007,19 +12007,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -12112,7 +12112,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -12265,7 +12265,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -12478,7 +12478,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -12691,7 +12691,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -12904,7 +12904,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -12940,19 +12940,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -13045,7 +13045,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -13081,19 +13081,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -13186,7 +13186,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -13330,7 +13330,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -13543,7 +13543,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -13598,7 +13598,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -13681,7 +13681,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -13834,7 +13834,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -13978,7 +13978,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -14122,7 +14122,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -14158,19 +14158,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -14263,7 +14263,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -14318,7 +14318,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -14401,7 +14401,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -14551,7 +14551,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -14606,7 +14606,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -14689,7 +14689,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -14725,19 +14725,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -14830,7 +14830,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -14866,19 +14866,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -14971,7 +14971,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -15109,7 +15109,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -15247,7 +15247,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -15460,7 +15460,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -15601,7 +15601,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -15754,7 +15754,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -15898,7 +15898,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -16042,7 +16042,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -16078,19 +16078,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -16183,7 +16183,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -16219,19 +16219,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -16324,7 +16324,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -16468,7 +16468,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -16618,7 +16618,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -16673,7 +16673,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -16756,7 +16756,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -16906,7 +16906,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -17068,7 +17068,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -17230,7 +17230,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -17392,7 +17392,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -17447,7 +17447,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -17530,7 +17530,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -17674,7 +17674,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -17710,19 +17710,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -17815,7 +17815,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -17959,7 +17959,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -18103,7 +18103,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -18247,7 +18247,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -18283,19 +18283,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -18388,7 +18388,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -18427,19 +18427,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "ROSEVILLE",
-        "designated_agent_first_name": "BONNIE",
-        "designated_agent_last_name": "STERNGOLD",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "STERNGOLD, BONNIE MS",
-        "designated_agent_phone_number": "6504444888",
-        "designated_agent_prefix": "MS",
-        "designated_agent_state": "CA",
-        "designated_agent_street1": "350 ROSEVILLE PARKWAY",
-        "designated_agent_street2": "#28401",
+        "designated_agent_name": null,
+        "designated_agent_phone_number": null,
+        "designated_agent_prefix": null,
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
+        "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ACCOUNTANT",
-        "designated_agent_zip": "95747",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -18532,7 +18532,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -18670,7 +18670,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -18832,7 +18832,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -18970,7 +18970,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -19006,19 +19006,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -19111,7 +19111,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -19249,7 +19249,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -19285,19 +19285,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -19390,7 +19390,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -19552,7 +19552,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -19714,7 +19714,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -19852,7 +19852,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -19888,19 +19888,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -19993,7 +19993,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -20146,7 +20146,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -20299,7 +20299,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -20335,19 +20335,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20440,7 +20440,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -20476,19 +20476,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20581,7 +20581,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -20617,19 +20617,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20722,7 +20722,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -20758,19 +20758,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20863,7 +20863,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -21001,7 +21001,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -21145,7 +21145,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -21289,7 +21289,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -21427,7 +21427,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -21571,7 +21571,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -21709,7 +21709,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -21847,7 +21847,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -22000,7 +22000,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -22153,7 +22153,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -22297,7 +22297,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -22441,7 +22441,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -22585,7 +22585,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -22729,7 +22729,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -22879,7 +22879,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -23029,7 +23029,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -23167,7 +23167,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -23222,7 +23222,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -23305,7 +23305,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -23443,7 +23443,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -23596,7 +23596,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -23749,7 +23749,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -23804,7 +23804,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -23887,7 +23887,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24031,7 +24031,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24175,7 +24175,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24230,7 +24230,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-12-11",
-        "last_file_date": "2026-11-17",
+        "last_file_date": "2026-11-30",
         "name": "NEIGHBOR VOICES PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -24313,7 +24313,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24466,7 +24466,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24619,7 +24619,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24757,7 +24757,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24895,7 +24895,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -24934,19 +24934,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "ROSEVILLE",
-        "designated_agent_first_name": "BONNIE",
-        "designated_agent_last_name": "STERNGOLD",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "STERNGOLD, BONNIE MS",
-        "designated_agent_phone_number": "6504444888",
-        "designated_agent_prefix": "MS",
-        "designated_agent_state": "CA",
-        "designated_agent_street1": "350 ROSEVILLE PARKWAY",
-        "designated_agent_street2": "#28401",
+        "designated_agent_name": null,
+        "designated_agent_phone_number": null,
+        "designated_agent_prefix": null,
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
+        "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ACCOUNTANT",
-        "designated_agent_zip": "95747",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -25039,7 +25039,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -25183,7 +25183,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -25330,7 +25330,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -25477,7 +25477,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -25624,7 +25624,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -25771,7 +25771,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -25918,7 +25918,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -26065,7 +26065,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -26212,7 +26212,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -26359,7 +26359,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -26506,7 +26506,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -26653,7 +26653,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -26797,7 +26797,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -26941,7 +26941,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -27079,7 +27079,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -27223,7 +27223,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -27367,7 +27367,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -27511,7 +27511,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -27655,7 +27655,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -27793,7 +27793,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -27931,7 +27931,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -28001,7 +28001,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2024-07-02",
-        "last_file_date": "2026-11-11",
+        "last_file_date": "2026-12-01",
         "name": "WORKING FAMILIES PARTY PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -28084,7 +28084,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -28154,7 +28154,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2024-07-02",
-        "last_file_date": "2026-11-11",
+        "last_file_date": "2026-12-01",
         "name": "WORKING FAMILIES PARTY PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -28237,7 +28237,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -28307,7 +28307,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2024-07-02",
-        "last_file_date": "2026-11-11",
+        "last_file_date": "2026-12-01",
         "name": "WORKING FAMILIES PARTY PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -28390,7 +28390,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -28460,7 +28460,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2024-07-02",
-        "last_file_date": "2026-11-11",
+        "last_file_date": "2026-12-01",
         "name": "WORKING FAMILIES PARTY PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -28543,7 +28543,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -28681,7 +28681,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -28819,7 +28819,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -28957,7 +28957,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -29095,7 +29095,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -29233,7 +29233,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -29371,7 +29371,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -29509,7 +29509,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -29647,7 +29647,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -29785,7 +29785,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -29923,7 +29923,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -30061,7 +30061,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H6OH07168",
-        "idx": 73634,
+        "idx": 73635,
         "two_year_period": "2026"
       },
       "candidate_first_name": "BRIAN",
@@ -30196,10 +30196,10 @@
       "label": "Pre-General 2026",
       "coverage_start": "2026-10-01",
       "coverage_end": "2026-10-14",
-      "raised": 647443.28,
+      "raised": 641772.91,
       "spent": 920601.45,
       "transfers": null,
-      "cash_on_hand": 793675.2,
+      "cash_on_hand": 795589.32,
       "top_donors": []
     },
     {
@@ -30377,10 +30377,10 @@
       "label": "July Quarterly 2026",
       "coverage_start": "2026-04-16",
       "coverage_end": "2026-06-30",
-      "raised": 386040.05,
-      "spent": 165237.04,
+      "raised": 386231.31,
+      "spent": 164928.3,
       "transfers": null,
-      "cash_on_hand": 311790.17,
+      "cash_on_hand": 312290.17,
       "top_donors": [
         {
           "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",

@@ -1,7 +1,7 @@
 {
   "fec_id": "C00710178",
   "name": "HONORING AMERICAN LAW ENFORCEMENT PAC",
-  "fetched_at": "2026-12-02T01:21:53.480347+00:00",
+  "fetched_at": "2026-12-03T06:22:55.946775+00:00",
   "totals": [
     {
       "all_loans_received": 0.0,
@@ -32,8 +32,8 @@
       "fed_operating_expenditures": 493169.19,
       "fed_receipts": 563786.11,
       "federal_funds": 0.0,
-      "filing_frequency": "M",
-      "filing_frequency_full": "Monthly filer",
+      "filing_frequency": "T",
+      "filing_frequency_full": "Terminated",
       "first_f1_date": "2019-06-26",
       "first_file_date": "2019-06-26",
       "independent_expenditures": 37000.0,
