@@ -1,7 +1,7 @@
 {
   "fec_id": "C00896019",
   "name": "HUSTED FOR SENATE",
-  "fetched_at": "2026-12-03T06:19:03.081991+00:00",
+  "fetched_at": "2026-12-04T07:34:22.351788+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -14220,10 +14220,5 @@
       "unused_recipient_committee_id": null
     }
   ],
-  "errors": [
-    {
-      "step": "schedule_e",
-      "error": "429 Client Error: Too Many Requests for url: https://api.open.fec.gov/v1/schedules/schedule_e/?committee_id=C00896019&per_page=100&sort=-expenditure_date&api_key=REDACTED"
-    }
-  ]
+  "schedule_e": []
 }
