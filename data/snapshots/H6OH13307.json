@@ -1,7 +1,7 @@
 {
   "fec_id": "H6OH13307",
   "name": "COLEMAN, CAREY",
-  "fetched_at": "2026-12-05T06:06:11.020441+00:00",
+  "fetched_at": "2026-12-05T19:54:21.215626+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -188,7 +188,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-10-14",
-        "last_file_date": "2026-10-30",
+        "last_file_date": "2026-12-03",
         "name": "BUILDING TOGETHER",
         "organization_type": null,
         "organization_type_full": null,
@@ -350,7 +350,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": null,
-        "last_file_date": "2026-10-30",
+        "last_file_date": "2026-12-04",
         "name": "WORKING AMERICA",
         "organization_type": null,
         "organization_type_full": null,
@@ -2321,7 +2321,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-10-14",
-        "last_file_date": "2026-10-30",
+        "last_file_date": "2026-12-03",
         "name": "BUILDING TOGETHER",
         "organization_type": null,
         "organization_type_full": null,
