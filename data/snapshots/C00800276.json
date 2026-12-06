@@ -1,64 +1,7 @@
 {
   "fec_id": "C00800276",
   "name": "LANDSMAN FOR CONGRESS",
-  "fetched_at": "2026-12-05T19:56:57.541823+00:00",
-  "totals": [
-    {
-      "all_other_loans": 0.0,
-      "candidate_contribution": 0.0,
-      "cash_on_hand_beginning_period": 180114.91,
-      "committee_designation": "P",
-      "committee_designation_full": "Principal campaign committee",
-      "committee_id": "C00800276",
-      "committee_name": "LANDSMAN FOR CONGRESS",
-      "committee_state": "OH",
-      "committee_type": "H",
-      "committee_type_full": "House",
-      "contribution_refunds": 50830.2,
-      "contributions": 4961836.6,
-      "coverage_end_date": "2026-11-23T00:00:00",
-      "coverage_start_date": "2025-01-01T00:00:00",
-      "cycle": 2026,
-      "disbursements": 5862504.57,
-      "filing_frequency": "Q",
-      "filing_frequency_full": "Quarterly filer",
-      "first_f1_date": "2022-01-11",
-      "first_file_date": "2022-01-11",
-      "individual_contributions": 3665725.74,
-      "individual_itemized_contributions": 3310527.8,
-      "individual_unitemized_contributions": 355197.94,
-      "last_beginning_image_number": "202612039955342140",
-      "last_cash_on_hand_end_period": 192941.88,
-      "last_debts_owed_by_committee": 0.0,
-      "last_debts_owed_to_committee": 0.0,
-      "last_report_type_full": "POST-GENERAL",
-      "last_report_year": 2026,
-      "loan_repayments": 0.0,
-      "loan_repayments_candidate_loans": 0.0,
-      "loan_repayments_other_loans": 0.0,
-      "loans": 0.0,
-      "loans_made_by_candidate": 0.0,
-      "net_contributions": 4911006.4,
-      "net_operating_expenditures": 5589235.14,
-      "offsets_to_operating_expenditures": 15957.76,
-      "operating_expenditures": 5605192.9,
-      "organization_type": null,
-      "organization_type_full": null,
-      "other_disbursements": 206481.47,
-      "other_political_committee_contributions": 1289971.12,
-      "other_receipts": 0.0,
-      "party_full": "DEMOCRATIC PARTY",
-      "political_party_committee_contributions": 6139.74,
-      "receipts": 5875331.54,
-      "refunded_individual_contributions": 30664.55,
-      "refunded_other_political_committee_contributions": 20165.65,
-      "refunded_political_party_committee_contributions": 0.0,
-      "transaction_coverage_date": "2026-09-30",
-      "transfers_from_other_authorized_committee": 897537.18,
-      "transfers_to_other_authorized_committee": 0.0,
-      "treasurer_name": "PETTERSON, JAY"
-    }
-  ],
+  "fetched_at": "2026-12-06T05:56:50.352067+00:00",
   "filings": [
     {
       "additional_bank_names": null,
@@ -19239,5 +19182,11 @@
       "unused_recipient_committee_id": null
     }
   ],
-  "schedule_e": []
+  "schedule_e": [],
+  "errors": [
+    {
+      "step": "totals",
+      "error": "429 Client Error: Too Many Requests for url: https://api.open.fec.gov/v1/committee/C00800276/totals/?per_page=10&sort=-cycle&cycle=2026&api_key=REDACTED"
+    }
+  ]
 }
