@@ -1,7 +1,59 @@
 {
   "fec_id": "S6OH00304",
   "name": "HUSTED, JON",
-  "fetched_at": "2026-12-06T15:19:14.846876+00:00",
+  "fetched_at": "2026-12-06T23:59:01.230968+00:00",
+  "totals": [
+    {
+      "all_other_loans": 0.0,
+      "candidate_contribution": 0.0,
+      "candidate_election_year": 2026,
+      "candidate_id": "S6OH00304",
+      "contribution_refunds": 455157.17,
+      "contributions": 13635720.11,
+      "coverage_end_date": "2026-11-23T00:00:00",
+      "coverage_start_date": "2025-01-01T00:00:00",
+      "cycle": 2026,
+      "disbursements": 19941093.86,
+      "election_full": false,
+      "exempt_legal_accounting_disbursement": 0.0,
+      "federal_funds": 0.0,
+      "fundraising_disbursements": 0.0,
+      "individual_contributions": 10697910.11,
+      "individual_itemized_contributions": 7572595.66,
+      "individual_unitemized_contributions": 3125314.45,
+      "last_beginning_image_number": "202610229945106324",
+      "last_cash_on_hand_end_period": 1373487.99,
+      "last_debts_owed_by_committee": 0.0,
+      "last_debts_owed_to_committee": 0.0,
+      "last_net_contributions": 903875.48,
+      "last_net_operating_expenditures": 4123345.37,
+      "last_report_type_full": "TERMINATION REPORT",
+      "last_report_year": 2026,
+      "loan_repayments": 0.0,
+      "loan_repayments_candidate_loans": 0.0,
+      "loan_repayments_other_loans": 0.0,
+      "loans": 0.0,
+      "loans_made_by_candidate": 0.0,
+      "net_contributions": 13180562.94,
+      "net_operating_expenditures": 19382057.6,
+      "offsets_to_fundraising_expenditures": 0.0,
+      "offsets_to_legal_accounting": 0.0,
+      "offsets_to_operating_expenditures": 94982.51,
+      "operating_expenditures": 19477040.11,
+      "other_disbursements": 3750.0,
+      "other_political_committee_contributions": 2870860.0,
+      "other_receipts": 0.0,
+      "political_party_committee_contributions": 66950.0,
+      "receipts": 21314581.85,
+      "refunded_individual_contributions": 437516.15,
+      "refunded_other_political_committee_contributions": 16141.02,
+      "refunded_political_party_committee_contributions": 1500.0,
+      "total_offsets_to_operating_expenditures": 0.0,
+      "transaction_coverage_date": "2026-10-22T00:00:00",
+      "transfers_from_other_authorized_committee": 7583879.23,
+      "transfers_to_other_authorized_committee": 5146.58
+    }
+  ],
   "filings": [
     {
       "additional_bank_names": null,
@@ -74292,12 +74344,6 @@
           "state": "OH"
         }
       ]
-    }
-  ],
-  "errors": [
-    {
-      "step": "totals",
-      "error": "429 Client Error: Too Many Requests for url: https://api.open.fec.gov/v1/candidate/S6OH00304/totals/?per_page=10&sort=-cycle&cycle=2026&api_key=REDACTED"
     }
   ]
 }
