@@ -1,7 +1,7 @@
 {
   "fec_id": "C00800276",
   "name": "LANDSMAN FOR CONGRESS",
-  "fetched_at": "2026-12-08T01:36:06.698095+00:00",
+  "fetched_at": "2026-12-08T17:44:57.866114+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -713,14 +713,14 @@
         "designated_agent_zip": null,
         "designation": "J",
         "designation_full": "Joint fundraising committee",
-        "filing_frequency": "Q",
+        "filing_frequency": "T",
         "first_f1_date": "2026-03-03",
         "first_file_date": "2026-03-03",
-        "is_active": true,
+        "is_active": false,
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-09-23",
-        "last_file_date": "2026-11-28",
+        "last_file_date": "2026-12-07",
         "name": "HOUSE VICTORY PROJECT 2026",
         "organization_type": null,
         "organization_type_full": null,

@@ -1,7 +1,7 @@
 {
   "fec_id": "H6OH07168",
   "name": "POINDEXTER, BRIAN",
-  "fetched_at": "2026-12-08T01:37:50.020539+00:00",
+  "fetched_at": "2026-12-08T17:46:13.093159+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -19055,7 +19055,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-07-07",
-        "last_file_date": "2026-12-03",
+        "last_file_date": "2026-12-07",
         "name": "CLF",
         "organization_type": null,
         "organization_type_full": null,
@@ -19775,7 +19775,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-07-07",
-        "last_file_date": "2026-12-03",
+        "last_file_date": "2026-12-07",
         "name": "CLF",
         "organization_type": null,
         "organization_type_full": null,
@@ -19937,7 +19937,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-07-07",
-        "last_file_date": "2026-12-03",
+        "last_file_date": "2026-12-07",
         "name": "CLF",
         "organization_type": null,
         "organization_type_full": null,
@@ -30512,10 +30512,10 @@
       "label": "Pre-General 2026",
       "coverage_start": "2026-10-01",
       "coverage_end": "2026-10-14",
-      "raised": 641772.91,
+      "raised": 647443.28,
       "spent": 920601.45,
       "transfers": null,
-      "cash_on_hand": 795589.32,
+      "cash_on_hand": 793675.2,
       "top_donors": []
     },
     {
@@ -30693,10 +30693,10 @@
       "label": "July Quarterly 2026",
       "coverage_start": "2026-04-16",
       "coverage_end": "2026-06-30",
-      "raised": 386231.31,
-      "spent": 164928.3,
+      "raised": 386040.05,
+      "spent": 165237.04,
       "transfers": null,
-      "cash_on_hand": 312290.17,
+      "cash_on_hand": 311790.17,
       "top_donors": [
         {
           "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
