@@ -1,59 +1,7 @@
 {
   "fec_id": "H2OH16051",
   "name": "MILLER, MAX",
-  "fetched_at": "2026-12-07T06:37:25.457293+00:00",
-  "totals": [
-    {
-      "all_other_loans": 0.0,
-      "candidate_contribution": 0.0,
-      "candidate_election_year": 2026,
-      "candidate_id": "H2OH16051",
-      "contribution_refunds": 15125.0,
-      "contributions": 1831078.16,
-      "coverage_end_date": "2026-11-23T00:00:00",
-      "coverage_start_date": "2025-01-01T00:00:00",
-      "cycle": 2026,
-      "disbursements": 3795382.61,
-      "election_full": false,
-      "exempt_legal_accounting_disbursement": 0.0,
-      "federal_funds": 0.0,
-      "fundraising_disbursements": 0.0,
-      "individual_contributions": 1066079.86,
-      "individual_itemized_contributions": 872700.48,
-      "individual_unitemized_contributions": 193379.38,
-      "last_beginning_image_number": "202612039946111310",
-      "last_cash_on_hand_end_period": 49996.6,
-      "last_debts_owed_by_committee": 2215000.0,
-      "last_debts_owed_to_committee": 0.0,
-      "last_net_contributions": 68913.68,
-      "last_net_operating_expenditures": 431503.57,
-      "last_report_type_full": "POST-GENERAL",
-      "last_report_year": 2026,
-      "loan_repayments": 35000.0,
-      "loan_repayments_candidate_loans": 35000.0,
-      "loan_repayments_other_loans": 0.0,
-      "loans": 1250000.0,
-      "loans_made_by_candidate": 1250000.0,
-      "net_contributions": 1815953.16,
-      "net_operating_expenditures": 3739450.3,
-      "offsets_to_fundraising_expenditures": 0.0,
-      "offsets_to_legal_accounting": 0.0,
-      "offsets_to_operating_expenditures": 3316.31,
-      "operating_expenditures": 3742766.61,
-      "other_disbursements": 2491.0,
-      "other_political_committee_contributions": 764998.3,
-      "other_receipts": 0.0,
-      "political_party_committee_contributions": 0.0,
-      "receipts": 3670849.82,
-      "refunded_individual_contributions": 13125.0,
-      "refunded_other_political_committee_contributions": 0.0,
-      "refunded_political_party_committee_contributions": 2000.0,
-      "total_offsets_to_operating_expenditures": 0.0,
-      "transaction_coverage_date": "2026-09-30T00:00:00",
-      "transfers_from_other_authorized_committee": 586455.35,
-      "transfers_to_other_authorized_committee": 0.0
-    }
-  ],
+  "fetched_at": "2026-12-08T01:22:32.823325+00:00",
   "filings": [
     {
       "additional_bank_names": null,
@@ -1957,7 +1905,7 @@
         "designated_agent_last_name": "MELE",
         "designated_agent_middle_name": null,
         "designated_agent_name": "MELE, STEVEN",
-        "designated_agent_phone_number": "2025500221",
+        "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
         "designated_agent_state": "IL",
         "designated_agent_street1": "PO BOX 27",
@@ -20981,6 +20929,12 @@
           "state": "NY"
         }
       ]
+    }
+  ],
+  "errors": [
+    {
+      "step": "totals",
+      "error": "429 Client Error: Too Many Requests for url: https://api.open.fec.gov/v1/candidate/H2OH16051/totals/?per_page=10&sort=-cycle&cycle=2026&api_key=REDACTED"
     }
   ]
 }

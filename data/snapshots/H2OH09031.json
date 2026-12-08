@@ -1,59 +1,7 @@
 {
   "fec_id": "H2OH09031",
   "name": "KAPTUR, MARCY HON. M.C.",
-  "fetched_at": "2026-12-07T06:35:40.197654+00:00",
-  "totals": [
-    {
-      "all_other_loans": 0.0,
-      "candidate_contribution": 0.0,
-      "candidate_election_year": 2026,
-      "candidate_id": "H2OH09031",
-      "contribution_refunds": 56694.65,
-      "contributions": 5339419.89,
-      "coverage_end_date": "2026-11-23T00:00:00",
-      "coverage_start_date": "2025-01-01T00:00:00",
-      "cycle": 2026,
-      "disbursements": 6450485.56,
-      "election_full": false,
-      "exempt_legal_accounting_disbursement": 0.0,
-      "federal_funds": 0.0,
-      "fundraising_disbursements": 0.0,
-      "individual_contributions": 3684937.82,
-      "individual_itemized_contributions": 2963527.95,
-      "individual_unitemized_contributions": 721409.87,
-      "last_beginning_image_number": "202612039945932205",
-      "last_cash_on_hand_end_period": 294583.65,
-      "last_debts_owed_by_committee": 0.0,
-      "last_debts_owed_to_committee": 0.0,
-      "last_net_contributions": 370227.66,
-      "last_net_operating_expenditures": 782412.54,
-      "last_report_type_full": "POST-GENERAL",
-      "last_report_year": 2026,
-      "loan_repayments": 0.0,
-      "loan_repayments_candidate_loans": 0.0,
-      "loan_repayments_other_loans": 0.0,
-      "loans": 0.0,
-      "loans_made_by_candidate": 0.0,
-      "net_contributions": 5282725.24,
-      "net_operating_expenditures": 6304533.68,
-      "offsets_to_fundraising_expenditures": 0.0,
-      "offsets_to_legal_accounting": 0.0,
-      "offsets_to_operating_expenditures": 30516.09,
-      "operating_expenditures": 6335049.77,
-      "other_disbursements": 23682.31,
-      "other_political_committee_contributions": 1652482.07,
-      "other_receipts": 13164.26,
-      "political_party_committee_contributions": 2000.0,
-      "receipts": 6296142.72,
-      "refunded_individual_contributions": 41594.65,
-      "refunded_other_political_committee_contributions": 15100.0,
-      "refunded_political_party_committee_contributions": 0.0,
-      "total_offsets_to_operating_expenditures": 0.0,
-      "transaction_coverage_date": "2026-09-30T00:00:00",
-      "transfers_from_other_authorized_committee": 913042.48,
-      "transfers_to_other_authorized_committee": 35058.83
-    }
-  ],
+  "fetched_at": "2026-12-08T01:20:26.544828+00:00",
   "filings": [
     {
       "additional_bank_names": null,
@@ -37001,6 +36949,12 @@
           "state": "DC"
         }
       ]
+    }
+  ],
+  "errors": [
+    {
+      "step": "totals",
+      "error": "429 Client Error: Too Many Requests for url: https://api.open.fec.gov/v1/candidate/H2OH09031/totals/?per_page=10&sort=-cycle&cycle=2026&api_key=REDACTED"
     }
   ]
 }
