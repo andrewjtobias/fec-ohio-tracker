@@ -1,7 +1,7 @@
 {
   "fec_id": "C00373001",
   "name": "CITIZENS FOR TURNER",
-  "fetched_at": "2026-12-09T19:59:06.229649+00:00",
+  "fetched_at": "2026-12-10T13:04:16.587903+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -6736,7 +6736,7 @@
       "contribution_receipt_amount": 1000.0,
       "contribution_receipt_date": "2026-09-26",
       "contributor": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
         "candidate_ids": [],
         "city": "WASHINGTON",
         "committee_id": "C00280909",

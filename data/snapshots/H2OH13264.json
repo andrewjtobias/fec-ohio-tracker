@@ -1,7 +1,7 @@
 {
   "fec_id": "H2OH13264",
   "name": "SYKES, EMILIA",
-  "fetched_at": "2026-12-09T20:04:16.252731+00:00",
+  "fetched_at": "2026-12-10T13:08:55.697543+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -4986,7 +4986,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-09-05",
-        "last_file_date": "2026-12-03",
+        "last_file_date": "2026-12-09",
         "name": "AB PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -5148,7 +5148,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-09-05",
-        "last_file_date": "2026-12-03",
+        "last_file_date": "2026-12-09",
         "name": "AB PAC",
         "organization_type": null,
         "organization_type_full": null,
@@ -5310,7 +5310,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2025-09-05",
-        "last_file_date": "2026-12-03",
+        "last_file_date": "2026-12-09",
         "name": "AB PAC",
         "organization_type": null,
         "organization_type_full": null,
