@@ -1,7 +1,7 @@
 {
   "fec_id": "C00800276",
   "name": "LANDSMAN FOR CONGRESS",
-  "fetched_at": "2026-12-11T08:58:17.523040+00:00",
+  "fetched_at": "2026-12-12T05:12:06.053404+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -3599,7 +3599,7 @@
       "contribution_receipt_amount": 1000.0,
       "contribution_receipt_date": "2026-09-30",
       "contributor": {
-        "affiliated_committee_name": "NATIONAL SOCIETY OF PROFESSIONAL SURVEYORS INC",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "FREDERICK",
         "committee_id": "C00152892",
@@ -3705,8 +3705,8 @@
         "last_f1_date": "2024-06-26",
         "last_file_date": "2026-11-24",
         "name": "NATIONAL SOCIETY OF PROFESSIONAL SURVEYORS INC NSPS PAC",
-        "organization_type": "M",
-        "organization_type_full": "Membership Organization",
+        "organization_type": "C",
+        "organization_type_full": "Corporation",
         "party": null,
         "party_full": null,
         "state": "MD",
