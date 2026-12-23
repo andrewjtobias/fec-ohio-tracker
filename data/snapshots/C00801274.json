@@ -1,7 +1,7 @@
 {
   "fec_id": "C00801274",
   "name": "EMILIA SYKES FOR CONGRESS",
-  "fetched_at": "2026-12-23T04:53:05.309907+00:00",
+  "fetched_at": "2026-12-23T13:09:44.786534+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -1163,8 +1163,8 @@
         "is_active": true,
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
-        "last_f1_date": "2026-07-30",
-        "last_file_date": "2026-12-02",
+        "last_f1_date": "2026-12-22",
+        "last_file_date": "2026-12-22",
         "name": "INTEL CORPORATION POLITICAL ACTION COMMITTEE",
         "organization_type": "C",
         "organization_type_full": "Corporation",
@@ -1174,7 +1174,7 @@
         "state_full": "District Of Columbia",
         "street_1": "1155 F STREET N.W. #1025",
         "street_2": null,
-        "treasurer_name": "COLWELL, ROBIN",
+        "treasurer_name": "COLVERT, RYAN",
         "zip": "20004"
       },
       "contributor_aggregate_ytd": 1500.0,
