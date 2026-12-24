@@ -1,7 +1,7 @@
 {
   "fec_id": "H6OH15112",
   "name": "LEONARD, DON RALPH",
-  "fetched_at": "2026-12-24T05:02:10.515262+00:00",
+  "fetched_at": "2026-12-24T13:21:29.105335+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -1675,7 +1675,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "CAREY VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "ALEXANDRIA",
         "committee_id": "C00903559",
@@ -3778,7 +3778,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "CAREY VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "ALEXANDRIA",
         "committee_id": "C00903559",
@@ -5358,7 +5358,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-10-16",
-        "last_file_date": "2026-12-21",
+        "last_file_date": "2026-12-22",
         "name": "HMP",
         "organization_type": null,
         "organization_type_full": null,
@@ -6639,7 +6639,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-10-16",
-        "last_file_date": "2026-12-21",
+        "last_file_date": "2026-12-22",
         "name": "HMP",
         "organization_type": null,
         "organization_type_full": null,
@@ -9207,7 +9207,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-10-16",
-        "last_file_date": "2026-12-21",
+        "last_file_date": "2026-12-22",
         "name": "HMP",
         "organization_type": null,
         "organization_type_full": null,
@@ -9366,7 +9366,7 @@
         "last_cycle_has_activity": 2026,
         "last_cycle_has_financial": 2026,
         "last_f1_date": "2026-10-16",
-        "last_file_date": "2026-12-21",
+        "last_file_date": "2026-12-22",
         "name": "HMP",
         "organization_type": null,
         "organization_type_full": null,
@@ -11158,7 +11158,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "CAREY VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "ALEXANDRIA",
         "committee_id": "C00903559",
@@ -11722,7 +11722,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "CAREY VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "ALEXANDRIA",
         "committee_id": "C00903559",
@@ -11860,7 +11860,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "CAREY VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "ALEXANDRIA",
         "committee_id": "C00903559",
@@ -11998,7 +11998,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "CAREY VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "ALEXANDRIA",
         "committee_id": "C00903559",
@@ -12136,7 +12136,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "CAREY VICTORY FUND",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [],
         "city": "ALEXANDRIA",
         "committee_id": "C00903559",
