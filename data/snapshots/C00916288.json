@@ -1,7 +1,7 @@
 {
   "fec_id": "C00916288",
   "name": "FRIENDS OF SHERROD BROWN",
-  "fetched_at": "2026-12-29T23:08:14.713590+00:00",
+  "fetched_at": "2026-12-30T05:01:43.537209+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -18080,10 +18080,5 @@
       "unused_recipient_committee_id": null
     }
   ],
-  "errors": [
-    {
-      "step": "schedule_e",
-      "error": "429 Client Error: Too Many Requests for url: https://api.open.fec.gov/v1/schedules/schedule_e/?committee_id=C00916288&per_page=100&sort=-expenditure_date&api_key=REDACTED"
-    }
-  ]
+  "schedule_e": []
 }
