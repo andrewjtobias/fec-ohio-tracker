@@ -1,7 +1,7 @@
 {
   "fec_id": "C00011114",
   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-  "fetched_at": "2026-12-30T05:07:17.691300+00:00",
+  "fetched_at": "2026-12-30T13:49:13.904884+00:00",
   "totals": [
     {
       "all_loans_received": 3750000.0,
@@ -86,7 +86,7 @@
       "sponsor_candidate_list": [],
       "total_exp_subject_limits": 0.0,
       "total_transfers": 0.0,
-      "transaction_coverage_date": "2026-09-30",
+      "transaction_coverage_date": "2026-10-14",
       "transfers_from_affiliated_party": 954017.5,
       "transfers_from_nonfed_account": 0.0,
       "transfers_from_nonfed_levin": 0.0,
