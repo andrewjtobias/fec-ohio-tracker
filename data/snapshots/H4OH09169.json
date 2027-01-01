@@ -1,7 +1,7 @@
 {
   "fec_id": "H4OH09169",
   "name": "MERRIN, DEREK",
-  "fetched_at": "2027-01-01T05:31:22.740276+00:00",
+  "fetched_at": "2027-01-01T14:35:49.105487+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -421,7 +421,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -559,7 +559,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -697,7 +697,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -835,7 +835,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -973,7 +973,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1111,7 +1111,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1249,7 +1249,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1387,7 +1387,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1525,7 +1525,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1558,19 +1558,19 @@
         "cycles_has_financial": [
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "WASHINGTON",
+        "designated_agent_first_name": "DONALD",
+        "designated_agent_last_name": "EASON",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "EASON, DONALD",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "DC",
+        "designated_agent_street1": "529 14TH ST NW #642",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "CHAIR",
+        "designated_agent_zip": "20045",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -1663,7 +1663,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1801,7 +1801,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1939,7 +1939,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2077,7 +2077,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2227,7 +2227,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2260,19 +2260,19 @@
         "cycles_has_financial": [
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "WASHINGTON",
+        "designated_agent_first_name": "DONALD",
+        "designated_agent_last_name": "EASON",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "EASON, DONALD",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "DC",
+        "designated_agent_street1": "529 14TH ST NW #642",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "CHAIR",
+        "designated_agent_zip": "20045",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -2365,7 +2365,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2524,7 +2524,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2671,7 +2671,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2830,7 +2830,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2989,7 +2989,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3139,7 +3139,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3283,7 +3283,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3421,7 +3421,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3565,7 +3565,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3703,7 +3703,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3853,7 +3853,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3889,19 +3889,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -3994,7 +3994,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4132,7 +4132,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4291,7 +4291,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4432,7 +4432,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4582,7 +4582,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4732,7 +4732,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4882,7 +4882,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5032,7 +5032,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5170,7 +5170,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5320,7 +5320,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5464,7 +5464,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5605,7 +5605,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5641,19 +5641,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -5746,7 +5746,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5905,7 +5905,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6064,7 +6064,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6223,7 +6223,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6382,7 +6382,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6532,7 +6532,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6670,7 +6670,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6808,7 +6808,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6967,7 +6967,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7126,7 +7126,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7159,19 +7159,19 @@
         "cycles_has_financial": [
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "WASHINGTON",
+        "designated_agent_first_name": "DONALD",
+        "designated_agent_last_name": "EASON",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "EASON, DONALD",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "DC",
+        "designated_agent_street1": "529 14TH ST NW #642",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "CHAIR",
+        "designated_agent_zip": "20045",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7264,7 +7264,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7405,7 +7405,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7543,7 +7543,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7681,7 +7681,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7831,7 +7831,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7981,7 +7981,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8131,7 +8131,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8281,7 +8281,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8317,19 +8317,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -8422,7 +8422,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8458,19 +8458,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -8563,7 +8563,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8713,7 +8713,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8863,7 +8863,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9013,7 +9013,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9160,7 +9160,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9310,7 +9310,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9448,7 +9448,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9586,7 +9586,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9736,7 +9736,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9874,7 +9874,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10012,7 +10012,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10162,7 +10162,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10306,7 +10306,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10444,7 +10444,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10582,7 +10582,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10720,7 +10720,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10879,7 +10879,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11038,7 +11038,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11197,7 +11197,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11356,7 +11356,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11497,7 +11497,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11533,19 +11533,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -11638,7 +11638,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11788,7 +11788,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11938,7 +11938,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12088,7 +12088,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12124,19 +12124,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -12229,7 +12229,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12379,7 +12379,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12529,7 +12529,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12676,7 +12676,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12823,7 +12823,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12859,19 +12859,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -12964,7 +12964,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13114,7 +13114,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13264,7 +13264,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13402,7 +13402,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13552,7 +13552,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13711,7 +13711,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13870,7 +13870,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14029,7 +14029,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14188,7 +14188,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14347,7 +14347,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14497,7 +14497,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14635,7 +14635,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14671,19 +14671,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -14776,7 +14776,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14914,7 +14914,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15052,7 +15052,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15211,7 +15211,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15247,19 +15247,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -15352,7 +15352,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15502,7 +15502,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15640,7 +15640,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15790,7 +15790,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15928,7 +15928,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16087,7 +16087,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16249,7 +16249,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16399,7 +16399,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16537,7 +16537,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16687,7 +16687,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16837,7 +16837,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16996,7 +16996,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17155,7 +17155,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17314,7 +17314,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17464,7 +17464,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17614,7 +17614,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17752,7 +17752,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17788,19 +17788,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -17893,7 +17893,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18052,7 +18052,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18211,7 +18211,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18349,7 +18349,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18385,19 +18385,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -18490,7 +18490,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18658,7 +18658,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18808,7 +18808,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18958,7 +18958,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19126,7 +19126,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19288,7 +19288,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19450,7 +19450,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19609,7 +19609,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19771,7 +19771,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19933,7 +19933,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20083,7 +20083,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20233,7 +20233,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20383,7 +20383,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20542,7 +20542,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20710,7 +20710,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20746,19 +20746,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20851,7 +20851,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20998,7 +20998,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21145,7 +21145,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21292,7 +21292,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21328,19 +21328,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -21433,7 +21433,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21571,7 +21571,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21730,7 +21730,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21889,7 +21889,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22048,7 +22048,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22186,7 +22186,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22345,7 +22345,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22504,7 +22504,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22642,7 +22642,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22801,7 +22801,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22939,7 +22939,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23077,7 +23077,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23215,7 +23215,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23374,7 +23374,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23533,7 +23533,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23692,7 +23692,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23830,7 +23830,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23968,7 +23968,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24127,7 +24127,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24286,7 +24286,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24424,7 +24424,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24583,7 +24583,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24742,7 +24742,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24901,7 +24901,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25060,7 +25060,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25198,7 +25198,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25336,7 +25336,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25495,7 +25495,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25633,7 +25633,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25771,7 +25771,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25939,7 +25939,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26077,7 +26077,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26245,7 +26245,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26281,19 +26281,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -26386,7 +26386,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26422,19 +26422,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": "AUSTIN",
-        "designated_agent_first_name": "CABELL",
-        "designated_agent_last_name": "HOBBS",
+        "designated_agent_city": null,
+        "designated_agent_first_name": null,
+        "designated_agent_last_name": null,
         "designated_agent_middle_name": null,
-        "designated_agent_name": "HOBBS, CABELL",
+        "designated_agent_name": null,
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "TX",
-        "designated_agent_street1": "P.O. BOX 341027",
+        "designated_agent_state": null,
+        "designated_agent_street1": null,
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": "ASSISTANT TREASURER",
-        "designated_agent_zip": "78734",
+        "designated_agent_title": null,
+        "designated_agent_zip": null,
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -26527,7 +26527,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26686,7 +26686,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26824,7 +26824,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26962,7 +26962,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27130,7 +27130,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27268,7 +27268,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27436,7 +27436,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27595,7 +27595,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27763,7 +27763,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27922,7 +27922,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28081,7 +28081,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28240,7 +28240,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28408,7 +28408,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28567,7 +28567,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28726,7 +28726,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28885,7 +28885,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29023,7 +29023,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29161,7 +29161,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29329,7 +29329,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29497,7 +29497,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29665,7 +29665,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29833,7 +29833,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29986,7 +29986,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30139,7 +30139,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30292,7 +30292,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30433,7 +30433,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30574,7 +30574,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30715,7 +30715,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30862,7 +30862,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31012,7 +31012,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31162,7 +31162,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31309,7 +31309,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31450,7 +31450,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31591,7 +31591,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31732,7 +31732,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53454,
+        "idx": 53455,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31865,972 +31865,10 @@
       "transaction_id": "SE.4163"
     }
   ],
-  "quarterly": [
+  "errors": [
     {
-      "label": "Post-General 2026",
-      "coverage_start": "2026-10-15",
-      "coverage_end": "2026-11-23",
-      "raised": 191808.21,
-      "spent": 546376.5,
-      "transfers": null,
-      "cash_on_hand": 75126.68,
-      "top_donors": []
-    },
-    {
-      "label": "Pre-General 2026",
-      "coverage_start": "2026-10-01",
-      "coverage_end": "2026-10-14",
-      "raised": 133889.82,
-      "spent": 491250.62,
-      "transfers": null,
-      "cash_on_hand": 429694.97,
-      "top_donors": []
-    },
-    {
-      "label": "October Quarterly 2026",
-      "coverage_start": "2026-07-01",
-      "coverage_end": "2026-09-30",
-      "raised": 574978.15,
-      "spent": 299365.53,
-      "transfers": null,
-      "cash_on_hand": 787055.77,
-      "top_donors": [
-        {
-          "name": "GROW THE MAJORITY",
-          "amount": 77602.46,
-          "date": "2026-09-22",
-          "employer": null,
-          "city": "ALEXANDRIA",
-          "state": "VA"
-        },
-        {
-          "name": "GROW THE MAJORITY",
-          "amount": 44842.36,
-          "date": "2026-09-30",
-          "employer": null,
-          "city": "ALEXANDRIA",
-          "state": "VA"
-        },
-        {
-          "name": "EMMER MAJORITY BUILDERS",
-          "amount": 20084.01,
-          "date": "2026-08-31",
-          "employer": null,
-          "city": "ATHENS",
-          "state": "GA"
-        },
-        {
-          "name": "MERRIN VICTORY COMMITTEE",
-          "amount": 14023.2,
-          "date": "2026-09-30",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "EMMER MAJORITY BUILDERS",
-          "amount": 10417.23,
-          "date": "2026-09-30",
-          "employer": null,
-          "city": "ATHENS",
-          "state": "GA"
-        },
-        {
-          "name": "WINRED",
-          "amount": 9515.89,
-          "date": "2026-09-16",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "WINRED",
-          "amount": 9414.6,
-          "date": "2026-09-30",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "WINRED",
-          "amount": 8530.23,
-          "date": "2026-09-08",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "WINRED",
-          "amount": 7287.46,
-          "date": "2026-09-02",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "WINRED",
-          "amount": 7207.61,
-          "date": "2026-08-26",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "MERRIN VICTORY COMMITTEE",
-          "amount": 7000.0,
-          "date": "2026-08-06",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "BRAUER, CAMILLA",
-          "amount": 7000.0,
-          "date": "2026-09-29",
-          "employer": "RETIRED",
-          "city": "BRIDGETON",
-          "state": "MO"
-        },
-        {
-          "name": "PRESTON, HENRY LEBARON",
-          "amount": 7000.0,
-          "date": "2026-09-12",
-          "employer": "PRESTON GIULIANO CAPITAL PARTNERS",
-          "city": "SARASOTA",
-          "state": "FL"
-        },
-        {
-          "name": "REHNERT, GEOFFREY",
-          "amount": 7000.0,
-          "date": "2026-08-24",
-          "employer": "AUDAX GROUP",
-          "city": "BOSTON",
-          "state": "MA"
-        },
-        {
-          "name": "STOCK, JOHN",
-          "amount": 7000.0,
-          "date": "2026-09-30",
-          "employer": "TROMI CORP",
-          "city": "SANDUSKY",
-          "state": "OH"
-        },
-        {
-          "name": "WINRED",
-          "amount": 6354.7,
-          "date": "2026-09-09",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "WINRED",
-          "amount": 5119.03,
-          "date": "2026-09-03",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "CLUB FOR GROWTH PAC",
-          "amount": 5098.85,
-          "date": "2026-09-23",
-          "employer": null,
-          "city": "WASHINGTON",
-          "state": "DC"
-        },
-        {
-          "name": "U.S. ISRAEL PAC  (USI PAC)",
-          "amount": 5000.0,
-          "date": "2026-09-30",
-          "employer": null,
-          "city": "PEMBROKE PINES",
-          "state": "FL"
-        },
-        {
-          "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
-          "amount": 5000.0,
-          "date": "2026-09-30",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        }
-      ]
-    },
-    {
-      "label": "July Quarterly 2026",
-      "coverage_start": "2026-04-16",
-      "coverage_end": "2026-06-30",
-      "raised": 519413.84,
-      "spent": 196903.58,
-      "transfers": null,
-      "cash_on_hand": 511443.15,
-      "top_donors": [
-        {
-          "name": "GTM NOMINEE FUND: OH-09",
-          "amount": 152000.0,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "ALEXANDRIA",
-          "state": "VA"
-        },
-        {
-          "name": "GROW THE MAJORITY",
-          "amount": 42828.16,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "ALEXANDRIA",
-          "state": "VA"
-        },
-        {
-          "name": "DEREK MERRIN FOR CONGRESS - EMB NOMINEE FUND OH-09",
-          "amount": 39746.78,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "ATHENS",
-          "state": "GA"
-        },
-        {
-          "name": "MERRIN VICTORY COMMITTEE",
-          "amount": 22549.62,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "MERRIN FOR OH-09 REPUBLICAN NOMINEE FUND 2026",
-          "amount": 17297.54,
-          "date": "2026-05-08",
-          "employer": null,
-          "city": "MOUNTAIN BROOK",
-          "state": "AL"
-        },
-        {
-          "name": "MERRIN VICTORY COMMITTEE",
-          "amount": 16192.63,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "EMMER MAJORITY BUILDERS",
-          "amount": 15680.71,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "ATHENS",
-          "state": "GA"
-        },
-        {
-          "name": "WINRED",
-          "amount": 7179.83,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "WINRED",
-          "amount": 7030.18,
-          "date": "2026-06-02",
-          "employer": null,
-          "city": "CHEYENNE",
-          "state": "WY"
-        },
-        {
-          "name": "SANDLIAN, COLBY",
-          "amount": 6000.0,
-          "date": "2026-05-29",
-          "employer": "SELF-EMPLOYED",
-          "city": "WICHITA",
-          "state": "KS"
-        },
-        {
-          "name": "DEFEND OUR MAJORITY",
-          "amount": 5773.48,
-          "date": "2026-06-25",
-          "employer": null,
-          "city": "WASHINGTON",
-          "state": "DC"
-        },
-        {
-          "name": "TURNING POINT PAC INC.",
-          "amount": 5000.0,
-          "date": "2026-06-09",
-          "employer": null,
-          "city": "PHOENIX",
-          "state": "AZ"
-        },
-        {
-          "name": "THE EYE OF THE TIGER PAC",
-          "amount": 5000.0,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
-          "amount": 5000.0,
-          "date": "2026-06-02",
-          "employer": null,
-          "city": "ATHENS",
-          "state": "GA"
-        },
-        {
-          "name": "RAPTOR PAC",
-          "amount": 5000.0,
-          "date": "2026-05-14",
-          "employer": null,
-          "city": "MIDLAND",
-          "state": "TX"
-        },
-        {
-          "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
-          "amount": 5000.0,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "BETHESDA",
-          "state": "MD"
-        },
-        {
-          "name": "CONSERVATIVE OPPORTUNITY LEADERSHIP & ENTERPRISE PAC",
-          "amount": 5000.0,
-          "date": "2026-06-30",
-          "employer": null,
-          "city": "RESTON",
-          "state": "VA"
-        },
-        {
-          "name": "BUCKEYE LIBERTY PAC",
-          "amount": 5000.0,
-          "date": "2026-06-09",
-          "employer": null,
-          "city": "HUDSON",
-          "state": "WI"
-        },
-        {
-          "name": "BREAD FINANCIAL HOLDINGS, INC. PAC (AKA BREAD FINANCIAL PAC)",
-          "amount": 5000.0,
-          "date": "2026-06-22",
-          "employer": null,
-          "city": "PLANO",
-          "state": "TX"
-        },
-        {
-          "name": "AMERICAN REVIVAL PAC",
-          "amount": 5000.0,
-          "date": "2026-06-29",
-          "employer": null,
-          "city": "ALEXANDRIA",
-          "state": "VA"
-        }
-      ]
-    },
-    {
-      "label": "Pre-Primary 2026",
-      "coverage_start": "2026-04-01",
-      "coverage_end": "2026-04-15",
-      "raised": 6480.4,
-      "spent": 87078.99,
-      "transfers": null,
-      "cash_on_hand": 188932.89,
-      "top_donors": [
-        {
-          "name": "SWIGART, STEPHEN H MR",
-          "amount": 1000.0,
-          "date": "2026-04-15",
-          "employer": "SPARTAN CHEMICAL CO INC",
-          "city": "MAUMEE",
-          "state": "OH"
-        },
-        {
-          "name": "PALMER, JACK JR",
-          "amount": 1000.0,
-          "date": "2026-04-07",
-          "employer": "RETIRED",
-          "city": "BONITA SPRINGS",
-          "state": "FL"
-        },
-        {
-          "name": "WINRED",
-          "amount": 400.0,
-          "date": "2026-04-09",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "MURPHY, RON",
-          "amount": 260.25,
-          "date": "2026-04-07",
-          "employer": "SELF-EMPLOYED",
-          "city": "TOLEDO",
-          "state": "OH"
-        },
-        {
-          "name": "BENNETT, EMILY",
-          "amount": 250.0,
-          "date": "2026-04-15",
-          "employer": "BENNETT MANAGEMENT CORP",
-          "city": "FORT LAUDERDALE",
-          "state": "FL"
-        },
-        {
-          "name": "COOPER, FREDERICK",
-          "amount": 250.0,
-          "date": "2026-04-13",
-          "employer": "US FEDERAL GOVERNMENT",
-          "city": "MANASSAS",
-          "state": "VA"
-        },
-        {
-          "name": "ALLEN, DARRYL F MR",
-          "amount": 250.0,
-          "date": "2026-04-13",
-          "employer": "RETIRED",
-          "city": "SYLVANIA",
-          "state": "OH"
-        },
-        {
-          "name": "WINRED",
-          "amount": 240.11,
-          "date": "2026-04-15",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "DISHOP, RICHARD T",
-          "amount": 200.0,
-          "date": "2026-04-15",
-          "employer": "RETIRED",
-          "city": "BOWLING GREEN",
-          "state": "OH"
-        },
-        {
-          "name": "HUYGHE, WAYNE",
-          "amount": 156.15,
-          "date": "2026-04-07",
-          "employer": "RETIRED",
-          "city": "TOLEDO",
-          "state": "OH"
-        }
-      ]
-    },
-    {
-      "label": "April Quarterly 2026",
-      "coverage_start": "2026-01-01",
-      "coverage_end": "2026-03-31",
-      "raised": 142378.63,
-      "spent": 229588.89,
-      "transfers": null,
-      "cash_on_hand": 269531.48,
-      "top_donors": [
-        {
-          "name": "MERRIN, DEREK",
-          "amount": 75000.0,
-          "date": "2026-03-31",
-          "employer": "SELF-EMPLOYED",
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "BERNSTEIN, LAWRENCE",
-          "amount": 7000.0,
-          "date": "2026-02-18",
-          "employer": "AMBER MOUNTAIN",
-          "city": "MIAMI BEACH",
-          "state": "FL"
-        },
-        {
-          "name": "PECK, JOHN JR",
-          "amount": 3643.56,
-          "date": "2026-02-27",
-          "employer": "RETIRED",
-          "city": "DALLAS",
-          "state": "TX"
-        },
-        {
-          "name": "WINRED",
-          "amount": 3500.0,
-          "date": "2026-03-03",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "TEMPLETON, STEVEN",
-          "amount": 3500.0,
-          "date": "2026-01-28",
-          "employer": "TEMPLETON COMPANY",
-          "city": "WEST PALM BEACH",
-          "state": "FL"
-        },
-        {
-          "name": "GROFF, SUSAN",
-          "amount": 3500.0,
-          "date": "2026-03-31",
-          "employer": "RETIRED",
-          "city": "NORTHRIDGE",
-          "state": "CA"
-        },
-        {
-          "name": "GROFF, HOWARD",
-          "amount": 3500.0,
-          "date": "2026-03-31",
-          "employer": "RETIRED",
-          "city": "NORTHRIDGE",
-          "state": "CA"
-        },
-        {
-          "name": "BERNSTEIN, LAWRENCE",
-          "amount": 3500.0,
-          "date": "2026-02-18",
-          "employer": "AMBER MOUNTAIN",
-          "city": "MIAMI BEACH",
-          "state": "FL"
-        },
-        {
-          "name": "WINRED",
-          "amount": 3362.1,
-          "date": "2026-01-30",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "WINRED",
-          "amount": 2145.21,
-          "date": "2026-03-11",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "WURTH, STEVE",
-          "amount": 2000.0,
-          "date": "2026-03-09",
-          "employer": "WURTEC",
-          "city": "SYLVANIA",
-          "state": "OH"
-        },
-        {
-          "name": "SPENCER, RICHARD",
-          "amount": 1825.93,
-          "date": "2026-03-25",
-          "employer": "SPENCER ENTERPRISES",
-          "city": "FRESNO",
-          "state": "CA"
-        },
-        {
-          "name": "SWIGART, STEPHEN H MR",
-          "amount": 1000.0,
-          "date": "2026-02-19",
-          "employer": "SPARTAN CHEMICAL CO INC",
-          "city": "MAUMEE",
-          "state": "OH"
-        },
-        {
-          "name": "SAVAGE, JEFF",
-          "amount": 1000.0,
-          "date": "2026-03-24",
-          "employer": "SELF-EMPLOYED",
-          "city": "PERRYSBURG",
-          "state": "OH"
-        },
-        {
-          "name": "RIDI, DERGHAM",
-          "amount": 1000.0,
-          "date": "2026-03-26",
-          "employer": "S&G STORES",
-          "city": "MAUMEE",
-          "state": "OH"
-        },
-        {
-          "name": "CHOMCZYNSKI, PIOTR",
-          "amount": 1000.0,
-          "date": "2026-03-03",
-          "employer": null,
-          "city": "CINCINNATI",
-          "state": "OH"
-        },
-        {
-          "name": "CHOATE, ARTHUR C",
-          "amount": 1000.0,
-          "date": "2026-02-18",
-          "employer": "RETIRED",
-          "city": "CORAL GABLES",
-          "state": "FL"
-        },
-        {
-          "name": "CHOATE, ARTHUR C",
-          "amount": 1000.0,
-          "date": "2026-01-27",
-          "employer": "RETIRED",
-          "city": "CORAL GABLES",
-          "state": "FL"
-        },
-        {
-          "name": "WINRED",
-          "amount": 626.36,
-          "date": "2026-03-25",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "SEATON, DOUG",
-          "amount": 516.53,
-          "date": "2026-03-06",
-          "employer": "UPPER MIDWEST LAW CENTER",
-          "city": "LONGBOAT KEY",
-          "state": "FL"
-        }
-      ]
-    },
-    {
-      "label": "Year-End 2025",
-      "coverage_start": "2025-10-01",
-      "coverage_end": "2025-12-31",
-      "raised": 201839.41,
-      "spent": 194045.42,
-      "transfers": null,
-      "cash_on_hand": 356741.74,
-      "top_donors": [
-        {
-          "name": "MERRIN, DEREK",
-          "amount": 120000.0,
-          "date": "2025-12-31",
-          "employer": "SELF-EMPLOYED",
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "TAYLOR, MARGARETTA J",
-          "amount": 7000.0,
-          "date": "2025-12-30",
-          "employer": "RETIRED",
-          "city": "NEW YORK",
-          "state": "NY"
-        },
-        {
-          "name": "FLORY, DAVID",
-          "amount": 3500.0,
-          "date": "2025-12-20",
-          "employer": "RETIRED",
-          "city": "MIAMI BEACH",
-          "state": "FL"
-        },
-        {
-          "name": "TAYLOR, MARGARETTA J",
-          "amount": 3500.0,
-          "date": "2025-12-30",
-          "employer": "RETIRED",
-          "city": "NEW YORK",
-          "state": "NY"
-        },
-        {
-          "name": "NONEMAN, DENNIS J.",
-          "amount": 3500.0,
-          "date": "2025-10-14",
-          "employer": "NONEMAN REAL ESTATE COMPANY",
-          "city": "TOLEDO",
-          "state": "OH"
-        },
-        {
-          "name": "MCCARTHY, BRIAN",
-          "amount": 3500.0,
-          "date": "2025-10-14",
-          "employer": "SELF-EMPLOYED",
-          "city": "FORT LAUDERDALE",
-          "state": "FL"
-        },
-        {
-          "name": "LEDWELL, STEVE",
-          "amount": 3500.0,
-          "date": "2025-12-22",
-          "employer": "LEDWELL & SON ENTERPRISES",
-          "city": "TEXARKANA",
-          "state": "TX"
-        },
-        {
-          "name": "LAGOS, JAMES",
-          "amount": 3500.0,
-          "date": "2025-10-14",
-          "employer": "LAGOS & LAGOS",
-          "city": "SPRINGFIELD",
-          "state": "OH"
-        },
-        {
-          "name": "MERRIN VICTORY COMMITTEE",
-          "amount": 3498.77,
-          "date": "2025-12-31",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "SCHMITT, DAVID W",
-          "amount": 2500.0,
-          "date": "2025-10-14",
-          "employer": "SELF-EMPLOYED",
-          "city": "SYLVANIA",
-          "state": "OH"
-        },
-        {
-          "name": "LUDDY, ROBERT L",
-          "amount": 2500.0,
-          "date": "2025-12-30",
-          "employer": "CAPTIVE AIRE SYSTEMS",
-          "city": "RALEIGH",
-          "state": "NC"
-        },
-        {
-          "name": "ROBON, MARVIN",
-          "amount": 2250.0,
-          "date": "2025-11-25",
-          "employer": "BARKON & ROBON LTD",
-          "city": "MAUMEE",
-          "state": "OH"
-        },
-        {
-          "name": "GLASS CITY PAC",
-          "amount": 2027.01,
-          "date": "2025-12-31",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "EVANS, FRED W",
-          "amount": 2000.0,
-          "date": "2025-12-31",
-          "employer": "SELF-EMPLOYED",
-          "city": "STANLEY",
-          "state": "ND"
-        },
-        {
-          "name": "JOHNSON, DENNIS",
-          "amount": 2000.0,
-          "date": "2025-10-28",
-          "employer": "SUMMIT PETROLEUM",
-          "city": "MIDLAND",
-          "state": "TX"
-        },
-        {
-          "name": "WINRED",
-          "amount": 1921.2,
-          "date": "2025-10-30",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "HOJNACKI, MIKE",
-          "amount": 1500.0,
-          "date": "2025-10-14",
-          "employer": "HOJ DEVELOPMENT INC",
-          "city": "SYLVANNIA",
-          "state": "OH"
-        },
-        {
-          "name": "VAN HOOK, JAMES WARREN",
-          "amount": 1000.0,
-          "date": "2025-11-19",
-          "employer": "UNIVERSITY OF TOLEDO",
-          "city": "SYLVANIA",
-          "state": "OH"
-        },
-        {
-          "name": "VAN HOOK, JAMES WARREN",
-          "amount": 1000.0,
-          "date": "2025-11-16",
-          "employer": "UNIVERSITY OF TOLEDO",
-          "city": "SYLVANIA",
-          "state": "OH"
-        },
-        {
-          "name": "REICHERT, ROBERT",
-          "amount": 1000.0,
-          "date": "2025-10-27",
-          "employer": "DORR STREET CAFE",
-          "city": "OTTAWA HILLS",
-          "state": "OH"
-        }
-      ]
-    },
-    {
-      "label": "October Quarterly 2025",
-      "coverage_start": "2025-06-23",
-      "coverage_end": "2025-09-30",
-      "raised": 402925.53,
-      "spent": 53977.78,
-      "transfers": null,
-      "cash_on_hand": 348947.75,
-      "top_donors": [
-        {
-          "name": "MERRIN, DEREK",
-          "amount": 115000.0,
-          "date": "2025-09-30",
-          "employer": "SELF-EMPLOYED",
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "MERRIN FOR CONGRESS",
-          "amount": 54781.19,
-          "date": "2025-07-01",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "MERRIN VICTORY COMMITTEE",
-          "amount": 14770.78,
-          "date": "2025-09-30",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "WINRED",
-          "amount": 12133.71,
-          "date": "2025-09-29",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "WINRED",
-          "amount": 9361.77,
-          "date": "2025-07-01",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "WINRED",
-          "amount": 8215.1,
-          "date": "2025-07-22",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "WINRED",
-          "amount": 7781.84,
-          "date": "2025-09-30",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "RICKARD, DONALD RAY",
-          "amount": 7000.0,
-          "date": "2025-09-30",
-          "employer": "GOAL LINE STRATEGIES LLC",
-          "city": "WASHINGTON",
-          "state": "DC"
-        },
-        {
-          "name": "DEAN, WILLIAM R. JR.",
-          "amount": 7000.0,
-          "date": "2025-09-24",
-          "employer": "RETIRED",
-          "city": "XENIA",
-          "state": "OH"
-        },
-        {
-          "name": "DEAN, PAMELA S",
-          "amount": 7000.0,
-          "date": "2025-09-24",
-          "employer": "RETIRED",
-          "city": "XENIA",
-          "state": "OH"
-        },
-        {
-          "name": "BRINKMAN, THOMAS E JR",
-          "amount": 7000.0,
-          "date": "2025-09-09",
-          "employer": "RETIRED",
-          "city": "CINCINNATI",
-          "state": "OH"
-        },
-        {
-          "name": "BRINKMAN, CATHY F.",
-          "amount": 7000.0,
-          "date": "2025-09-09",
-          "employer": "RETIRED",
-          "city": "CINCINNATI",
-          "state": "OH"
-        },
-        {
-          "name": "KALMBACH, PAUL",
-          "amount": 7000.0,
-          "date": "2025-09-26",
-          "employer": "KALMBACH FEEDS",
-          "city": "UPPER SANDUSKY",
-          "state": "OH"
-        },
-        {
-          "name": "JOHNSON, JULIE",
-          "amount": 7000.0,
-          "date": "2025-09-25",
-          "employer": "RICH JOHNSON",
-          "city": "DUBLIN",
-          "state": "OH"
-        },
-        {
-          "name": "WENZEL, PHILIP",
-          "amount": 7000.0,
-          "date": "2025-06-25",
-          "employer": "RING LIMITED",
-          "city": "POWELL",
-          "state": "OH"
-        },
-        {
-          "name": "MERRIN VICTORY COMMITTEE",
-          "amount": 6962.19,
-          "date": "2025-09-30",
-          "employer": null,
-          "city": "MONCLOVA",
-          "state": "OH"
-        },
-        {
-          "name": "WINRED",
-          "amount": 6121.06,
-          "date": "2025-07-28",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        },
-        {
-          "name": "OSTERHAGE, CLARA",
-          "amount": 5000.0,
-          "date": "2025-09-09",
-          "employer": "GREAT CLIPS FRANCHISEE",
-          "city": "DAYTON",
-          "state": "OH"
-        },
-        {
-          "name": "JAMES, GARY",
-          "amount": 5000.0,
-          "date": "2025-09-17",
-          "employer": "DYNALAR, INC",
-          "city": "REYNOLDSBURG",
-          "state": "OH"
-        },
-        {
-          "name": "WINRED",
-          "amount": 4854.92,
-          "date": "2025-09-24",
-          "employer": null,
-          "city": "ARLINGTON",
-          "state": "VA"
-        }
-      ]
+      "step": "quarterly",
+      "error": "429 Client Error: Too Many Requests for url: https://api.open.fec.gov/v1/committee/C00909630/filings/?per_page=20&sort=-coverage_end_date&cycle=2026&page=1&api_key=REDACTED"
     }
   ]
 }
