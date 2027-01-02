@@ -1,7 +1,7 @@
 {
   "fec_id": "H2OH09031",
   "name": "KAPTUR, MARCY HON. M.C.",
-  "fetched_at": "2027-01-02T04:57:48.698472+00:00",
+  "fetched_at": "2027-01-02T13:05:00.655522+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -491,7 +491,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -516,7 +516,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -629,7 +630,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -654,7 +655,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -767,7 +769,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -792,7 +794,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -905,7 +908,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -930,7 +933,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1043,7 +1047,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -1068,7 +1072,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1181,7 +1186,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -1211,7 +1216,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -1334,7 +1340,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -1362,7 +1368,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -1481,7 +1488,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -1509,7 +1516,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -1628,7 +1636,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -1658,7 +1666,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -1781,7 +1790,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -1806,7 +1815,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1919,7 +1929,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -1944,7 +1954,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2057,7 +2068,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -2082,7 +2093,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2195,7 +2207,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -2224,7 +2236,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -2345,7 +2358,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -2375,7 +2388,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -2498,7 +2512,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -2528,7 +2542,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -2651,7 +2666,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -2682,7 +2697,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2014,
@@ -2807,7 +2823,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -2839,7 +2855,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -2966,7 +2983,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -2992,7 +3009,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3107,7 +3125,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -3133,7 +3151,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3248,7 +3267,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -3278,7 +3297,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -3401,7 +3421,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -3433,7 +3453,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -3560,7 +3581,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -3589,7 +3610,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -3710,7 +3732,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -3735,7 +3757,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3848,7 +3871,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -3879,7 +3902,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2014,
@@ -4004,7 +4028,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -4029,7 +4053,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4142,7 +4167,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -4171,7 +4196,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -4292,7 +4318,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -4318,7 +4344,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4328,19 +4355,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -4433,7 +4460,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -4461,7 +4488,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -4580,7 +4608,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -4608,7 +4636,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -4727,7 +4756,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -4755,7 +4784,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -4874,7 +4904,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -4904,7 +4934,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -5027,7 +5058,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -5057,7 +5088,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -5180,7 +5212,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -5209,7 +5241,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -5330,7 +5363,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -5359,7 +5392,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -5480,7 +5514,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -5509,7 +5543,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -5630,7 +5665,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -5659,7 +5694,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -5780,7 +5816,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -5813,7 +5849,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -5942,7 +5979,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -5972,7 +6009,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -6095,7 +6133,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -6124,7 +6162,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -6245,7 +6284,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -6275,7 +6314,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -6398,7 +6438,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -6424,7 +6464,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -6434,19 +6475,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -6539,7 +6580,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -6571,7 +6612,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6698,7 +6740,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -6730,7 +6772,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6857,7 +6900,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -6886,7 +6929,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -7007,7 +7051,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -7032,7 +7076,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7145,7 +7190,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -7170,7 +7215,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7283,7 +7329,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -7309,7 +7355,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7319,19 +7366,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7424,7 +7471,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -7454,7 +7501,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -7577,7 +7625,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -7606,7 +7654,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -7727,7 +7776,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -7756,7 +7805,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -7877,7 +7927,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -7906,7 +7956,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8027,7 +8078,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -8056,7 +8107,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8177,7 +8229,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -8203,7 +8255,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -8213,19 +8266,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -8318,7 +8371,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -8344,7 +8397,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -8354,19 +8408,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -8459,7 +8513,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -8487,7 +8541,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -8606,7 +8661,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -8635,7 +8690,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8756,7 +8812,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -8785,7 +8841,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8906,7 +8963,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -8936,7 +8993,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -9059,7 +9117,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -9088,7 +9146,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -9209,7 +9268,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -9236,7 +9295,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9353,7 +9413,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -9378,7 +9438,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9491,7 +9552,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -9520,7 +9581,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -9641,7 +9703,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -9666,7 +9728,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9779,7 +9842,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -9808,7 +9871,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -9929,7 +9993,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -9955,7 +10019,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -9965,19 +10030,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -10070,7 +10135,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -10103,7 +10168,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -10232,7 +10298,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -10265,7 +10331,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -10394,7 +10461,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -10427,7 +10494,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -10556,7 +10624,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -10588,7 +10656,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -10715,7 +10784,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -10741,7 +10810,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -10751,19 +10821,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -10856,7 +10926,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -10885,7 +10955,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -11006,7 +11077,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -11039,7 +11110,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -11168,7 +11240,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -11201,7 +11273,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -11330,7 +11403,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -11360,7 +11433,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -11483,7 +11557,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -11512,7 +11586,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -11633,7 +11708,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -11662,7 +11737,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -11783,7 +11859,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -11809,7 +11885,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11819,19 +11896,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -11924,7 +12001,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -11953,7 +12030,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -12074,7 +12152,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -12100,7 +12178,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12215,7 +12294,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -12241,7 +12320,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12356,7 +12436,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -12385,7 +12465,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -12506,7 +12587,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -12536,7 +12617,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -12659,7 +12741,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -12685,7 +12767,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12695,19 +12778,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -12800,7 +12883,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -12826,7 +12909,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12836,19 +12920,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -12941,7 +13025,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -12970,7 +13054,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13091,7 +13176,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -13124,7 +13209,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -13253,7 +13339,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -13278,7 +13364,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13391,7 +13478,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -13420,7 +13507,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13541,7 +13629,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -13573,7 +13661,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -13700,7 +13789,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -13732,7 +13821,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -13859,7 +13949,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -13887,7 +13977,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -14006,7 +14097,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -14034,7 +14125,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -14153,7 +14245,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -14178,7 +14270,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14291,7 +14384,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -14324,7 +14417,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -14453,7 +14547,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -14486,7 +14580,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -14615,7 +14710,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -14648,7 +14743,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -14777,7 +14873,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -14810,7 +14906,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -14939,7 +15036,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -14972,7 +15069,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -15101,7 +15199,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -15127,7 +15225,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -15137,19 +15236,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -15242,7 +15341,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -15267,7 +15366,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15380,7 +15480,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -15405,7 +15505,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15518,7 +15619,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -15545,7 +15646,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -15662,7 +15764,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -15694,7 +15796,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -15821,7 +15924,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -15851,7 +15954,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -15974,7 +16078,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -16000,7 +16104,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -16010,19 +16115,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -16115,7 +16220,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -16145,7 +16250,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -16268,7 +16374,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -16293,7 +16399,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16406,7 +16513,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -16431,7 +16538,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16544,7 +16652,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -16570,7 +16678,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -16580,19 +16689,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -16685,7 +16794,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -16714,7 +16823,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -16835,7 +16945,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -16868,7 +16978,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -16997,7 +17108,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -17029,7 +17140,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -17156,7 +17268,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -17188,7 +17300,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -17315,7 +17428,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -17340,7 +17453,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17453,7 +17567,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -17479,7 +17593,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -17489,19 +17604,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -17594,7 +17709,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -17627,7 +17742,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -17756,7 +17872,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -17789,7 +17905,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -17918,7 +18035,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -17943,7 +18060,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -18056,7 +18174,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -18082,7 +18200,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -18092,19 +18211,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -18197,7 +18316,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -18227,7 +18346,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -18350,7 +18470,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -18380,7 +18500,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -18503,7 +18624,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -18532,7 +18653,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -18653,7 +18775,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -18682,7 +18804,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -18803,7 +18926,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -18836,7 +18959,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -18965,7 +19089,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -18998,7 +19122,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19127,7 +19252,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -19159,7 +19284,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -19286,7 +19412,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -19312,7 +19438,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -19322,19 +19449,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -19427,7 +19554,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -19456,7 +19583,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -19577,7 +19705,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -19606,7 +19734,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -19727,7 +19856,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -19756,7 +19885,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -19877,7 +20007,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -19903,7 +20033,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -19913,19 +20044,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20018,7 +20149,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -20044,7 +20175,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -20054,19 +20186,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20159,7 +20291,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -20185,7 +20317,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -20195,19 +20328,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20300,7 +20433,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -20325,7 +20458,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -20438,7 +20572,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -20468,7 +20602,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -20591,7 +20726,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -20623,7 +20758,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -20750,7 +20886,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -20780,7 +20916,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -20903,7 +21040,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -20935,7 +21072,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -21062,7 +21200,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -21090,7 +21228,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -21209,7 +21348,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -21237,7 +21376,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -21356,7 +21496,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -21381,7 +21521,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -21494,7 +21635,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -21527,7 +21668,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -21656,7 +21798,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -21686,7 +21828,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -21809,7 +21952,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -21839,7 +21982,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -21962,7 +22106,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -21987,7 +22131,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -22100,7 +22245,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -22130,7 +22275,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -22253,7 +22399,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -22286,7 +22432,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -22415,7 +22562,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -22448,7 +22595,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -22577,7 +22725,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -22604,7 +22752,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -22721,7 +22870,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -22751,7 +22900,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -22874,7 +23024,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -22899,7 +23049,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -23012,7 +23163,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -23039,7 +23190,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -23156,7 +23308,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -23181,7 +23333,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -23294,7 +23447,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -23326,7 +23479,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -23453,7 +23607,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -23478,7 +23632,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -23591,7 +23746,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -23623,7 +23778,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -23750,7 +23906,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -23782,7 +23938,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -23909,7 +24066,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -23941,7 +24098,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24068,7 +24226,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -24100,7 +24258,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24227,7 +24386,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -24259,7 +24418,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24386,7 +24546,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -24411,7 +24571,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -24524,7 +24685,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -24557,7 +24718,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -24686,7 +24848,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -24711,7 +24873,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -24824,7 +24987,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -24849,7 +25012,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -24962,7 +25126,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -24991,7 +25155,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -25112,7 +25277,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -25141,7 +25306,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -25262,7 +25428,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -25295,7 +25461,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -25424,7 +25591,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -25454,7 +25621,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -25577,7 +25745,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -25602,7 +25770,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -25715,7 +25884,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -25745,7 +25914,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -25868,7 +26038,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -25898,7 +26068,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -26021,7 +26192,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -26048,7 +26219,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -26165,7 +26337,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -26192,7 +26364,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -26309,7 +26482,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -26336,7 +26509,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -26453,7 +26627,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -26480,7 +26654,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -26597,7 +26772,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -26630,7 +26805,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -26759,7 +26935,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -26809,7 +26985,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -26972,7 +27149,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -27022,7 +27199,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -27185,7 +27363,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -27217,7 +27395,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -27344,7 +27523,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -27376,7 +27555,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -27503,7 +27683,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -27553,7 +27733,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -27716,7 +27897,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -27766,7 +27947,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -27929,7 +28111,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -27962,7 +28144,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -28091,7 +28274,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -28123,7 +28306,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28250,7 +28434,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -28282,7 +28466,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28409,7 +28594,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -28441,7 +28626,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28568,7 +28754,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -28600,7 +28786,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28727,7 +28914,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -28752,7 +28939,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -28865,7 +29053,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -28895,7 +29083,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -29018,7 +29207,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -29051,7 +29240,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -29180,7 +29370,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -29213,7 +29403,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -29342,7 +29533,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -29375,7 +29566,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -29504,7 +29696,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -29529,7 +29721,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -29642,7 +29835,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -29672,7 +29865,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -29795,7 +29989,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -29825,7 +30019,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -29948,7 +30143,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -29976,7 +30171,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -30095,7 +30291,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -30123,7 +30319,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -30242,7 +30439,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -30270,7 +30467,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -30389,7 +30587,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -30417,7 +30615,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -30536,7 +30735,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "M.C.",
@@ -30564,7 +30763,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -30683,7 +30883,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -30716,7 +30916,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -30845,7 +31046,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -30878,7 +31079,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -31007,7 +31209,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -31040,7 +31242,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -31169,7 +31372,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -31199,7 +31402,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -31322,7 +31526,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -31355,7 +31559,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -31484,7 +31689,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -31514,7 +31719,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -31637,7 +31843,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -31670,7 +31876,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -31799,7 +32006,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -31832,7 +32039,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -31961,7 +32169,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -31994,7 +32202,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -32123,7 +32332,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -32156,7 +32365,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -32285,7 +32495,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -32318,7 +32528,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -32447,7 +32658,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -32472,7 +32683,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -32585,7 +32797,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -32618,7 +32830,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -32747,7 +32960,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -32780,7 +32993,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -32909,7 +33123,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -32942,7 +33156,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -33071,7 +33286,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -33104,7 +33319,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -33233,7 +33449,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -33266,7 +33482,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -33395,7 +33612,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "HON. M.C. MARCY",
@@ -33428,7 +33645,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -33557,7 +33775,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -33587,7 +33805,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -33710,7 +33929,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -33740,7 +33959,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -33863,7 +34083,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCIA",
@@ -33891,7 +34111,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -34010,7 +34231,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -34040,7 +34261,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -34163,7 +34385,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -34193,7 +34415,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -34316,7 +34539,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -34343,7 +34566,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -34460,7 +34684,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCIA",
@@ -34488,7 +34712,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -34607,7 +34832,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -34634,7 +34859,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -34751,7 +34977,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCIA",
@@ -34779,7 +35005,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -34898,7 +35125,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -34923,7 +35150,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -35036,7 +35264,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCIA",
@@ -35064,7 +35292,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -35183,7 +35412,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -35210,7 +35439,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -35327,7 +35557,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -35354,7 +35584,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -35471,7 +35702,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -35498,7 +35729,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -35615,7 +35847,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -35642,7 +35874,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -35759,7 +35992,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -35786,7 +36019,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -35903,7 +36137,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY HON. M.C.",
@@ -35936,7 +36170,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -36065,7 +36300,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -36092,7 +36327,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -36209,7 +36445,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -36236,7 +36472,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -36353,7 +36590,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -36380,7 +36617,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -36497,7 +36735,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -36524,7 +36762,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -36641,7 +36880,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -36668,7 +36907,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -36785,7 +37025,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -36923,7 +37163,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -37061,7 +37301,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -37199,7 +37439,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -37226,7 +37466,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -37343,7 +37584,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -37370,7 +37611,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -37487,7 +37729,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -37514,7 +37756,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -37631,7 +37874,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH09031",
-        "idx": 35708,
+        "idx": 36346,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MARCY",
@@ -37658,7 +37901,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -37963,10 +38207,10 @@
       "label": "July Quarterly 2026",
       "coverage_start": "2026-04-16",
       "coverage_end": "2026-06-30",
-      "raised": 917949.2,
+      "raised": 918149.2,
       "spent": 519397.01,
       "transfers": null,
-      "cash_on_hand": 3491468.0,
+      "cash_on_hand": 3491668.0,
       "top_donors": [
         {
           "name": "HOUSE VICTORY PROJECT 2026",

@@ -1,7 +1,7 @@
 {
   "fec_id": "C00934240",
   "name": "KNICKERBOCKER FOR CONGRESS",
-  "fetched_at": "2027-01-02T04:57:52.351252+00:00",
+  "fetched_at": "2027-01-02T13:05:24.928234+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -264,73 +264,6 @@
     {
       "additional_bank_names": null,
       "amendment_chain": [
-        2043102
-      ],
-      "amendment_indicator": null,
-      "amendment_version": 0,
-      "bank_depository_city": null,
-      "bank_depository_name": null,
-      "bank_depository_state": null,
-      "bank_depository_street_1": null,
-      "bank_depository_street_2": null,
-      "bank_depository_zip": null,
-      "beginning_image_number": "202610299945271513",
-      "candidate_id": null,
-      "candidate_name": null,
-      "cash_on_hand_beginning_period": null,
-      "cash_on_hand_end_period": null,
-      "committee_id": "C00934240",
-      "committee_name": "KNICKERBOCKER FOR CONGRESS",
-      "committee_type": "H",
-      "coverage_end_date": null,
-      "coverage_start_date": null,
-      "csv_url": "https://docquery.fec.gov/csv/102/2043102.csv",
-      "cycle": 2026,
-      "debts_owed_by_committee": null,
-      "debts_owed_to_committee": null,
-      "document_description": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED 2026",
-      "document_type": null,
-      "document_type_full": null,
-      "election_year": null,
-      "ending_image_number": "202610299945271513",
-      "fec_file_id": "FEC-2043102",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2043102.fec",
-      "file_number": 2043102,
-      "form_category": "NOTICE",
-      "form_type": "F6",
-      "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00934240/2043102/",
-      "is_amended": false,
-      "means_filed": "e-file",
-      "most_recent": null,
-      "most_recent_file_number": 2043102,
-      "net_donations": null,
-      "office": "H",
-      "opposition_personal_funds": null,
-      "pages": 1,
-      "party": null,
-      "pdf_url": "https://docquery.fec.gov/pdf/513/202610299945271513/202610299945271513.pdf",
-      "previous_file_number": 2043102,
-      "primary_general_indicator": null,
-      "receipt_date": "2026-10-29T00:00:00",
-      "report_type": null,
-      "report_type_full": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED",
-      "report_year": 2026,
-      "request_type": null,
-      "senate_personal_funds": null,
-      "state": null,
-      "sub_id": "4102920261615418443",
-      "total_communication_cost": null,
-      "total_disbursements": null,
-      "total_independent_expenditures": null,
-      "total_individual_contributions": null,
-      "total_receipts": null,
-      "treasurer_name": "MURRAY, ALLISON",
-      "update_date": "2026-10-29"
-    },
-    {
-      "additional_bank_names": null,
-      "amendment_chain": [
         2041587,
         2043493
       ],
@@ -395,6 +328,73 @@
       "total_receipts": null,
       "treasurer_name": "MURRAY, ALLISON",
       "update_date": "2026-10-29"
+    },
+    {
+      "additional_bank_names": null,
+      "amendment_chain": [
+        2043496
+      ],
+      "amendment_indicator": null,
+      "amendment_version": 0,
+      "bank_depository_city": null,
+      "bank_depository_name": null,
+      "bank_depository_state": null,
+      "bank_depository_street_1": null,
+      "bank_depository_street_2": null,
+      "bank_depository_zip": null,
+      "beginning_image_number": "202610299945297875",
+      "candidate_id": null,
+      "candidate_name": null,
+      "cash_on_hand_beginning_period": null,
+      "cash_on_hand_end_period": null,
+      "committee_id": "C00934240",
+      "committee_name": "KNICKERBOCKER FOR CONGRESS",
+      "committee_type": "H",
+      "coverage_end_date": null,
+      "coverage_start_date": null,
+      "csv_url": "https://docquery.fec.gov/csv/496/2043496.csv",
+      "cycle": 2026,
+      "debts_owed_by_committee": null,
+      "debts_owed_to_committee": null,
+      "document_description": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED 2026",
+      "document_type": null,
+      "document_type_full": null,
+      "election_year": null,
+      "ending_image_number": "202610299945297876",
+      "fec_file_id": "FEC-2043496",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2043496.fec",
+      "file_number": 2043496,
+      "form_category": "NOTICE",
+      "form_type": "F6",
+      "house_personal_funds": null,
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00934240/2043496/",
+      "is_amended": false,
+      "means_filed": "e-file",
+      "most_recent": null,
+      "most_recent_file_number": 2043496,
+      "net_donations": null,
+      "office": "H",
+      "opposition_personal_funds": null,
+      "pages": 2,
+      "party": null,
+      "pdf_url": "https://docquery.fec.gov/pdf/875/202610299945297875/202610299945297875.pdf",
+      "previous_file_number": 2043496,
+      "primary_general_indicator": null,
+      "receipt_date": "2026-10-29T00:00:00",
+      "report_type": null,
+      "report_type_full": "48-HOUR NOTICE OF CONTRIBUTIONS OR LOANS RECEIVED",
+      "report_year": 2026,
+      "request_type": null,
+      "senate_personal_funds": null,
+      "state": null,
+      "sub_id": "4102920261615418700",
+      "total_communication_cost": null,
+      "total_disbursements": null,
+      "total_independent_expenditures": null,
+      "total_individual_contributions": null,
+      "total_receipts": null,
+      "treasurer_name": "MURRAY, ALLISON",
+      "update_date": "2026-10-29"
     }
   ],
   "schedule_a": [
@@ -426,7 +426,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -489,7 +490,8 @@
         "committee_type_full": "PAC - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -613,7 +615,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -676,7 +679,8 @@
         "committee_type_full": "PAC - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -800,7 +804,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -868,7 +873,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -1002,7 +1008,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1089,7 +1096,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1978,
@@ -1261,7 +1269,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1349,7 +1358,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -1523,7 +1533,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1590,7 +1601,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -1722,7 +1734,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1792,7 +1805,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -1918,7 +1932,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1985,7 +2000,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -2117,7 +2133,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2253,7 +2270,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2327,7 +2345,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -2473,7 +2492,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2609,7 +2629,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2745,7 +2766,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2819,7 +2841,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -2965,7 +2988,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3101,7 +3125,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3175,7 +3200,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3321,7 +3347,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3457,7 +3484,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3593,7 +3621,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3667,7 +3696,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3813,7 +3843,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3885,7 +3916,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2008,
@@ -4027,7 +4059,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4163,7 +4196,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4237,7 +4271,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -4383,7 +4418,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4519,7 +4555,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4655,7 +4692,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4729,7 +4767,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -4875,7 +4914,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5011,7 +5051,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5085,7 +5126,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -5231,7 +5273,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5367,7 +5410,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5503,7 +5547,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5577,7 +5622,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -5723,7 +5769,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5859,7 +5906,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5933,7 +5981,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -6079,7 +6128,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6215,7 +6265,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6289,7 +6340,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -6435,7 +6487,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6571,7 +6624,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6645,7 +6699,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -6791,7 +6846,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6927,7 +6983,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7001,7 +7058,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7147,7 +7205,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7283,7 +7342,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7357,7 +7417,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7503,7 +7564,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7583,7 +7645,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1992,
@@ -7741,7 +7804,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7877,7 +7941,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7951,7 +8016,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8097,7 +8163,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8233,7 +8300,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8369,7 +8437,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8443,7 +8512,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8589,7 +8659,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8725,7 +8796,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8799,7 +8871,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8945,7 +9018,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9081,7 +9155,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9217,7 +9292,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9291,7 +9367,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -9443,7 +9520,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9578,7 +9656,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9713,7 +9792,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9848,7 +9928,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9983,7 +10064,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10118,7 +10200,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10253,7 +10336,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10388,7 +10472,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10523,7 +10608,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10658,7 +10744,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10793,7 +10880,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10928,7 +11016,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11063,7 +11152,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11198,7 +11288,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11333,7 +11424,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11468,7 +11560,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11603,7 +11696,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11738,7 +11832,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11873,7 +11968,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12008,7 +12104,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12143,7 +12240,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12278,7 +12376,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12413,7 +12512,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12548,7 +12648,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12683,7 +12784,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12818,7 +12920,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12953,7 +13056,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13088,7 +13192,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13223,7 +13328,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13321,7 +13427,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -13424,7 +13531,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13559,7 +13667,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13694,7 +13803,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13829,7 +13939,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13964,7 +14075,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14099,7 +14211,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14234,7 +14347,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14369,7 +14483,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14504,7 +14619,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14622,7 +14738,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -14765,7 +14882,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14900,7 +15018,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15035,7 +15154,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15170,7 +15290,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15305,7 +15426,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15440,7 +15562,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15575,7 +15698,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15710,7 +15834,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15845,7 +15970,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15980,7 +16106,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16115,7 +16242,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16250,7 +16378,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026

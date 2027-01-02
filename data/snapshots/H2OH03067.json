@@ -1,7 +1,7 @@
 {
   "fec_id": "H2OH03067",
   "name": "TURNER, MICHAEL R",
-  "fetched_at": "2027-01-02T04:59:39.692402+00:00",
+  "fetched_at": "2027-01-02T13:06:59.619575+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -466,7 +466,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -491,7 +491,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -604,7 +605,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -629,7 +630,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -742,7 +744,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -767,7 +769,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -880,7 +883,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -905,7 +908,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1018,7 +1022,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1043,7 +1047,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1156,7 +1161,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1181,7 +1186,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1294,7 +1300,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1319,7 +1325,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1432,7 +1439,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1457,7 +1464,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1570,7 +1578,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -1595,7 +1603,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1708,7 +1717,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1733,7 +1742,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1846,7 +1856,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -1871,7 +1881,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1984,7 +1995,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -2009,7 +2020,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2122,7 +2134,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -2147,7 +2159,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2260,7 +2273,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -2293,7 +2306,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -2422,7 +2436,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -2447,7 +2461,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2560,7 +2575,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -2592,7 +2607,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -2719,7 +2735,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -2745,7 +2761,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -2860,7 +2877,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -2886,7 +2903,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3001,7 +3019,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -3026,7 +3044,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3139,7 +3158,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -3164,7 +3183,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3277,7 +3297,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3309,7 +3329,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -3436,7 +3457,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3468,7 +3489,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -3595,7 +3617,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3627,7 +3649,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -3754,7 +3777,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3786,7 +3809,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -3913,7 +3937,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -3945,7 +3969,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -4072,7 +4097,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R",
@@ -4099,7 +4124,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -4216,7 +4242,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4241,7 +4267,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4354,7 +4381,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4379,7 +4406,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4492,7 +4520,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4517,7 +4545,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4630,7 +4659,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -4662,7 +4691,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -4789,7 +4819,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -4814,7 +4844,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4927,7 +4958,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -4959,7 +4990,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -5086,7 +5118,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5118,7 +5150,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -5245,7 +5278,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -5270,7 +5303,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5383,7 +5417,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R",
@@ -5410,7 +5444,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -5527,7 +5562,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5559,7 +5594,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -5686,7 +5722,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5718,7 +5754,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -5845,7 +5882,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -5877,7 +5914,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6004,7 +6042,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6029,7 +6067,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6142,7 +6181,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6169,7 +6208,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -6286,7 +6326,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -6318,7 +6358,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6445,7 +6486,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -6477,7 +6518,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6604,7 +6646,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6629,7 +6671,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6742,7 +6785,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -6767,7 +6810,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6880,7 +6924,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -6912,7 +6956,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7039,7 +7084,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7071,7 +7116,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7198,7 +7244,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7230,7 +7276,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7357,7 +7404,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7389,7 +7436,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7516,7 +7564,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7548,7 +7596,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7675,7 +7724,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -7701,7 +7750,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7816,7 +7866,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -7848,7 +7898,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7975,7 +8026,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8007,7 +8058,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -8134,7 +8186,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8166,7 +8218,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -8293,7 +8346,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8325,7 +8378,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -8452,7 +8506,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8484,7 +8538,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -8611,7 +8666,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8643,7 +8698,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -8770,7 +8826,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8802,7 +8858,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -8929,7 +8986,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -8961,7 +9018,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -9088,7 +9146,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9114,7 +9172,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -9229,7 +9288,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -9254,7 +9313,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9367,7 +9427,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -9392,7 +9452,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9505,7 +9566,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9530,7 +9591,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9643,7 +9705,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9669,7 +9731,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -9784,7 +9847,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9810,7 +9873,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -9925,7 +9989,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -9950,7 +10014,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10063,7 +10128,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10089,7 +10154,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -10204,7 +10270,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10230,7 +10296,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -10345,7 +10412,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10370,7 +10437,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10483,7 +10551,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10509,7 +10577,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -10624,7 +10693,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10650,7 +10719,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -10765,7 +10835,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10790,7 +10860,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10903,7 +10974,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -10928,7 +10999,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11041,7 +11113,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11067,7 +11139,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11182,7 +11255,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11208,7 +11281,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11323,7 +11397,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11348,7 +11422,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11461,7 +11536,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11487,7 +11562,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11602,7 +11678,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11628,7 +11704,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11743,7 +11820,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11769,7 +11846,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11884,7 +11962,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -11909,7 +11987,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12022,7 +12101,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12047,7 +12126,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12160,7 +12240,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12185,7 +12265,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12298,7 +12379,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12323,7 +12404,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12436,7 +12518,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12462,7 +12544,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12577,7 +12660,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12603,7 +12686,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12718,7 +12802,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12744,7 +12828,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12859,7 +12944,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -12884,7 +12969,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12997,7 +13083,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13023,7 +13109,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13138,7 +13225,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13164,7 +13251,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13279,7 +13367,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -13304,7 +13392,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13417,7 +13506,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13443,7 +13532,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13558,7 +13648,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13584,7 +13674,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13699,7 +13790,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -13724,7 +13815,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13837,7 +13929,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MIKE",
@@ -13862,7 +13954,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13975,7 +14068,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MIKE",
@@ -14000,7 +14093,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14113,7 +14207,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -14138,7 +14232,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14251,7 +14346,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL R REP.",
@@ -14276,7 +14371,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14389,7 +14485,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14414,7 +14510,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14527,7 +14624,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14552,7 +14649,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14665,7 +14763,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14690,7 +14788,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14803,7 +14902,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14828,7 +14927,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14941,7 +15041,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -14966,7 +15066,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15079,7 +15180,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH03067",
-        "idx": 35485,
+        "idx": 36118,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MICHAEL",
@@ -15104,7 +15205,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026

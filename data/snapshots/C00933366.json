@@ -1,7 +1,7 @@
 {
   "fec_id": "C00933366",
   "name": "POINDEXTER FOR CONGRESS",
-  "fetched_at": "2027-01-02T04:59:29.830929+00:00",
+  "fetched_at": "2027-01-02T13:06:57.993911+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -63,9 +63,9 @@
     {
       "additional_bank_names": null,
       "amendment_chain": [
-        2038123,
-        2051699,
-        2062543
+        2056703,
+        2059671,
+        2062545
       ],
       "amendment_indicator": "A",
       "amendment_version": 2,
@@ -75,57 +75,57 @@
       "bank_depository_street_1": null,
       "bank_depository_street_2": null,
       "bank_depository_zip": null,
-      "beginning_image_number": "202612289956798603",
+      "beginning_image_number": "202612289956798976",
       "candidate_id": null,
       "candidate_name": null,
-      "cash_on_hand_beginning_period": 1075917.86,
-      "cash_on_hand_end_period": 797089.32,
+      "cash_on_hand_beginning_period": 797089.32,
+      "cash_on_hand_end_period": 61280.59,
       "committee_id": "C00933366",
       "committee_name": "POINDEXTER FOR CONGRESS",
       "committee_type": "H",
-      "coverage_end_date": "2026-10-14",
-      "coverage_start_date": "2026-10-01",
-      "csv_url": "https://docquery.fec.gov/csv/543/2062543.csv",
+      "coverage_end_date": "2026-11-23",
+      "coverage_start_date": "2026-10-15",
+      "csv_url": "https://docquery.fec.gov/csv/545/2062545.csv",
       "cycle": 2026,
-      "debts_owed_by_committee": 0.0,
+      "debts_owed_by_committee": 18900.0,
       "debts_owed_to_committee": 0.0,
-      "document_description": "PRE-GENERAL 2026",
+      "document_description": "POST-GENERAL 2026",
       "document_type": null,
       "document_type_full": null,
       "election_year": null,
-      "ending_image_number": "202612289956798974",
-      "fec_file_id": "FEC-2062543",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2062543.fec",
-      "file_number": 2062543,
+      "ending_image_number": "202612289956799412",
+      "fec_file_id": "FEC-2062545",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2062545.fec",
+      "file_number": 2062545,
       "form_category": "REPORT",
       "form_type": "F3",
       "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2062543/",
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2062545/",
       "is_amended": false,
       "means_filed": "e-file",
       "most_recent": true,
-      "most_recent_file_number": 2062543,
+      "most_recent_file_number": 2062545,
       "net_donations": null,
       "office": "H",
       "opposition_personal_funds": null,
-      "pages": 372,
+      "pages": 437,
       "party": null,
-      "pdf_url": "https://docquery.fec.gov/pdf/603/202612289956798603/202612289956798603.pdf",
-      "previous_file_number": 2051699,
+      "pdf_url": "https://docquery.fec.gov/pdf/976/202612289956798976/202612289956798976.pdf",
+      "previous_file_number": 2059671,
       "primary_general_indicator": "P",
       "receipt_date": "2026-12-28T00:00:00",
-      "report_type": "12G",
-      "report_type_full": "PRE-GENERAL",
+      "report_type": "30G",
+      "report_type_full": "POST-GENERAL",
       "report_year": 2026,
       "request_type": null,
       "senate_personal_funds": null,
       "state": null,
-      "sub_id": "4122820261740430028",
+      "sub_id": "4122820261740430029",
       "total_communication_cost": null,
-      "total_disbursements": 920601.45,
+      "total_disbursements": 1339784.07,
       "total_independent_expenditures": null,
       "total_individual_contributions": null,
-      "total_receipts": 641772.91,
+      "total_receipts": 603975.34,
       "treasurer_name": "DUFOUR, THOMAS",
       "update_date": "2026-12-28"
     },
@@ -201,9 +201,9 @@
     {
       "additional_bank_names": null,
       "amendment_chain": [
-        2056703,
-        2059671,
-        2062545
+        2038123,
+        2051699,
+        2062543
       ],
       "amendment_indicator": "A",
       "amendment_version": 2,
@@ -213,57 +213,57 @@
       "bank_depository_street_1": null,
       "bank_depository_street_2": null,
       "bank_depository_zip": null,
-      "beginning_image_number": "202612289956798976",
+      "beginning_image_number": "202612289956798603",
       "candidate_id": null,
       "candidate_name": null,
-      "cash_on_hand_beginning_period": 797089.32,
-      "cash_on_hand_end_period": 61280.59,
+      "cash_on_hand_beginning_period": 1075917.86,
+      "cash_on_hand_end_period": 797089.32,
       "committee_id": "C00933366",
       "committee_name": "POINDEXTER FOR CONGRESS",
       "committee_type": "H",
-      "coverage_end_date": "2026-11-23",
-      "coverage_start_date": "2026-10-15",
-      "csv_url": "https://docquery.fec.gov/csv/545/2062545.csv",
+      "coverage_end_date": "2026-10-14",
+      "coverage_start_date": "2026-10-01",
+      "csv_url": "https://docquery.fec.gov/csv/543/2062543.csv",
       "cycle": 2026,
-      "debts_owed_by_committee": 18900.0,
+      "debts_owed_by_committee": 0.0,
       "debts_owed_to_committee": 0.0,
-      "document_description": "POST-GENERAL 2026",
+      "document_description": "PRE-GENERAL 2026",
       "document_type": null,
       "document_type_full": null,
       "election_year": null,
-      "ending_image_number": "202612289956799412",
-      "fec_file_id": "FEC-2062545",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2062545.fec",
-      "file_number": 2062545,
+      "ending_image_number": "202612289956798974",
+      "fec_file_id": "FEC-2062543",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2062543.fec",
+      "file_number": 2062543,
       "form_category": "REPORT",
       "form_type": "F3",
       "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2062545/",
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00933366/2062543/",
       "is_amended": false,
       "means_filed": "e-file",
       "most_recent": true,
-      "most_recent_file_number": 2062545,
+      "most_recent_file_number": 2062543,
       "net_donations": null,
       "office": "H",
       "opposition_personal_funds": null,
-      "pages": 437,
+      "pages": 372,
       "party": null,
-      "pdf_url": "https://docquery.fec.gov/pdf/976/202612289956798976/202612289956798976.pdf",
-      "previous_file_number": 2059671,
+      "pdf_url": "https://docquery.fec.gov/pdf/603/202612289956798603/202612289956798603.pdf",
+      "previous_file_number": 2051699,
       "primary_general_indicator": "P",
       "receipt_date": "2026-12-28T00:00:00",
-      "report_type": "30G",
-      "report_type_full": "POST-GENERAL",
+      "report_type": "12G",
+      "report_type_full": "PRE-GENERAL",
       "report_year": 2026,
       "request_type": null,
       "senate_personal_funds": null,
       "state": null,
-      "sub_id": "4122820261740430029",
+      "sub_id": "4122820261740430028",
       "total_communication_cost": null,
-      "total_disbursements": 1339784.07,
+      "total_disbursements": 920601.45,
       "total_independent_expenditures": null,
       "total_individual_contributions": null,
-      "total_receipts": 603975.34,
+      "total_receipts": 641772.91,
       "treasurer_name": "DUFOUR, THOMAS",
       "update_date": "2026-12-28"
     },
@@ -422,7 +422,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -432,7 +432,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -498,7 +499,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -614,7 +616,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -624,7 +626,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -712,7 +715,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -876,7 +880,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -886,7 +890,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -974,7 +979,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -1138,7 +1144,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1148,7 +1154,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1235,7 +1242,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1978,
@@ -1397,7 +1405,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1407,7 +1415,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1486,7 +1495,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1994,
@@ -1632,7 +1642,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1642,7 +1652,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1711,7 +1722,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -1833,7 +1845,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -1843,7 +1855,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1912,7 +1925,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -2034,7 +2048,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2044,7 +2058,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2118,7 +2133,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -2254,7 +2270,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2264,7 +2280,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2338,7 +2355,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -2474,7 +2492,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2484,7 +2502,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2610,7 +2629,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2620,7 +2639,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2692,7 +2712,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2008,
@@ -2824,7 +2845,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -2834,7 +2855,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2908,7 +2930,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3044,7 +3067,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3054,7 +3077,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3128,7 +3152,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3264,7 +3289,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3274,7 +3299,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3348,7 +3374,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3484,7 +3511,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3494,7 +3521,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3568,7 +3596,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3704,7 +3733,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3714,7 +3743,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3788,7 +3818,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3924,7 +3955,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -3934,7 +3965,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4008,7 +4040,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -4144,7 +4177,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4154,7 +4187,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4228,7 +4262,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -4364,7 +4399,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4374,7 +4409,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4448,7 +4484,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -4584,7 +4621,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4594,7 +4631,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4771,7 +4809,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4781,7 +4819,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4958,7 +4997,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -4968,7 +5007,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5042,7 +5082,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -5178,7 +5219,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5188,7 +5229,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5262,7 +5304,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -5398,7 +5441,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5408,7 +5451,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5585,7 +5629,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5595,7 +5639,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5772,7 +5817,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5782,7 +5827,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5908,7 +5954,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -5918,7 +5964,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5992,7 +6039,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -6128,7 +6176,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6138,7 +6186,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6212,7 +6261,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -6348,7 +6398,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6358,7 +6408,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6484,7 +6535,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6494,7 +6545,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6671,7 +6723,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6681,7 +6733,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6858,7 +6911,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -6868,7 +6921,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7045,7 +7099,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7055,7 +7109,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7129,7 +7184,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7265,7 +7321,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7275,7 +7331,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7349,7 +7406,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7485,7 +7543,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7495,7 +7553,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7569,7 +7628,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7705,7 +7765,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7715,7 +7775,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7789,7 +7850,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7925,7 +7987,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -7935,7 +7997,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8009,7 +8072,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8145,7 +8209,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8155,7 +8219,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8229,7 +8294,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8365,7 +8431,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8375,7 +8441,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8449,7 +8516,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8585,7 +8653,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8595,7 +8663,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8669,7 +8738,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8805,7 +8875,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -8815,7 +8885,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8889,7 +8960,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -9025,7 +9097,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9035,7 +9107,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9109,7 +9182,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -9245,7 +9319,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9255,7 +9329,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9381,7 +9456,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9391,7 +9466,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9568,7 +9644,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9578,7 +9654,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9652,7 +9729,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -9788,7 +9866,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -9798,7 +9876,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9872,7 +9951,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -10008,7 +10088,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10018,7 +10098,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10092,7 +10173,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -10228,7 +10310,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10238,7 +10320,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10312,7 +10395,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -10448,7 +10532,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10458,7 +10542,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10532,7 +10617,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -10668,7 +10754,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10678,7 +10764,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10752,7 +10839,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -10894,7 +10982,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -10904,7 +10992,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11029,7 +11118,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11039,7 +11128,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11164,7 +11254,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11174,7 +11264,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11299,7 +11390,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11309,7 +11400,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11402,7 +11494,8 @@
         "committee_type_full": "PAC - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11485,7 +11578,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11495,7 +11588,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11671,7 +11765,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11681,7 +11775,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11806,7 +11901,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11816,7 +11911,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11941,7 +12037,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -11951,7 +12047,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12044,7 +12141,8 @@
         "committee_type_full": "PAC - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12127,7 +12225,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12137,7 +12235,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12262,7 +12361,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12272,7 +12371,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12376,7 +12476,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -12481,7 +12582,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12491,7 +12592,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12616,7 +12718,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12626,7 +12728,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12751,7 +12854,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12761,7 +12864,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12886,7 +12990,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -12896,7 +13000,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12993,7 +13098,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13084,7 +13190,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13094,7 +13200,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13191,7 +13298,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13282,7 +13390,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13292,7 +13400,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13417,7 +13526,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13427,7 +13536,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13552,7 +13662,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13562,7 +13672,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13659,7 +13770,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13750,7 +13862,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13760,7 +13872,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13857,7 +13970,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13948,7 +14062,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -13958,7 +14072,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14083,7 +14198,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14093,7 +14208,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14218,7 +14334,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14228,7 +14344,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14353,7 +14470,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14363,7 +14480,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14488,7 +14606,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14498,7 +14616,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14623,7 +14742,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14633,7 +14752,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14758,7 +14878,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14768,7 +14888,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14893,7 +15014,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -14903,7 +15024,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15028,7 +15150,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15038,7 +15160,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15163,7 +15286,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15173,7 +15296,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15298,7 +15422,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15308,7 +15432,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15433,7 +15558,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15443,7 +15568,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15568,7 +15694,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15578,7 +15704,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15703,7 +15830,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15713,7 +15840,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15838,7 +15966,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15848,7 +15976,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15973,7 +16102,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -15983,7 +16112,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16108,7 +16238,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16118,7 +16248,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16243,7 +16374,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16253,7 +16384,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16378,7 +16510,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16388,7 +16520,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16513,7 +16646,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16523,7 +16656,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16648,7 +16782,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16658,7 +16792,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16783,7 +16918,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16793,7 +16928,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16918,7 +17054,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -16928,7 +17064,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17053,7 +17190,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17063,7 +17200,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17188,7 +17326,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17198,7 +17336,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17323,7 +17462,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17333,7 +17472,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17458,7 +17598,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17468,7 +17608,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17593,7 +17734,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17603,7 +17744,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17728,7 +17870,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17738,7 +17880,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17863,7 +18006,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -17873,7 +18016,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17998,7 +18142,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "NONE",
+        "affiliated_committee_name": "BRIAN POINDEXTER VICTORY FUND",
         "candidate_ids": [
           "H6OH07168"
         ],
@@ -18008,7 +18152,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026

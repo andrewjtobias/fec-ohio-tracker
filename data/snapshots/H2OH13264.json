@@ -1,7 +1,7 @@
 {
   "fec_id": "H2OH13264",
   "name": "SYKES, EMILIA",
-  "fetched_at": "2027-01-02T04:59:59.612496+00:00",
+  "fetched_at": "2027-01-02T13:07:01.165920+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -461,7 +461,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -486,7 +486,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -599,7 +600,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -626,7 +627,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -743,7 +745,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -770,7 +772,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -887,7 +890,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -915,7 +918,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -1034,7 +1038,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -1064,7 +1068,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -1187,7 +1192,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -1212,7 +1217,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1325,7 +1331,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -1353,7 +1359,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -1472,7 +1479,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -1502,7 +1509,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -1625,7 +1633,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -1651,7 +1659,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -1766,7 +1775,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -1792,7 +1801,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -1907,7 +1917,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -1933,7 +1943,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -1943,19 +1954,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -2048,7 +2059,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -2074,7 +2085,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -2084,19 +2096,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -2189,7 +2201,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -2219,7 +2231,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -2342,7 +2355,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -2370,7 +2383,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -2489,7 +2503,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -2517,7 +2531,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -2636,7 +2651,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -2662,7 +2677,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -2672,19 +2688,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -2777,7 +2793,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -2803,7 +2819,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -2918,7 +2935,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -2948,7 +2965,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -3071,7 +3089,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -3097,7 +3115,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3107,19 +3126,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -3212,7 +3231,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -3238,7 +3257,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3248,19 +3268,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -3353,7 +3373,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -3379,7 +3399,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3389,19 +3410,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -3494,7 +3515,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -3521,7 +3542,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -3638,7 +3660,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -3664,7 +3686,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3674,19 +3697,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -3779,7 +3802,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -3805,7 +3828,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3815,19 +3839,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -3920,7 +3944,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -3946,7 +3970,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3956,19 +3981,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -4061,7 +4086,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -4087,7 +4112,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4097,19 +4123,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -4202,7 +4228,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -4228,7 +4254,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4238,19 +4265,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -4343,7 +4370,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -4369,7 +4396,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4484,7 +4512,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -4510,7 +4538,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4625,7 +4654,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -4651,7 +4680,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4766,7 +4796,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -4792,7 +4822,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4907,7 +4938,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -4940,7 +4971,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -5069,7 +5101,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -5102,7 +5134,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -5231,7 +5264,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -5264,7 +5297,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -5393,7 +5427,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -5419,7 +5453,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -5429,19 +5464,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -5534,7 +5569,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -5561,7 +5596,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -5678,7 +5714,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -5703,7 +5739,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5816,7 +5853,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -5841,7 +5878,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5954,7 +5992,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -5980,7 +6018,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -5990,19 +6029,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -6095,7 +6134,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -6122,7 +6161,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -6239,7 +6279,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -6264,7 +6304,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6377,7 +6418,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -6403,7 +6444,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -6413,19 +6455,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -6518,7 +6560,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -6544,7 +6586,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -6554,19 +6597,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -6659,7 +6702,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -6685,7 +6728,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -6695,19 +6739,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -6800,7 +6844,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -6825,7 +6869,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6938,7 +6983,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -6963,7 +7008,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7076,7 +7122,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -7101,7 +7147,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7214,7 +7261,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -7240,7 +7287,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7250,19 +7298,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7355,7 +7403,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -7380,7 +7428,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7493,7 +7542,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -7519,7 +7568,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7529,19 +7579,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7634,7 +7684,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -7660,7 +7710,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7670,19 +7721,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7775,7 +7826,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -7801,7 +7852,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7811,19 +7863,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7916,7 +7968,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -7942,7 +7994,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -8057,7 +8110,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -8090,7 +8143,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -8219,7 +8273,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -8246,7 +8300,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -8363,7 +8418,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -8390,7 +8445,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -8507,7 +8563,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -8534,7 +8590,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -8651,7 +8708,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -8678,7 +8735,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -8795,7 +8853,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -8822,7 +8880,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -8939,7 +8998,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -8966,7 +9025,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9083,7 +9143,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -9110,7 +9170,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9227,7 +9288,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -9254,7 +9315,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9371,7 +9433,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -9398,7 +9460,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9515,7 +9578,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -9542,7 +9605,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9659,7 +9723,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -9686,7 +9750,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9803,7 +9868,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -9830,7 +9895,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9947,7 +10013,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -9974,7 +10040,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -10091,7 +10158,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH13264",
-        "idx": 35938,
+        "idx": 36583,
         "two_year_period": "2026"
       },
       "candidate_first_name": "EMILIA",
@@ -10118,7 +10185,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -10423,8 +10491,8 @@
       "label": "July Quarterly 2026",
       "coverage_start": "2026-04-16",
       "coverage_end": "2026-06-30",
-      "raised": 540783.28,
-      "spent": 297384.34,
+      "raised": 539234.09,
+      "spent": 295835.15,
       "transfers": null,
       "cash_on_hand": 1897462.29,
       "top_donors": [

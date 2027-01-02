@@ -1,7 +1,7 @@
 {
   "fec_id": "H4OH09169",
   "name": "MERRIN, DEREK",
-  "fetched_at": "2027-01-02T04:58:52.399716+00:00",
+  "fetched_at": "2027-01-02T13:06:01.364123+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -421,7 +421,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -446,7 +446,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -559,7 +560,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -584,7 +585,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -697,7 +699,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -722,7 +724,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -835,7 +838,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -860,7 +863,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -973,7 +977,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -998,7 +1002,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1111,7 +1116,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1136,7 +1141,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1249,7 +1255,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1274,7 +1280,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1387,7 +1394,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1412,7 +1419,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1525,7 +1533,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1550,7 +1558,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1558,15 +1567,15 @@
         "cycles_has_financial": [
           2026
         ],
-        "designated_agent_city": "WASHINGTON",
+        "designated_agent_city": "MACOMB",
         "designated_agent_first_name": "DONALD",
         "designated_agent_last_name": "EASON",
         "designated_agent_middle_name": null,
         "designated_agent_name": "EASON, DONALD",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "DC",
-        "designated_agent_street1": "529 14TH ST NW #642",
+        "designated_agent_state": "MI",
+        "designated_agent_street1": "48241 CENTURY DR",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
         "designated_agent_title": "CHAIR",
@@ -1663,7 +1672,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1688,7 +1697,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1801,7 +1811,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1826,7 +1836,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1939,7 +1950,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -1964,7 +1975,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2077,7 +2089,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2106,7 +2118,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -2227,7 +2240,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2252,7 +2265,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2260,15 +2274,15 @@
         "cycles_has_financial": [
           2026
         ],
-        "designated_agent_city": "WASHINGTON",
+        "designated_agent_city": "MACOMB",
         "designated_agent_first_name": "DONALD",
         "designated_agent_last_name": "EASON",
         "designated_agent_middle_name": null,
         "designated_agent_name": "EASON, DONALD",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "DC",
-        "designated_agent_street1": "529 14TH ST NW #642",
+        "designated_agent_state": "MI",
+        "designated_agent_street1": "48241 CENTURY DR",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
         "designated_agent_title": "CHAIR",
@@ -2365,7 +2379,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2397,7 +2411,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -2524,7 +2539,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2552,7 +2567,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -2671,7 +2687,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2703,7 +2719,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -2830,7 +2847,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -2862,7 +2879,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -2989,7 +3007,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3018,7 +3036,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -3139,7 +3158,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3166,7 +3185,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -3283,7 +3303,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3308,7 +3328,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3421,7 +3442,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3565,7 +3586,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3590,7 +3611,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3703,7 +3725,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3732,7 +3754,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -3853,7 +3876,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -3879,7 +3902,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -3889,19 +3913,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -3994,7 +4018,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4019,7 +4043,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4132,7 +4157,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4164,7 +4189,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -4291,7 +4317,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4317,7 +4343,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -4432,7 +4459,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4461,7 +4488,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -4582,7 +4610,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4611,7 +4639,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -4732,7 +4761,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4761,7 +4790,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -4882,7 +4912,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -4911,7 +4941,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -5032,7 +5063,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5057,7 +5088,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5170,7 +5202,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5199,7 +5231,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -5320,7 +5353,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5347,7 +5380,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -5464,7 +5498,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5490,7 +5524,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -5605,7 +5640,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5631,7 +5666,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -5641,19 +5677,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -5746,7 +5782,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5778,7 +5814,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -5905,7 +5942,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -5937,7 +5974,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6064,7 +6102,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6096,7 +6134,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6223,7 +6262,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6255,7 +6294,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6382,7 +6422,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6411,7 +6451,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -6532,7 +6573,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6557,7 +6598,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6670,7 +6712,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6695,7 +6737,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6808,7 +6851,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6840,7 +6883,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6967,7 +7011,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -6999,7 +7043,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7126,7 +7171,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7151,7 +7196,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7159,15 +7205,15 @@
         "cycles_has_financial": [
           2026
         ],
-        "designated_agent_city": "WASHINGTON",
+        "designated_agent_city": "MACOMB",
         "designated_agent_first_name": "DONALD",
         "designated_agent_last_name": "EASON",
         "designated_agent_middle_name": null,
         "designated_agent_name": "EASON, DONALD",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": "DC",
-        "designated_agent_street1": "529 14TH ST NW #642",
+        "designated_agent_state": "MI",
+        "designated_agent_street1": "48241 CENTURY DR",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
         "designated_agent_title": "CHAIR",
@@ -7264,7 +7310,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7290,7 +7336,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7405,7 +7452,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7430,7 +7477,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7543,7 +7591,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7568,7 +7616,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7681,7 +7730,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7710,7 +7759,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -7831,7 +7881,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -7860,7 +7910,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -7981,7 +8032,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8010,7 +8061,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8131,7 +8183,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8160,7 +8212,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8281,7 +8334,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8307,7 +8360,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -8317,19 +8371,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -8422,7 +8476,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8448,7 +8502,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -8458,19 +8513,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -8563,7 +8618,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8592,7 +8647,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8713,7 +8769,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8742,7 +8798,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -8863,7 +8920,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -8892,7 +8949,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -9013,7 +9071,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9041,7 +9099,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -9160,7 +9219,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9189,7 +9248,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -9310,7 +9370,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9335,7 +9395,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9448,7 +9509,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9473,7 +9534,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9586,7 +9648,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9615,7 +9677,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -9736,7 +9799,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9761,7 +9824,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9874,7 +9938,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -9899,7 +9963,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10012,7 +10077,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10041,7 +10106,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -10162,7 +10228,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10306,7 +10372,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10331,7 +10397,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10444,7 +10511,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10469,7 +10536,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10582,7 +10650,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10607,7 +10675,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10720,7 +10789,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10752,7 +10821,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -10879,7 +10949,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -10911,7 +10981,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -11038,7 +11109,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11070,7 +11141,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -11197,7 +11269,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11229,7 +11301,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -11356,7 +11429,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11382,7 +11455,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11497,7 +11571,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11523,7 +11597,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -11533,19 +11608,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -11638,7 +11713,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11667,7 +11742,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -11788,7 +11864,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11817,7 +11893,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -11938,7 +12015,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -11967,7 +12044,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -12088,7 +12166,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12114,7 +12192,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12124,19 +12203,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -12229,7 +12308,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12258,7 +12337,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -12379,7 +12459,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12408,7 +12488,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -12529,7 +12610,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12557,7 +12638,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -12676,7 +12758,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12704,7 +12786,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -12823,7 +12906,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12849,7 +12932,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12859,19 +12943,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -12964,7 +13048,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -12993,7 +13077,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13114,7 +13199,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13143,7 +13228,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13264,7 +13350,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13289,7 +13375,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13402,7 +13489,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13431,7 +13518,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -13552,7 +13640,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13584,7 +13672,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -13711,7 +13800,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13743,7 +13832,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -13870,7 +13960,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -13902,7 +13992,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -14029,7 +14120,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14061,7 +14152,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -14188,7 +14280,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14220,7 +14312,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -14347,7 +14440,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14376,7 +14469,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -14497,7 +14591,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14522,7 +14616,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14635,7 +14730,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14661,7 +14756,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -14671,19 +14767,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -14776,7 +14872,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14801,7 +14897,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14914,7 +15011,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -14939,7 +15036,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15052,7 +15150,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15084,7 +15182,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -15211,7 +15310,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15237,7 +15336,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -15247,19 +15347,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -15352,7 +15452,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15381,7 +15481,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -15502,7 +15603,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15527,7 +15628,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15640,7 +15742,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15669,7 +15771,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -15790,7 +15893,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15815,7 +15918,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15928,7 +16032,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -15960,7 +16064,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -16087,7 +16192,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16120,7 +16225,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -16249,7 +16355,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16278,7 +16384,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -16399,7 +16506,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16424,7 +16531,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16537,7 +16645,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16566,7 +16674,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -16687,7 +16796,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16716,7 +16825,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -16837,7 +16947,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -16869,7 +16979,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -16996,7 +17107,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17028,7 +17139,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -17155,7 +17267,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17187,7 +17299,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -17314,7 +17427,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17343,7 +17456,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -17464,7 +17578,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17493,7 +17607,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -17614,7 +17729,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17639,7 +17754,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -17752,7 +17868,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17778,7 +17894,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -17788,19 +17905,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -17893,7 +18010,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -17925,7 +18042,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -18052,7 +18170,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18084,7 +18202,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -18211,7 +18330,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18236,7 +18355,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -18349,7 +18469,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18375,7 +18495,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -18385,19 +18506,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -18490,7 +18611,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18525,7 +18646,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -18658,7 +18780,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18687,7 +18809,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -18808,7 +18931,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18837,7 +18960,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -18958,7 +19082,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -18993,7 +19117,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -19126,7 +19251,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19159,7 +19284,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19288,7 +19414,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19321,7 +19447,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19450,7 +19577,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19482,7 +19609,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -19609,7 +19737,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19642,7 +19770,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19771,7 +19900,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19804,7 +19933,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19933,7 +20063,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -19962,7 +20092,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -20083,7 +20214,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20112,7 +20243,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -20233,7 +20365,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20262,7 +20394,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -20383,7 +20516,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20415,7 +20548,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -20542,7 +20676,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20577,7 +20711,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -20710,7 +20845,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20736,7 +20871,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -20746,19 +20882,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -20851,7 +20987,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -20879,7 +21015,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -20998,7 +21135,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21026,7 +21163,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -21145,7 +21283,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21173,7 +21311,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -21292,7 +21431,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21318,7 +21457,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -21328,19 +21468,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -21433,7 +21573,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21458,7 +21598,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -21571,7 +21712,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21603,7 +21744,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -21730,7 +21872,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21762,7 +21904,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -21889,7 +22032,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -21921,7 +22064,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -22048,7 +22192,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22073,7 +22217,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -22186,7 +22331,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22218,7 +22363,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -22345,7 +22491,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22377,7 +22523,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -22504,7 +22651,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22529,7 +22676,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -22642,7 +22790,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22674,7 +22822,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -22801,7 +22950,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22826,7 +22975,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -22939,7 +23089,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -22964,7 +23114,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -23077,7 +23228,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23102,7 +23253,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -23215,7 +23367,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23247,7 +23399,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -23374,7 +23527,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23406,7 +23559,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -23533,7 +23687,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23565,7 +23719,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -23692,7 +23847,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23717,7 +23872,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -23830,7 +23986,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -23855,7 +24011,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -23968,7 +24125,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24000,7 +24157,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24127,7 +24285,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24159,7 +24317,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24286,7 +24445,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24311,7 +24470,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -24424,7 +24584,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24456,7 +24616,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24583,7 +24744,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24615,7 +24776,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24742,7 +24904,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24774,7 +24936,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -24901,7 +25064,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -24933,7 +25096,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -25060,7 +25224,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25085,7 +25249,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -25198,7 +25363,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25223,7 +25388,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -25336,7 +25502,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25368,7 +25534,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -25495,7 +25662,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25520,7 +25687,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -25633,7 +25801,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25658,7 +25826,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -25771,7 +25940,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25806,7 +25975,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -25939,7 +26109,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -25964,7 +26134,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -26077,7 +26248,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26112,7 +26283,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -26245,7 +26417,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26271,7 +26443,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -26281,19 +26454,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -26386,7 +26559,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26412,7 +26585,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -26422,19 +26596,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -26527,7 +26701,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26559,7 +26733,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -26686,7 +26861,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26711,7 +26886,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -26824,7 +27000,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26849,7 +27025,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -26962,7 +27139,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -26997,7 +27174,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -27130,7 +27308,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27155,7 +27333,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -27268,7 +27447,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27303,7 +27482,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -27436,7 +27616,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27468,7 +27648,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -27595,7 +27776,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27630,7 +27811,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -27763,7 +27945,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27795,7 +27977,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -27922,7 +28105,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -27954,7 +28137,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28081,7 +28265,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28113,7 +28297,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28240,7 +28425,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28275,7 +28460,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -28408,7 +28594,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28440,7 +28626,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28567,7 +28754,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28599,7 +28786,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28726,7 +28914,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28758,7 +28946,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -28885,7 +29074,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -28910,7 +29099,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -29023,7 +29213,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29048,7 +29238,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -29161,7 +29352,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29196,7 +29387,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -29329,7 +29521,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29364,7 +29556,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -29497,7 +29690,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29532,7 +29725,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -29665,7 +29859,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29700,7 +29894,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -29833,7 +30028,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -29863,7 +30058,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -29986,7 +30182,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30016,7 +30212,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -30139,7 +30336,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30169,7 +30366,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2016,
@@ -30292,7 +30490,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30318,7 +30516,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -30433,7 +30632,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30459,7 +30658,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -30574,7 +30774,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30600,7 +30800,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -30715,7 +30916,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30862,7 +31063,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -30891,7 +31092,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -31012,7 +31214,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31041,7 +31243,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
@@ -31162,7 +31365,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31309,7 +31512,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31335,7 +31538,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -31450,7 +31654,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31476,7 +31680,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -31591,7 +31796,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31617,7 +31822,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -31732,7 +31938,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H4OH09169",
-        "idx": 53455,
+        "idx": 54908,
         "two_year_period": "2026"
       },
       "candidate_first_name": "DEREK",
@@ -31758,7 +31964,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,

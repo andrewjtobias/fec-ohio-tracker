@@ -1,7 +1,7 @@
 {
   "fec_id": "C00913491",
   "name": "DON LEONARD FOR OHIO",
-  "fetched_at": "2027-01-02T04:56:05.029277+00:00",
+  "fetched_at": "2027-01-02T13:03:30.257957+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -264,18 +264,17 @@
     {
       "additional_bank_names": null,
       "amendment_chain": [
-        2040385,
-        2043167
+        2043787
       ],
       "amendment_indicator": null,
-      "amendment_version": 1,
+      "amendment_version": 0,
       "bank_depository_city": null,
       "bank_depository_name": null,
       "bank_depository_state": null,
       "bank_depository_street_1": null,
       "bank_depository_street_2": null,
       "bank_depository_zip": null,
-      "beginning_image_number": "202610299945271723",
+      "beginning_image_number": "202610299945298809",
       "candidate_id": null,
       "candidate_name": null,
       "cash_on_hand_beginning_period": null,
@@ -285,7 +284,7 @@
       "committee_type": "H",
       "coverage_end_date": null,
       "coverage_start_date": null,
-      "csv_url": "https://docquery.fec.gov/csv/167/2043167.csv",
+      "csv_url": "https://docquery.fec.gov/csv/787/2043787.csv",
       "cycle": 2026,
       "debts_owed_by_committee": null,
       "debts_owed_to_committee": null,
@@ -293,25 +292,25 @@
       "document_type": null,
       "document_type_full": null,
       "election_year": null,
-      "ending_image_number": "202610299945271723",
-      "fec_file_id": "FEC-2043167",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2043167.fec",
-      "file_number": 2043167,
+      "ending_image_number": "202610299945298809",
+      "fec_file_id": "FEC-2043787",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2043787.fec",
+      "file_number": 2043787,
       "form_category": "NOTICE",
       "form_type": "F6",
       "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00913491/2043167/",
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00913491/2043787/",
       "is_amended": false,
       "means_filed": "e-file",
       "most_recent": null,
-      "most_recent_file_number": 2043167,
+      "most_recent_file_number": 2043787,
       "net_donations": null,
       "office": "H",
       "opposition_personal_funds": null,
       "pages": 1,
       "party": null,
-      "pdf_url": "https://docquery.fec.gov/pdf/723/202610299945271723/202610299945271723.pdf",
-      "previous_file_number": 2040385,
+      "pdf_url": "https://docquery.fec.gov/pdf/809/202610299945298809/202610299945298809.pdf",
+      "previous_file_number": 2043787,
       "primary_general_indicator": null,
       "receipt_date": "2026-10-29T00:00:00",
       "report_type": null,
@@ -320,7 +319,7 @@
       "request_type": null,
       "senate_personal_funds": null,
       "state": null,
-      "sub_id": "4102920261615418488",
+      "sub_id": "4102920261615418895",
       "total_communication_cost": null,
       "total_disbursements": null,
       "total_independent_expenditures": null,
@@ -332,7 +331,7 @@
     {
       "additional_bank_names": null,
       "amendment_chain": [
-        2043151
+        2043145
       ],
       "amendment_indicator": null,
       "amendment_version": 0,
@@ -342,7 +341,7 @@
       "bank_depository_street_1": null,
       "bank_depository_street_2": null,
       "bank_depository_zip": null,
-      "beginning_image_number": "202610299945271697",
+      "beginning_image_number": "202610299945271683",
       "candidate_id": null,
       "candidate_name": null,
       "cash_on_hand_beginning_period": null,
@@ -352,7 +351,7 @@
       "committee_type": "H",
       "coverage_end_date": null,
       "coverage_start_date": null,
-      "csv_url": "https://docquery.fec.gov/csv/151/2043151.csv",
+      "csv_url": "https://docquery.fec.gov/csv/145/2043145.csv",
       "cycle": 2026,
       "debts_owed_by_committee": null,
       "debts_owed_to_committee": null,
@@ -360,25 +359,25 @@
       "document_type": null,
       "document_type_full": null,
       "election_year": null,
-      "ending_image_number": "202610299945271697",
-      "fec_file_id": "FEC-2043151",
-      "fec_url": "https://docquery.fec.gov/dcdev/posted/2043151.fec",
-      "file_number": 2043151,
+      "ending_image_number": "202610299945271683",
+      "fec_file_id": "FEC-2043145",
+      "fec_url": "https://docquery.fec.gov/dcdev/posted/2043145.fec",
+      "file_number": 2043145,
       "form_category": "NOTICE",
       "form_type": "F6",
       "house_personal_funds": null,
-      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00913491/2043151/",
+      "html_url": "https://docquery.fec.gov/cgi-bin/forms/C00913491/2043145/",
       "is_amended": false,
       "means_filed": "e-file",
       "most_recent": null,
-      "most_recent_file_number": 2043151,
+      "most_recent_file_number": 2043145,
       "net_donations": null,
       "office": "H",
       "opposition_personal_funds": null,
       "pages": 1,
       "party": null,
-      "pdf_url": "https://docquery.fec.gov/pdf/697/202610299945271697/202610299945271697.pdf",
-      "previous_file_number": 2043151,
+      "pdf_url": "https://docquery.fec.gov/pdf/683/202610299945271683/202610299945271683.pdf",
+      "previous_file_number": 2043145,
       "primary_general_indicator": null,
       "receipt_date": "2026-10-29T00:00:00",
       "report_type": null,
@@ -387,7 +386,7 @@
       "request_type": null,
       "senate_personal_funds": null,
       "state": null,
-      "sub_id": "4102920261615418478",
+      "sub_id": "4102920261615418473",
       "total_communication_cost": null,
       "total_disbursements": null,
       "total_independent_expenditures": null,
@@ -416,7 +415,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -426,7 +425,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -489,7 +489,8 @@
         "committee_type_full": "PAC - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -603,7 +604,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -613,7 +614,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -676,7 +678,8 @@
         "committee_type_full": "PAC - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -790,7 +793,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -800,7 +803,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -887,7 +891,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1978,
@@ -1049,7 +1054,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -1059,7 +1064,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1185,7 +1191,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -1195,7 +1201,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1269,7 +1276,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -1405,7 +1413,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -1415,7 +1423,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1541,7 +1550,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -1551,7 +1560,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1625,7 +1635,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -1761,7 +1772,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -1771,7 +1782,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1897,7 +1909,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -1907,7 +1919,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1981,7 +1994,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -2117,7 +2131,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -2127,7 +2141,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2253,7 +2268,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -2263,7 +2278,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2337,7 +2353,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -2473,7 +2490,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -2483,7 +2500,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2609,7 +2627,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -2619,7 +2637,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2745,7 +2764,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -2755,7 +2774,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2881,7 +2901,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -2891,7 +2911,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -2965,7 +2986,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3101,7 +3123,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -3111,7 +3133,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3237,7 +3260,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -3247,7 +3270,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3321,7 +3345,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3457,7 +3482,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -3467,7 +3492,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3593,7 +3619,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -3603,7 +3629,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3677,7 +3704,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -3813,7 +3841,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -3823,7 +3851,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3949,7 +3978,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -3959,7 +3988,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4033,7 +4063,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -4169,7 +4200,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -4179,7 +4210,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4305,7 +4337,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -4315,7 +4347,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4441,7 +4474,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -4451,7 +4484,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4525,7 +4559,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -4661,7 +4696,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -4671,7 +4706,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4797,7 +4833,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -4807,7 +4843,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4881,7 +4918,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -5017,7 +5055,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -5027,7 +5065,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5153,7 +5192,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -5163,7 +5202,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5237,7 +5277,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -5373,7 +5414,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -5383,7 +5424,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5509,7 +5551,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -5519,7 +5561,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5593,7 +5636,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -5729,7 +5773,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -5739,7 +5783,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5865,7 +5910,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -5875,7 +5920,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5939,7 +5985,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -6055,7 +6102,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -6065,7 +6112,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6129,7 +6177,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -6245,7 +6294,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -6255,7 +6304,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6381,7 +6431,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -6391,7 +6441,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6465,7 +6516,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -6601,7 +6653,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -6611,7 +6663,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6737,7 +6790,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -6747,7 +6800,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6821,7 +6875,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -6957,7 +7012,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -6967,7 +7022,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7093,7 +7149,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -7103,7 +7159,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7177,7 +7234,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7313,7 +7371,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -7323,7 +7381,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7449,7 +7508,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -7459,7 +7518,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7533,7 +7593,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -7669,7 +7730,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -7679,7 +7740,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7805,7 +7867,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -7815,7 +7877,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -7889,7 +7952,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8025,7 +8089,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -8035,7 +8099,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8161,7 +8226,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -8171,7 +8236,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8245,7 +8311,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8381,7 +8448,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -8391,7 +8458,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8517,7 +8585,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -8527,7 +8595,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8601,7 +8670,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -8737,7 +8807,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -8747,7 +8817,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8873,7 +8944,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -8883,7 +8954,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8957,7 +9029,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2004,
@@ -9093,7 +9166,7 @@
       "candidate_prefix": null,
       "candidate_suffix": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -9103,7 +9176,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9235,7 +9309,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -9245,7 +9319,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9370,7 +9445,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -9380,7 +9455,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9505,7 +9581,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -9515,7 +9591,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9640,7 +9717,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -9650,7 +9727,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9775,7 +9853,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -9785,7 +9863,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -9910,7 +9989,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -9920,7 +9999,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10045,7 +10125,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -10055,7 +10135,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10180,7 +10261,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -10190,7 +10271,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10315,7 +10397,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -10325,7 +10407,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10450,7 +10533,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -10460,7 +10543,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10585,7 +10669,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -10595,7 +10679,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10720,7 +10805,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -10730,7 +10815,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10855,7 +10941,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -10865,7 +10951,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10990,7 +11077,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11000,7 +11087,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11125,7 +11213,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11135,7 +11223,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11260,7 +11349,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11270,7 +11359,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11395,7 +11485,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11405,7 +11495,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11530,7 +11621,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11540,7 +11631,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11665,7 +11757,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11675,7 +11767,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11800,7 +11893,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11810,7 +11903,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11935,7 +12029,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -11945,7 +12039,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12070,7 +12165,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -12080,7 +12175,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12205,7 +12301,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -12215,7 +12311,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12340,7 +12437,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -12350,7 +12447,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12475,7 +12573,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -12485,7 +12583,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12610,7 +12709,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -12620,7 +12719,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12745,7 +12845,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -12755,7 +12855,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12880,7 +12981,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -12890,7 +12991,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13015,7 +13117,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13025,7 +13127,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13150,7 +13253,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13160,7 +13263,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13285,7 +13389,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13295,7 +13399,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13420,7 +13525,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13430,7 +13535,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13555,7 +13661,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13565,7 +13671,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13690,7 +13797,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13700,7 +13807,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13825,7 +13933,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13835,7 +13943,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13960,7 +14069,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -13970,7 +14079,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14095,7 +14205,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -14105,7 +14215,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14230,7 +14341,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -14240,7 +14351,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14365,7 +14477,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -14375,7 +14487,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14500,7 +14613,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -14510,7 +14623,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14635,7 +14749,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -14645,7 +14759,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14770,7 +14885,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -14780,7 +14895,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14905,7 +15021,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -14915,7 +15031,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15040,7 +15157,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -15050,7 +15167,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15175,7 +15293,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -15185,7 +15303,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15310,7 +15429,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -15320,7 +15439,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15445,7 +15565,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -15455,7 +15575,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15580,7 +15701,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -15590,7 +15711,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15715,7 +15837,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -15725,7 +15847,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15850,7 +15973,7 @@
       "category_code_full": null,
       "comm_dt": null,
       "committee": {
-        "affiliated_committee_name": "IMPOSSIBLE TO INEVITABLE",
+        "affiliated_committee_name": "NONE",
         "candidate_ids": [
           "H6OH15112"
         ],
@@ -15860,7 +15983,8 @@
         "committee_type_full": "House",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026

@@ -1,7 +1,7 @@
 {
   "fec_id": "H2OH16051",
   "name": "MILLER, MAX",
-  "fetched_at": "2027-01-02T04:59:01.464111+00:00",
+  "fetched_at": "2027-01-02T13:06:19.882156+00:00",
   "totals": [
     {
       "all_other_loans": 0.0,
@@ -446,7 +446,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -471,7 +471,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -584,7 +585,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -611,7 +612,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -728,7 +730,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -755,7 +757,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -872,7 +875,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -899,7 +902,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -1016,7 +1020,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1043,7 +1047,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -1160,7 +1165,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1185,7 +1190,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -1298,7 +1304,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1331,7 +1337,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -1460,7 +1467,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1488,7 +1495,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -1607,7 +1615,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1635,7 +1643,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -1754,7 +1763,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1786,7 +1795,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -1913,7 +1923,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -1940,7 +1950,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -1957,7 +1968,7 @@
         "designated_agent_last_name": "MELE",
         "designated_agent_middle_name": null,
         "designated_agent_name": "MELE, STEVEN",
-        "designated_agent_phone_number": "2025500221",
+        "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
         "designated_agent_state": "IL",
         "designated_agent_street1": "PO BOX 27",
@@ -2057,7 +2068,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2083,7 +2094,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -2198,7 +2210,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2224,7 +2236,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -2339,7 +2352,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2366,7 +2379,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -2483,7 +2497,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2511,7 +2525,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -2630,7 +2645,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2662,7 +2677,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -2789,7 +2805,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2821,7 +2837,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -2948,7 +2965,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -2980,7 +2997,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -3107,7 +3125,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3140,7 +3158,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -3269,7 +3288,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3296,7 +3315,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -3413,7 +3433,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3440,7 +3460,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -3557,7 +3578,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3589,7 +3610,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -3716,7 +3738,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3741,7 +3763,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3854,7 +3877,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -3879,7 +3902,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -3992,7 +4016,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4017,7 +4041,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4130,7 +4155,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4155,7 +4180,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -4268,7 +4294,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4295,7 +4321,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -4412,7 +4439,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4444,7 +4471,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -4571,7 +4599,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4603,7 +4631,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -4730,7 +4759,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4763,7 +4792,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -4892,7 +4922,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -4925,7 +4955,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -5054,7 +5085,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5079,7 +5110,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5192,7 +5224,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5217,7 +5249,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5330,7 +5363,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5355,7 +5388,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5468,7 +5502,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5493,7 +5527,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5606,7 +5641,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5631,7 +5666,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5744,7 +5780,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5769,7 +5805,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -5882,7 +5919,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -5932,7 +5969,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -6095,7 +6133,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6120,7 +6158,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -6233,7 +6272,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6261,7 +6300,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -6380,7 +6420,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6413,7 +6453,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -6542,7 +6583,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6569,7 +6610,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -6686,7 +6728,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6718,7 +6760,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -6845,7 +6888,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -6877,7 +6920,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7004,7 +7048,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7036,7 +7080,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7163,7 +7208,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7195,7 +7240,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7322,7 +7368,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7354,7 +7400,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -7481,7 +7528,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7514,7 +7561,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -7643,7 +7691,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7669,7 +7717,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7784,7 +7833,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7810,7 +7859,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -7820,19 +7870,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -7925,7 +7975,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -7950,7 +8000,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8063,7 +8114,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8113,7 +8164,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -8276,7 +8328,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8301,7 +8353,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8414,7 +8467,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8439,7 +8492,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8552,7 +8606,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8577,7 +8631,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8690,7 +8745,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8715,7 +8770,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -8828,7 +8884,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -8878,7 +8934,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -9041,7 +9098,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9074,7 +9131,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -9203,7 +9261,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9231,7 +9289,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -9350,7 +9409,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9378,7 +9437,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -9497,7 +9557,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9524,7 +9584,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9641,7 +9702,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9668,7 +9729,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -9785,7 +9847,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9817,7 +9879,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -9944,7 +10007,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -9976,7 +10039,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -10103,7 +10167,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10135,7 +10199,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -10262,7 +10327,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10294,7 +10359,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2012,
@@ -10421,7 +10487,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10446,7 +10512,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -10559,7 +10626,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10592,7 +10659,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -10721,7 +10789,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10747,7 +10815,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -10757,19 +10826,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -10862,7 +10931,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -10889,7 +10958,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -11006,7 +11076,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11033,7 +11103,8 @@
         "cycles": [
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2022,
@@ -11150,7 +11221,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11175,7 +11246,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11288,7 +11360,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11316,7 +11388,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -11435,7 +11508,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11460,7 +11533,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11573,7 +11647,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11598,7 +11672,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -11711,7 +11786,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11744,7 +11819,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -11873,7 +11949,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -11890,7 +11966,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "ASSOCIATED BUILDERS & CONTACTORS",
+        "affiliated_committee_name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC.",
         "candidate_ids": [],
         "city": "WASHINGTON",
         "committee_id": "C00010421",
@@ -11923,7 +11999,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -12086,7 +12163,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12112,7 +12189,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12227,7 +12305,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12252,7 +12330,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12365,7 +12444,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12391,7 +12470,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -12506,7 +12586,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12523,7 +12603,7 @@
       "category_code": "004",
       "category_code_full": "Advertising Expenses ",
       "committee": {
-        "affiliated_committee_name": "ASSOCIATED BUILDERS & CONTACTORS",
+        "affiliated_committee_name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC.",
         "candidate_ids": [],
         "city": "WASHINGTON",
         "committee_id": "C00010421",
@@ -12556,7 +12636,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           1976,
@@ -12719,7 +12800,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12744,7 +12825,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12857,7 +12939,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -12882,7 +12964,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -12995,7 +13078,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13021,7 +13104,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13136,7 +13220,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13162,7 +13246,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13277,7 +13362,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13303,7 +13388,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13418,7 +13504,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13443,7 +13529,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13556,7 +13643,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13581,7 +13668,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13694,7 +13782,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13719,7 +13807,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -13832,7 +13921,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13858,7 +13947,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -13973,7 +14063,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -13999,7 +14089,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -14114,7 +14205,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14140,7 +14231,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -14255,7 +14347,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14281,7 +14373,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -14396,7 +14489,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14422,7 +14515,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -14537,7 +14631,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14562,7 +14656,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14675,7 +14770,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14700,7 +14795,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14813,7 +14909,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14838,7 +14934,8 @@
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -14951,7 +15048,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -14976,7 +15073,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15089,7 +15187,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15115,7 +15213,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -15230,7 +15329,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15255,7 +15354,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15368,7 +15468,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15394,7 +15494,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -15509,7 +15610,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15534,7 +15635,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15647,7 +15749,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15672,7 +15774,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -15785,7 +15888,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15818,7 +15921,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -15947,7 +16051,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -15973,7 +16077,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -15983,19 +16088,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -16088,7 +16193,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16114,7 +16219,8 @@
         "cycle": 2026,
         "cycles": [
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2024,
@@ -16124,19 +16230,19 @@
           2024,
           2026
         ],
-        "designated_agent_city": null,
-        "designated_agent_first_name": null,
-        "designated_agent_last_name": null,
+        "designated_agent_city": "AUSTIN",
+        "designated_agent_first_name": "CABELL",
+        "designated_agent_last_name": "HOBBS",
         "designated_agent_middle_name": null,
-        "designated_agent_name": null,
+        "designated_agent_name": "HOBBS, CABELL",
         "designated_agent_phone_number": null,
         "designated_agent_prefix": null,
-        "designated_agent_state": null,
-        "designated_agent_street1": null,
+        "designated_agent_state": "TX",
+        "designated_agent_street1": "P.O. BOX 341027",
         "designated_agent_street2": null,
         "designated_agent_suffix": null,
-        "designated_agent_title": null,
-        "designated_agent_zip": null,
+        "designated_agent_title": "ASSISTANT TREASURER",
+        "designated_agent_zip": "78734",
         "designation": "U",
         "designation_full": "Unauthorized",
         "filing_frequency": "Q",
@@ -16229,7 +16335,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16262,7 +16368,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -16391,7 +16498,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16424,7 +16531,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -16553,7 +16661,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16578,7 +16686,8 @@
         "committee_type_full": "PAC - Nonqualified",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -16691,7 +16800,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16724,7 +16833,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -16853,7 +16963,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -16881,7 +16991,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -17000,7 +17111,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17033,7 +17144,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -17162,7 +17274,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17195,7 +17307,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -17324,7 +17437,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17357,7 +17470,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -17486,7 +17600,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17514,7 +17628,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2020,
@@ -17633,7 +17748,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17666,7 +17781,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -17795,7 +17911,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17828,7 +17944,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -17957,7 +18074,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -17990,7 +18107,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -18119,7 +18237,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18144,7 +18262,8 @@
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "cycle": 2026,
         "cycles": [
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2026
@@ -18257,7 +18376,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18290,7 +18409,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -18419,7 +18539,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18452,7 +18572,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -18581,7 +18702,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18614,7 +18735,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -18743,7 +18865,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18776,7 +18898,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -18905,7 +19028,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -18938,7 +19061,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19067,7 +19191,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19100,7 +19224,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19229,7 +19354,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19262,7 +19387,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19391,7 +19517,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19424,7 +19550,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19553,7 +19680,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19586,7 +19713,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19715,7 +19843,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19748,7 +19876,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2010,
@@ -19877,7 +20006,7 @@
       "back_reference_transaction_id": null,
       "candidate": {
         "candidate_id": "H2OH16051",
-        "idx": 36047,
+        "idx": 36697,
         "two_year_period": "2026"
       },
       "candidate_first_name": "MAX",
@@ -19906,7 +20035,8 @@
           2020,
           2022,
           2024,
-          2026
+          2026,
+          2028
         ],
         "cycles_has_activity": [
           2018,
